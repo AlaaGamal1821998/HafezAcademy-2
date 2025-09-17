@@ -1,0 +1,2994 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head oncontextmenu="return false">
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '296768192557160');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=296768192557160&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+    <!-- Template Main CSS File -->
+
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <!-- =======================================================
+    * Template Name: Selecao - v4.6.0
+    * Template URL: https://bootstrapmade.com/selecao-bootstrap-template/
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+    <style>
+        /**
+        * Template Name: Selecao - v4.6.0
+        * Template URL: https://bootstrapmade.com/selecao-bootstrap-template/
+        * Author: BootstrapMade.com
+        * License: https://bootstrapmade.com/license/
+        */
+
+        /*--------------------------------------------------------------
+        # General
+        --------------------------------------------------------------*/
+        body {
+            color: #444444;
+        }
+
+        a {
+            color: rgba(255,255,255,.1);
+            text-decoration: none;
+        }
+
+            a:hover {
+                color: #fc8129;
+                text-decoration: none;
+            }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: "Raleway", sans-serif;
+        }
+
+        /*--------------------------------------------------------------
+        # Back to top button
+        --------------------------------------------------------------*/
+        .back-to-top {
+            position: fixed;
+            visibility: hidden;
+            opacity: 0;
+            right: 15px;
+            bottom: 15px;
+            z-index: 996;
+            background: #2c3e50;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            transition: all 0.4s;
+        }
+
+            .back-to-top i {
+                font-size: 28px;
+                color: #fff;
+                line-height: 0;
+            }
+
+            .back-to-top:hover {
+                background: #2c3e50;
+                color: #fff;
+            }
+
+            .back-to-top.active {
+                visibility: visible;
+                opacity: 1;
+            }
+
+        /*--------------------------------------------------------------
+        # Disable AOS delay on mobile
+        --------------------------------------------------------------*/
+        @media screen and (max-width: 768px) {
+            [data-aos-delay] {
+                transition-delay: 0 !important;
+            }
+        }
+        /*--------------------------------------------------------------
+        # Header
+        --------------------------------------------------------------*/
+        #header {
+            height: 70px;
+            transition: all 0.5s;
+            z-index: 997;
+            transition: all 0.5s;
+            background: rgba(42, 44, 57, 0.9);
+        }
+
+            #header.header-transparent {
+                background: transparent;
+            }
+
+            #header.header-scrolled {
+                background: rgba(42, 44, 57, 0.9);
+            }
+
+            #header .logo h1 {
+                font-size: 28px;
+                margin: 0;
+                padding: 0;
+                line-height: 1;
+                font-weight: 700;
+                letter-spacing: 1px;
+            }
+
+                #header .logo h1 a, #header .logo h1 a:hover {
+                    color: #fff;
+                    text-decoration: none;
+                }
+
+            #header .logo img {
+                padding: 0;
+                margin: 0;
+                max-height: 40px;
+            }
+
+        /*--------------------------------------------------------------
+        # Navigation Menu
+        --------------------------------------------------------------*/
+        /**
+        * Desktop Navigation
+        */
+        .navbar {
+            padding: 0;
+        }
+
+            .navbar ul {
+                margin: 0;
+                display: flex;
+                list-style: none;
+                align-items: center;
+                padding: 0;
+            }
+
+            .navbar li {
+                position: relative;
+            }
+
+            .navbar a, .navbar a:focus {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 5px 15px 7px 15px;
+                margin-left: 5px;
+                font-size: 14px;
+                color: #000;
+                white-space: nowrap;
+                transition: 0.3s;
+            }
+
+                .navbar a i, .navbar a:focus i {
+                    font-size: 12px;
+                    line-height: 0;
+                    margin-left: 5px;
+                }
+
+                .navbar a:hover, .navbar .active, .navbar .active:focus, .navbar li:hover > a {
+                    background: rgba(255,255,255,.1);
+                }
+
+            .navbar .dropdown ul {
+                display: block;
+                position: absolute;
+                left: 5px;
+                top: calc(100% + 30px);
+                margin: 17px 0 0 0;
+                padding: 10px 0;
+                z-index: 99;
+                opacity: 0;
+                visibility: hidden;
+                background: #000;
+                transition: 0.3s;
+            }
+
+                .navbar .dropdown ul li {
+                    min-width: 200px;
+                }
+
+                .navbar .dropdown ul a {
+                    padding: 10px 20px;
+                    color: white;
+                    margin: 0 5px;
+                    font-size: 14px;
+                }
+
+                    .navbar .dropdown ul a i {
+                        font-size: 12px;
+                    }
+
+                    .navbar .dropdown ul a:hover, .navbar .dropdown ul .active:hover, .navbar .dropdown ul li:hover > a {
+                        color: #fff;
+                    }
+
+            .navbar .dropdown:hover > ul {
+                opacity: 1;
+                top: 100%;
+                visibility: visible;
+            }
+
+            .navbar .dropdown .dropdown ul {
+                top: 0;
+                left: calc(100% - 30px);
+                visibility: hidden;
+            }
+
+            .navbar .dropdown .dropdown:hover > ul {
+                opacity: 1;
+                top: 0;
+                left: 100%;
+                visibility: visible;
+            }
+
+        @media (max-width: 1366px) {
+            .navbar .dropdown .dropdown ul {
+                left: -90%;
+            }
+
+            .navbar .dropdown .dropdown:hover > ul {
+                left: -100%;
+            }
+        }
+
+        /**
+        * Mobile Navigation
+        */
+        .mobile-nav-toggle {
+            color: #000;
+            font-size: 28px;
+            cursor: pointer;
+            display: none;
+            line-height: 0;
+            transition: 0.5s;
+        }
+
+        @media (max-width: 991px) {
+            .mobile-nav-toggle {
+                display: block;
+            }
+
+            .navbar ul {
+                display: none;
+            }
+        }
+
+        .navbar-mobile {
+            position: absolute;
+            overflow: hidden;
+            top: 0px;
+            right: 0;
+            left: 0;
+            bottom: 0;
+            background: rgb(0,0,0);
+            transition: 0.3s;
+            z-index: 999;
+        }
+
+            .navbar-mobile .mobile-nav-toggle {
+                position: absolute;
+                top: 0;
+                right: 15px;
+                color: white;
+            }
+
+            .navbar-mobile ul {
+                display: block;
+                position: absolute;
+                top: 55px;
+                right: 15px;
+                bottom: 15px;
+                left: 15px;
+                padding: 10px 0;
+                background-color: rgba(255,255,255,.0001);
+                overflow-y: auto;
+                transition: 0.3s;
+            }
+
+            .navbar-mobile a, .navbar-mobile a:focus {
+                padding: 10px 20px;
+                margin: 5px;
+                font-size: 15px;
+                color: white;
+            }
+
+                .navbar-mobile a:hover, .navbar-mobile .active, .navbar-mobile li:hover > a {
+                    color: #fff;
+                }
+
+            .navbar-mobile .getstarted, .navbar-mobile .getstarted:focus {
+                margin: 15px;
+            }
+
+            .navbar-mobile .dropdown ul {
+                position: static;
+                display: none;
+                margin: 10px 20px;
+                padding: 10px 0;
+                z-index: 99;
+                opacity: 1;
+                visibility: visible;
+                background: rgba(255,255,255,.0001);
+                box-shadow: 0px 0px 30px rgba(127, 137, 161, 0.25);
+            }
+
+                .navbar-mobile .dropdown ul li {
+                    min-width: 200px;
+                }
+
+                .navbar-mobile .dropdown ul a {
+                    padding: 10px 20px;
+                }
+
+                    .navbar-mobile .dropdown ul a i {
+                        font-size: 12px;
+                    }
+
+                    .navbar-mobile .dropdown ul a:hover, .navbar-mobile .dropdown ul .active:hover, .navbar-mobile .dropdown ul li:hover > a {
+                        color: #fff;
+                    }
+
+            .navbar-mobile .dropdown > .dropdown-active {
+                display: block;
+            }
+
+        /*--------------------------------------------------------------
+        # Hero Section
+        --------------------------------------------------------------*/
+        #hero {
+            width: 100%;
+            overflow: hidden;
+            position: sticky;
+            padding: 0;
+        }
+
+            #hero .carousel-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                text-align: center;
+                position: relative;
+                height: 70vh;
+                padding-top: 60px;
+            }
+
+            #hero h2 {
+                color: #fff;
+                margin-bottom: 30px;
+                font-size: 48px;
+                font-weight: 700;
+            }
+
+            #hero p {
+                width: 80%;
+                -webkit-animation-delay: 0.4s;
+                animation-delay: 0.4s;
+                margin: 0 auto 30px auto;
+                color: #fff;
+            }
+
+            #hero .carousel-control-prev, #hero .carousel-control-next {
+                width: 10%;
+                color: #000;
+            }
+
+            #hero .carousel-control-next-icon, #hero .carousel-control-prev-icon {
+                background: none;
+                font-size: 48px;
+                line-height: 1;
+                width: auto;
+                height: auto;
+            }
+
+            #hero .btn-get-started {
+                font-family: "Raleway", sans-serif;
+                font-weight: 500;
+                font-size: 14px;
+                letter-spacing: 1px;
+                display: inline-block;
+                padding: 12px 32px;
+                border-radius: 50px;
+                transition: 0.5s;
+                line-height: 1;
+                margin: 10px;
+                color: #fff;
+                -webkit-animation-delay: 0.8s;
+                animation-delay: 0.8s;
+                border: 2px solid rgba(255,255,255,.1);
+            }
+
+                #hero .btn-get-started:hover {
+                    background: rgba(0,0,0,.1);
+                    color: #fff;
+                    text-decoration: none;
+                }
+
+        @media (min-width: 1024px) {
+            #hero p {
+                width: 60%;
+            }
+
+            #hero .carousel-control-prev, #hero .carousel-control-next {
+                width: 5%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            #hero .carousel-container {
+                height: 90vh;
+            }
+
+            #hero h2 {
+                font-size: 28px;
+            }
+        }
+
+        .hero-waves {
+            display: block;
+            width: 100%;
+            height: 60px;
+            position: relative;
+        }
+
+        .wave1 use {
+            -webkit-animation: move-forever1 10s linear infinite;
+            animation: move-forever1 10s linear infinite;
+            -webkit-animation-delay: -2s;
+            animation-delay: -2s;
+        }
+
+        .wave2 use {
+            -webkit-animation: move-forever2 8s linear infinite;
+            animation: move-forever2 8s linear infinite;
+            -webkit-animation-delay: -2s;
+            animation-delay: -2s;
+        }
+
+        .wave3 use {
+            -webkit-animation: move-forever3 6s linear infinite;
+            animation: move-forever3 6s linear infinite;
+            -webkit-animation-delay: -2s;
+            animation-delay: -2s;
+        }
+
+        @-webkit-keyframes move-forever1 {
+            0% {
+                transform: translate(85px, 0%);
+            }
+
+            100% {
+                transform: translate(-90px, 0%);
+            }
+        }
+
+        @keyframes move-forever1 {
+            0% {
+                transform: translate(85px, 0%);
+            }
+
+            100% {
+                transform: translate(-90px, 0%);
+            }
+        }
+
+        @-webkit-keyframes move-forever2 {
+            0% {
+                transform: translate(-90px, 0%);
+            }
+
+            100% {
+                transform: translate(85px, 0%);
+            }
+        }
+
+        @keyframes move-forever2 {
+            0% {
+                transform: translate(-90px, 0%);
+            }
+
+            100% {
+                transform: translate(85px, 0%);
+            }
+        }
+
+        @-webkit-keyframes move-forever3 {
+            0% {
+                transform: translate(-90px, 0%);
+            }
+
+            100% {
+                transform: translate(85px, 0%);
+            }
+        }
+
+        @keyframes move-forever3 {
+            0% {
+                transform: translate(-90px, 0%);
+            }
+
+            100% {
+                transform: translate(85px, 0%);
+            }
+        }
+        /*--------------------------------------------------------------
+        # Sections General
+        --------------------------------------------------------------*/
+        section {
+            padding: 60px 0;
+            overflow: hidden;
+        }
+
+        .section-title {
+            padding-bottom: 40px;
+        }
+
+            .section-title h2 {
+                font-size: 14px;
+                font-weight: 500;
+                padding: 0;
+                line-height: 1px;
+                margin: 0 0 5px 0;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+                color: #aaaaaa;
+                font-family: "Poppins", sans-serif;
+            }
+
+                .section-title h2::after {
+                    content: "";
+                    width: 120px;
+                    height: 1px;
+                    display: inline-block;
+                    background: #fd9042;
+                    margin: 4px 10px;
+                }
+
+            .section-title p {
+                margin: 0;
+                margin: 0;
+                font-size: 36px;
+                font-weight: 700;
+                text-transform: uppercase;
+                font-family: "Poppins", sans-serif;
+                color: #2a2c39;
+            }
+
+        /*--------------------------------------------------------------
+        # About
+        --------------------------------------------------------------*/
+        .about {
+            padding-top: 80px;
+        }
+
+            .about .content h3 {
+                font-weight: 600;
+                font-size: 26px;
+            }
+
+            .about .content ul {
+                list-style: none;
+                padding: 0;
+            }
+
+                .about .content ul li {
+                    padding-left: 28px;
+                    position: relative;
+                }
+
+                    .about .content ul li + li {
+                        margin-top: 10px;
+                    }
+
+                .about .content ul i {
+                    position: absolute;
+                    left: 0;
+                    top: 2px;
+                    font-size: 20px;
+                    color: #000;
+                    line-height: 1;
+                }
+
+            .about .content p:last-child {
+                margin-bottom: 0;
+            }
+
+            .about .content .btn-learn-more {
+                font-family: "Raleway", sans-serif;
+                font-weight: 600;
+                font-size: 14px;
+                letter-spacing: 1px;
+                display: inline-block;
+                padding: 12px 32px;
+                border-radius: 5px;
+                transition: 0.3s;
+                line-height: 1;
+                color: #000;
+                -webkit-animation-delay: 0.8s;
+                animation-delay: 0.8s;
+                margin-top: 6px;
+                border: 2px solid rgb(0,0,0);
+            }
+
+                .about .content .btn-learn-more:hover {
+                    background: #fff;
+                    color: #000;
+                    text-decoration: none;
+                }
+
+        /*--------------------------------------------------------------
+        # Features
+        --------------------------------------------------------------*/
+        .features .nav-tabs {
+            border: 0;
+        }
+
+        .features .nav-link {
+            border: 1px solid #d4d6df;
+            padding: 15px;
+            transition: 0.3s;
+            color: #2a2c39;
+            border-radius: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+            .features .nav-link i {
+                padding-right: 15px;
+                font-size: 48px;
+            }
+
+            .features .nav-link h4 {
+                font-size: 18px;
+                font-weight: 600;
+                margin: 0;
+            }
+
+            .features .nav-link:hover {
+                color: rgba(255,255,255,.1);
+            }
+
+            .features .nav-link.active {
+                background: rgba(255,255,255,.1);
+                color: #fff;
+                border-color: rgba(255,255,255,.1);
+            }
+
+        @media (max-width: 768px) {
+            .features .nav-link i {
+                padding: 0;
+                line-height: 1;
+                font-size: 36px;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .features .nav-link {
+                padding: 15px;
+            }
+
+                .features .nav-link i {
+                    font-size: 24px;
+                }
+        }
+
+        .features .tab-content {
+            margin-top: 30px;
+        }
+
+        .features .tab-pane h3 {
+            font-weight: 600;
+            font-size: 26px;
+        }
+
+        .features .tab-pane ul {
+            list-style: none;
+            padding: 0;
+        }
+
+            .features .tab-pane ul li {
+                padding-bottom: 10px;
+            }
+
+            .features .tab-pane ul i {
+                font-size: 20px;
+                padding-right: 4px;
+                color: rgba(255,255,255,.1);
+            }
+
+        .features .tab-pane p:last-child {
+            margin-bottom: 0;
+        }
+
+        /*--------------------------------------------------------------
+        # Cta
+        --------------------------------------------------------------*/
+        .cta {
+            background: #2a2c39;
+            padding: 80px 0;
+        }
+
+            .cta h3 {
+                color: #fff;
+                font-size: 28px;
+                font-weight: 700;
+            }
+
+            .cta p {
+                color: #fff;
+            }
+
+            .cta .cta-btn {
+                font-family: "Raleway", sans-serif;
+                text-transform: uppercase;
+                font-weight: 700;
+                font-size: 14px;
+                letter-spacing: 1px;
+                display: inline-block;
+                padding: 12px 30px;
+                border-radius: 50px;
+                transition: 0.5s;
+                margin: 10px;
+                color: #fff;
+                background: rgba(255,255,255,.1);
+            }
+
+                .cta .cta-btn:hover {
+                    background: #fff;
+                    color: rgba(255,255,255,.1);
+                }
+
+        @media (max-width: 1024px) {
+            .cta {
+                background-attachment: scroll;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .cta .cta-btn-container {
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+            }
+        }
+
+        /*--------------------------------------------------------------
+        # Services
+        --------------------------------------------------------------*/
+        .services .icon-box {
+            padding: 30px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            background: #fff;
+            box-shadow: 0 2px 29px 0 rgba(68, 88, 144, 0.12);
+            transition: all 0.4s ease-in-out;
+            width: 100%;
+            height: 100%;
+        }
+
+            .services .icon-box:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 2px 35px 0 rgba(68, 88, 144, 0.2);
+            }
+
+        .services .icon {
+            position: absolute;
+            left: -20px;
+            top: calc(50% - 30px);
+        }
+
+            .services .icon i {
+                font-size: 64px;
+                line-height: 1;
+                transition: 0.5s;
+            }
+
+        .services .title {
+            margin-left: 40px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+            .services .title a {
+                color: #2a2c39;
+                transition: ease-in-out 0.3s;
+            }
+
+                .services .title a:hover {
+                    color: rgba(255,255,255,.1);
+                }
+
+        .services .description {
+            font-size: 14px;
+            margin-left: 40px;
+            line-height: 24px;
+            margin-bottom: 0;
+        }
+
+        /*--------------------------------------------------------------
+        # Portfolio
+        --------------------------------------------------------------*/
+        .portfolio #portfolio-flters {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+            .portfolio #portfolio-flters li {
+                cursor: pointer;
+                display: inline-block;
+                margin: 0 0 10px 10px;
+                font-size: 16px;
+                font-weight: 500;
+                line-height: 1;
+                text-transform: uppercase;
+                color: #444444;
+                transition: all 0.3s ease-in-out;
+            }
+
+                .portfolio #portfolio-flters li::before {
+                    content: "[";
+                    margin-right: 6px;
+                    color: #fff;
+                    font-size: 18px;
+                    font-weight: 400;
+                    transition: all 0.3s ease-in-out;
+                }
+
+                .portfolio #portfolio-flters li::after {
+                    content: "]";
+                    margin-left: 6px;
+                    color: #fff;
+                    font-size: 18px;
+                    font-weight: 400;
+                    transition: all 0.3s ease-in-out;
+                }
+
+                .portfolio #portfolio-flters li:hover, .portfolio #portfolio-flters li.filter-active {
+                    color: rgba(255,255,255,.1);
+                }
+
+                    .portfolio #portfolio-flters li.filter-active::before, .portfolio #portfolio-flters li.filter-active::after {
+                        color: rgba(255,255,255,.1);
+                    }
+
+        .portfolio .portfolio-item {
+            margin-bottom: 30px;
+        }
+
+            .portfolio .portfolio-item .portfolio-img {
+                overflow: hidden;
+            }
+
+                .portfolio .portfolio-item .portfolio-img img {
+                    transition: all 0.8s ease-in-out;
+                }
+
+            .portfolio .portfolio-item .portfolio-info {
+                opacity: 0;
+                position: absolute;
+                left: 15px;
+                bottom: 0;
+                z-index: 3;
+                right: 15px;
+                transition: all ease-in-out 0.3s;
+                background: rgba(0, 0, 0, 0.5);
+                padding: 10px 15px;
+            }
+
+                .portfolio .portfolio-item .portfolio-info h4 {
+                    font-size: 18px;
+                    color: #fff;
+                    font-weight: 600;
+                    color: #fff;
+                    margin-bottom: 0px;
+                }
+
+                .portfolio .portfolio-item .portfolio-info p {
+                    color: #fedac0;
+                    font-size: 14px;
+                    margin-bottom: 0;
+                }
+
+                .portfolio .portfolio-item .portfolio-info .preview-link, .portfolio .portfolio-item .portfolio-info .details-link {
+                    position: absolute;
+                    right: 40px;
+                    font-size: 24px;
+                    top: calc(50% - 18px);
+                    color: #fff;
+                    transition: 0.3s;
+                }
+
+                    .portfolio .portfolio-item .portfolio-info .preview-link:hover, .portfolio .portfolio-item .portfolio-info .details-link:hover {
+                        color: #fd9f5b;
+                    }
+
+                .portfolio .portfolio-item .portfolio-info .details-link {
+                    right: 10px;
+                }
+
+            .portfolio .portfolio-item .portfolio-links {
+                opacity: 0;
+                left: 0;
+                right: 0;
+                text-align: center;
+                z-index: 3;
+                position: absolute;
+                transition: all ease-in-out 0.3s;
+            }
+
+                .portfolio .portfolio-item .portfolio-links a {
+                    color: #fff;
+                    margin: 0 2px;
+                    font-size: 28px;
+                    display: inline-block;
+                    transition: 0.3s;
+                }
+
+                    .portfolio .portfolio-item .portfolio-links a:hover {
+                        color: #fd9f5b;
+                    }
+
+            .portfolio .portfolio-item:hover .portfolio-img img {
+                transform: scale(1.2);
+            }
+
+            .portfolio .portfolio-item:hover .portfolio-info {
+                opacity: 1;
+            }
+
+        /*--------------------------------------------------------------
+        # Portfolio Details
+        --------------------------------------------------------------*/
+        .portfolio-details {
+            padding-top: 40px;
+        }
+
+            .portfolio-details .portfolio-details-slider img {
+                width: 100%;
+            }
+
+            .portfolio-details .portfolio-details-slider .swiper-pagination {
+                margin-top: 20px;
+                position: relative;
+            }
+
+                .portfolio-details .portfolio-details-slider .swiper-pagination .swiper-pagination-bullet {
+                    width: 12px;
+                    height: 12px;
+                    background-color: #fff;
+                    opacity: 1;
+                    border: 1px solid rgba(255,255,255,.1);
+                }
+
+                .portfolio-details .portfolio-details-slider .swiper-pagination .swiper-pagination-bullet-active {
+                    background-color: rgba(255,255,255,.1);
+                }
+
+            .portfolio-details .portfolio-info {
+                padding: 30px;
+                box-shadow: 0px 0 30px rgba(42, 44, 57, 0.08);
+            }
+
+                .portfolio-details .portfolio-info h3 {
+                    font-size: 22px;
+                    font-weight: 700;
+                    margin-bottom: 20px;
+                    padding-bottom: 20px;
+                    border-bottom: 1px solid #eee;
+                }
+
+                .portfolio-details .portfolio-info ul {
+                    list-style: none;
+                    padding: 0;
+                    font-size: 15px;
+                }
+
+                    .portfolio-details .portfolio-info ul li + li {
+                        margin-top: 10px;
+                    }
+
+            .portfolio-details .portfolio-description {
+                padding-top: 30px;
+            }
+
+                .portfolio-details .portfolio-description h2 {
+                    font-size: 26px;
+                    font-weight: 700;
+                    margin-bottom: 20px;
+                }
+
+                .portfolio-details .portfolio-description p {
+                    padding: 0;
+                }
+
+        /*--------------------------------------------------------------
+        # Testimonials
+        --------------------------------------------------------------*/
+        .testimonials .testimonials-carousel, .testimonials .testimonials-slider {
+            overflow: hidden;
+        }
+
+        .testimonials .testimonial-item {
+            box-sizing: content-box;
+            padding: 30px 30px 0 30px;
+            margin: 30px 15px;
+            text-align: center;
+            min-height: 350px;
+            box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
+        }
+
+            .testimonials .testimonial-item .testimonial-img {
+                width: 90px;
+                border-radius: 50%;
+                border: 4px solid #fff;
+                margin: 0 auto;
+            }
+
+            .testimonials .testimonial-item h3 {
+                font-size: 18px;
+                font-weight: bold;
+                margin: 10px 0 5px 0;
+                color: #111;
+            }
+
+            .testimonials .testimonial-item h4 {
+                font-size: 14px;
+                color: #999;
+                margin: 0;
+            }
+
+            .testimonials .testimonial-item .quote-icon-left, .testimonials .testimonial-item .quote-icon-right {
+                color: #fedac0;
+                font-size: 26px;
+            }
+
+            .testimonials .testimonial-item .quote-icon-left {
+                display: inline-block;
+                left: -5px;
+                position: relative;
+            }
+
+            .testimonials .testimonial-item .quote-icon-right {
+                display: inline-block;
+                right: -5px;
+                position: relative;
+                top: 10px;
+            }
+
+            .testimonials .testimonial-item p {
+                font-style: italic;
+                margin: 0 auto 15px auto;
+            }
+
+        .testimonials .swiper-pagination {
+            margin-top: 20px;
+            position: relative;
+        }
+
+            .testimonials .swiper-pagination .swiper-pagination-bullet {
+                width: 12px;
+                height: 12px;
+                background-color: #fff;
+                opacity: 1;
+                border: 1px solid rgba(255,255,255,.1);
+            }
+
+            .testimonials .swiper-pagination .swiper-pagination-bullet-active {
+                background-color: rgba(255,255,255,.1);
+            }
+
+        /*--------------------------------------------------------------
+        # Pricing
+        --------------------------------------------------------------*/
+        .pricing .box {
+            padding: 20px;
+            background: #fff;
+            text-align: center;
+            box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.12);
+            border-radius: 5px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing h3 {
+            font-weight: 400;
+            margin: -20px -20px 25px -20px;
+            padding: 30px 15px;
+            font-size: 18px;
+            font-weight: 600;
+            color: #777777;
+            background: #f8f8f8;
+        }
+
+        .pricing h4 {
+            font-size: 36px;
+            color: rgba(255,255,255,.1);
+            font-weight: 600;
+            font-family: "Poppins", sans-serif;
+            margin-bottom: 20px;
+        }
+
+            .pricing h4 sup {
+                font-size: 20px;
+                top: -15px;
+                left: -3px;
+            }
+
+            .pricing h4 span {
+                color: #bababa;
+                font-size: 16px;
+                font-weight: 300;
+            }
+
+        .pricing ul {
+            padding: 0;
+            list-style: none;
+            color: #444444;
+            text-align: center;
+            line-height: 20px;
+            font-size: 14px;
+        }
+
+            .pricing ul li {
+                padding-bottom: 16px;
+            }
+
+            .pricing ul i {
+                color: rgba(255,255,255,.1);
+                font-size: 18px;
+                padding-right: 4px;
+            }
+
+            .pricing ul .na {
+                color: #ccc;
+                text-decoration: line-through;
+            }
+
+        .pricing .btn-wrap {
+            margin: 20px -20px -20px -20px;
+            padding: 20px 15px;
+            background: #f8f8f8;
+            text-align: center;
+        }
+
+        .pricing .btn-buy {
+            background: rgba(255,255,255,.1);
+            display: inline-block;
+            padding: 8px 35px 10px 35px;
+            border-radius: 50px;
+            color: #fff;
+            transition: none;
+            font-size: 14px;
+            font-weight: 400;
+            font-family: "Raleway", sans-serif;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+            .pricing .btn-buy:hover {
+                background: #fc8129;
+            }
+
+        .pricing .featured {
+            border: 2px solid rgba(255,255,255,.1);
+        }
+
+            .pricing .featured h3 {
+                color: #fff;
+                background: rgba(255,255,255,.1);
+            }
+
+        .pricing .advanced {
+            width: 200px;
+            position: absolute;
+            top: 18px;
+            right: -68px;
+            transform: rotate(45deg);
+            z-index: 1;
+            font-size: 14px;
+            padding: 1px 0 3px 0;
+            background: rgba(255,255,255,.1);
+            color: #fff;
+        }
+
+        /*--------------------------------------------------------------
+        # F.A.Q
+        --------------------------------------------------------------*/
+        .faq {
+            padding: 60px 0;
+        }
+
+            .faq .faq-list {
+                padding: 0;
+                list-style: none;
+            }
+
+                .faq .faq-list li {
+                    border-bottom: 1px solid #ececf1;
+                    margin-bottom: 20px;
+                    padding-bottom: 20px;
+                }
+
+                .faq .faq-list .question {
+                    display: block;
+                    position: relative;
+                    font-family: rgba(255,255,255,.1);
+                    font-size: 18px;
+                    line-height: 24px;
+                    font-weight: 400;
+                    padding-left: 25px;
+                    cursor: pointer;
+                    color: #bd5102;
+                    transition: 0.3s;
+                }
+
+                .faq .faq-list i {
+                    font-size: 16px;
+                    position: absolute;
+                    left: 0;
+                    top: -2px;
+                }
+
+                .faq .faq-list p {
+                    margin-bottom: 0;
+                    padding: 10px 0 0 25px;
+                }
+
+                .faq .faq-list .icon-show {
+                    display: none;
+                }
+
+                .faq .faq-list .collapsed {
+                    color: black;
+                }
+
+                    .faq .faq-list .collapsed:hover {
+                        color: rgba(255,255,255,.1);
+                    }
+
+                    .faq .faq-list .collapsed .icon-show {
+                        display: inline-block;
+                        transition: 0.6s;
+                    }
+
+                    .faq .faq-list .collapsed .icon-close {
+                        display: none;
+                        transition: 0.6s;
+                    }
+
+        /*--------------------------------------------------------------
+        # Team
+        --------------------------------------------------------------*/
+        .team {
+            background: #fff;
+            padding: 60px 0;
+        }
+
+            .team .member {
+                margin-bottom: 20px;
+                overflow: hidden;
+                border-radius: 5px;
+                background: #fff;
+                box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+            }
+
+                .team .member .member-img {
+                    position: relative;
+                    overflow: hidden;
+                }
+
+                .team .member .social {
+                    position: absolute;
+                    left: 0;
+                    bottom: 30px;
+                    right: 0;
+                    opacity: 0;
+                    transition: ease-in-out 0.3s;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                    .team .member .social a {
+                        transition: color 0.3s;
+                        margin: 0 3px;
+                        border-radius: 50px;
+                        width: 36px;
+                        height: 36px;
+                        background: rgba(239, 102, 3, 0.8);
+                        transition: ease-in-out 0.3s;
+                        color: #fff;
+                        display: inline-flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
+
+                        .team .member .social a:hover {
+                            background: #fc8129;
+                        }
+
+                    .team .member .social i {
+                        font-size: 18px;
+                        line-height: 0;
+                    }
+
+                .team .member .member-info {
+                    padding: 25px 15px;
+                }
+
+                    .team .member .member-info h4 {
+                        font-weight: 700;
+                        margin-bottom: 5px;
+                        font-size: 18px;
+                        color: #2a2c39;
+                    }
+
+                    .team .member .member-info span {
+                        display: block;
+                        font-size: 13px;
+                        font-weight: 400;
+                        color: #aaaaaa;
+                    }
+
+                    .team .member .member-info p {
+                        font-style: italic;
+                        font-size: 14px;
+                        line-height: 26px;
+                        color: #777777;
+                    }
+
+                .team .member:hover .social {
+                    opacity: 1;
+                    bottom: 15px;
+                }
+
+        /*--------------------------------------------------------------
+        # Contact
+        --------------------------------------------------------------*/
+        .contact .info {
+            width: 100%;
+            background: #fff;
+        }
+
+            .contact .info i {
+                font-size: 20px;
+                color: rgba(255,255,255,.1);
+                float: left;
+                width: 44px;
+                height: 44px;
+                background: #ffecde;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 50px;
+                transition: all 0.3s ease-in-out;
+            }
+
+            .contact .info h4 {
+                padding: 0 0 0 60px;
+                font-size: 22px;
+                font-weight: 600;
+                margin-bottom: 5px;
+                color: #2a2c39;
+            }
+
+            .contact .info p {
+                padding: 0 0 0 60px;
+                margin-bottom: 0;
+                font-size: 14px;
+                color: #555974;
+            }
+
+            .contact .info .email, .contact .info .phone {
+                margin-top: 40px;
+            }
+
+                .contact .info .email:hover i, .contact .info .address:hover i, .contact .info .phone:hover i {
+                    background: rgba(255,255,255,.1);
+                    color: #fff;
+                }
+
+        .contact .php-email-form {
+            width: 100%;
+            background: #fff;
+        }
+
+            .contact .php-email-form .form-group {
+                padding-bottom: 8px;
+            }
+
+            .contact .php-email-form .error-message {
+                display: none;
+                color: #fff;
+                background: #ed3c0d;
+                text-align: left;
+                padding: 15px;
+                font-weight: 600;
+            }
+
+                .contact .php-email-form .error-message br + br {
+                    margin-top: 25px;
+                }
+
+            .contact .php-email-form .sent-message {
+                display: none;
+                color: #fff;
+                background: #18d26e;
+                text-align: center;
+                padding: 15px;
+                font-weight: 600;
+            }
+
+            .contact .php-email-form .loading {
+                display: none;
+                background: #fff;
+                text-align: center;
+                padding: 15px;
+            }
+
+                .contact .php-email-form .loading:before {
+                    content: "";
+                    display: inline-block;
+                    border-radius: 50%;
+                    width: 24px;
+                    height: 24px;
+                    margin: 0 10px -6px 0;
+                    border: 3px solid #18d26e;
+                    border-top-color: #eee;
+                    -webkit-animation: animate-loading 1s linear infinite;
+                    animation: animate-loading 1s linear infinite;
+                }
+
+            .contact .php-email-form input, .contact .php-email-form textarea {
+                border-radius: 0;
+                box-shadow: none;
+                font-size: 14px;
+            }
+
+            .contact .php-email-form input {
+                height: 44px;
+            }
+
+            .contact .php-email-form textarea {
+                padding: 10px 12px;
+            }
+
+            .contact .php-email-form button[type=submit] {
+                background: rgba(255,255,255,.1);
+                border: 0;
+                padding: 10px 24px;
+                color: #fff;
+                transition: 0.4s;
+                border-radius: 50px;
+            }
+
+                .contact .php-email-form button[type=submit]:hover {
+                    background: #fc8129;
+                }
+
+        @-webkit-keyframes animate-loading {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes animate-loading {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /*--------------------------------------------------------------
+        # Breadcrumbs
+        --------------------------------------------------------------*/
+        .breadcrumbs {
+            padding: 15px 0;
+            margin-top: 70px;
+            background: #f7f8f9;
+            min-height: 40px;
+        }
+
+            .breadcrumbs h2 {
+                font-size: 28px;
+                font-weight: 400;
+                margin: 0;
+            }
+
+            .breadcrumbs ol {
+                display: flex;
+                flex-wrap: wrap;
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                font-size: 14px;
+            }
+
+        @media (max-width: 992px) {
+            .breadcrumbs ol {
+                margin-top: 10px;
+            }
+        }
+
+        .breadcrumbs ol li + li {
+            padding-left: 10px;
+        }
+
+            .breadcrumbs ol li + li::before {
+                display: inline-block;
+                padding-right: 10px;
+                color: #404356;
+                content: "/";
+            }
+
+        @media (max-width: 768px) {
+            .breadcrumbs .d-flex {
+                display: block !important;
+            }
+
+            .breadcrumbs ol {
+                display: block;
+            }
+
+                .breadcrumbs ol li {
+                    display: inline-block;
+                }
+        }
+
+        /*--------------------------------------------------------------
+        # Footer
+        --------------------------------------------------------------*/
+        #footer {
+            background: #14151c;
+            color: #fff;
+            font-size: 14px;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+            #footer h3 {
+                font-size: 36px;
+                font-weight: 700;
+                color: #fff;
+                position: relative;
+                font-family: "Poppins", sans-serif;
+                padding: 0;
+                margin: 0 0 15px 0;
+            }
+
+            #footer p {
+                font-size: 15;
+                font-style: italic;
+                padding: 0;
+                margin: 0 0 40px 0;
+            }
+
+            #footer .social-links {
+                margin: 0 0 40px 0;
+            }
+
+                #footer .social-links a {
+                    font-size: 18px;
+                    display: inline-block;
+                    background: rgba(255,255,255,.1);
+                    color: #fff;
+                    line-height: 1;
+                    padding: 8px 0;
+                    margin-right: 4px;
+                    border-radius: 50%;
+                    text-align: center;
+                    width: 36px;
+                    height: 36px;
+                    transition: 0.3s;
+                }
+
+                    #footer .social-links a:hover {
+                        background: #bd5102;
+                        color: #fff;
+                        text-decoration: none;
+                    }
+
+            #footer .copyright {
+                margin: 0 0 5px 0;
+            }
+
+            #footer .credits {
+                font-size: 13px;
+            }
+
+        #mann {
+            background-image: url('Cartoon man and robot sitting at laptops in workplace together.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+    <style>
+
+
+        .search {
+            margin-left: 5px;
+            margin-top: 5px;
+            border: 0.1px solid gray;
+            border-radius: 20px;
+            width: max-content;
+            overflow: hidden;
+        }
+
+        button {
+            border: none;
+            cursor: pointer;
+            background-color: white;
+        }
+
+            button i {
+                height: 20px;
+                width: 25px;
+                color: rgb(63, 21, 21);
+                margin-right: 7px;
+            }
+
+        input {
+            height: 35px;
+            margin-left: 5px;
+            border: none;
+            text-align: center;
+            width: 200px;
+            transition: width 0.5s;
+        }
+    </style>
+
+</head>
+
+<body oncontextmenu="return false">
+    <!--<div id="ad" style="margin:auto;">
+        <h5 style="font-size:150%;font-weight:100;">
+            <a href="#" class="text-center text-white btn btn-active" id="but" style="float:left;cursor:pointer;">  <i class="bi bi-arrow-up"></i></a>
+            Hurry up, the price will change soon
+            <a href="PFACourse.html" class="btn btn-dark btn-sm" style="   font-family: 'Raleway', sans-serif;">Click here to subscribe  </a>
+        </h5>
+
+    </div>-->
+    <div style="">
+        <!-- ======= Header ======= -->
+        <header id="header" class="d-flex align-items-center  header-transparent " style="top: 100px;background-color:rgba(255,255,255,.1);
+
+      ">
+            <div class="container d-flex align-items-center justify-content-between">
+                <!--<img src="2020-01.png" width="90" height="90" />-->
+                <!--<img src="ش-01.png" width="80" height="75"/>-->
+                <div class="logoo">
+                    <h1>
+
+                        <a class="navbar-brand" href="#">
+                            <img src="ش-01.png" width="80" height="75" />
+
+
+                        </a>
+                        <a href="HafezAcademyAr.html" id="lang" class="btn bi-skip-backward-btn-fill " style="color:black;font-size:70%;">  ع </a>
+                        <a href="#" class="text-center  btn btn-active btn btn-dark" style="display:none;" id="sho">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-down-circle-fill" viewBox="0 0 16 16">
+                                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM8.5 4.5a.5.5 0 0 0-1 0v5.793L5.354 8.146a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V4.5z" />
+                            </svg>
+                        </a>
+                    </h1>
+                </div>
+                <!-- Uncomment below if you prefer to use an image logo -->
+                <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+
+                <nav id="navbar" class="navbar">
+                    <ul>
+                        <li>
+                            <a class="nav-link scrollto" href="https://youtube.com/c/Englishcommerce">
+                                <div class="dropdown">
+                                    <img src="youtube (6).png" id="image" /> <div class="dropdown-content text-center">
+                                        <p class="text-center" style=" min-width: 260px;">Hafez Academy YouTube Channel</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.facebook.com/Hafez-Academy-105036561935009/" target="_blank" style="text-decoration:none;" class="nav-link scrollto">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16" style="color: #06517a;">
+                                    <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com/hafezacademy1?igshid=NTc4MTIwNjQ2YQ==" target="_blank" style="text-decoration:none;" class="nav-link scrollto">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16" style="color: #06517a;">
+                                    <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://twitter.com/HafezAcademy" target="_blank" style="text-decoration:none;" class="nav-link scrollto">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16" style="color: #06517a;">
+                                    <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z" />
+                                </svg>
+                            </a>
+
+
+
+                        </li>
+
+                        <!--<li>
+                            <a class="nav-link scrollto" href="#">
+                                <div class="dropdown">
+                                    <i class="bi bi-search" id="searchhh" onClick="document.location.reload(true)"></i>   <input type="text" placeholder="search....... ">
+                                    <div class="dropdown-content text-center">
+                                        <p class="text-center" id="search" style=" min-width: 100px;">Search</p>
+                                    </div>
+                                </div>
+                                <input type="search" value="" name="searchh" placeholder="Enter your search term..." id="searchh" style="display:none" />
+                                <input type="submit" value="Search" style="display:none" id="submittt">
+
+                            </a>
+                        </li>-->
+                        <li>
+                            <a class="nav-link scrollto" href="/Users/LoginEn" id="myaccount">My Account</a>
+                        </li>
+                        <li class="dropdown">
+                            <a href="/Contacts/Create"><span>  Contact Us</span> <i class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu dropdown-menu-dark font" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a href="#about"> About Hafez Academy</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a href="/Contacts/Create">E-mail Us</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <!--<li><a href="#">Contact us else here</a></li>-->
+                            </ul>
+                        </li>
+                        <br />
+                        <li class="dropdown">
+                            <a href="#services"><span>  Our Services</span>   <i class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu dropdown-menu-dark font" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a href="#services"> Consulting Services</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a href="PFACourse.html"> Training Courses</a></li>
+                                <li><hr class="dropdown-divider"></li>
+
+                            </ul>
+                        </li>
+                        <br />
+                        <li class="dropdown">
+                            <a href="#"><span>    Courses</span>  <i class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu dropdown-menu-dark font" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a href="./PFACourse.html">PFA(Professional financial Accountant)</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a class="nav-link scrollto" href="Articles.html">
+                                Articles
+                            </a>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#"><span>  Investors</span>  <i class="bi bi-chevron-down"></i></a>
+                            <ul class="dropdown-menu dropdown-menu-dark font" aria-labelledby="navbarDropdownMenuLink">
+                                <li data-bs-toggle="modal" data-bs-target="#exampleModal"><a href="#"> Invest With Us</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li data-bs-toggle="modal" data-bs-target="#exampleModal2"><a href="#">Investor Reports</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <!--<li><a href="#">Investors In</a></li>-->
+                            </ul>
+                        </li>
+                    </ul>
+                    <i class="bi bi-list mobile-nav-toggle"></i>
+                </nav>
+            </div>
+        </header>
+
+    </div><!-- End Header -->
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" style="width:98%;align-items:center;height:150px;">
+            <div class="modal-content" style="background-color:#000;">
+                <div class="modal-header" style="background-color:#000;">
+                    <h5 class="modal-title" id="exampleModalLabel" style="color:white;font-family: 'Raleway', sans-serif;"> Hello our dear customer</h5>
+                </div>
+                <div class="modal-body" style="background-color:#000;width:100%;align-items:center;">
+                    <p style="color:white;text-align:center;font-family:  'Raleway', sans-serif; font-size:300%;">Sorry!!!<br /><span style="font-weight:500; font-family: 'Raleway', sans-serif;">The door for investment has not yet opened</span></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" style="width:98%;height:150px;align-items:center;">
+            <div class="modal-content" style="background-color:#000;">
+                <div class="modal-header" style="background-color:#000;">
+                    <h5 class="modal-title" id="exampleModalLabel" style="color:white;font-family: 'Raleway', sans-serif;">Hello our dear customer</h5>
+                </div>
+                <div class="modal-body" style="background-color:#000;width:100%;align-items:center;">
+                    <p style="color:white;text-align:center;font-family: 'Raleway', sans-serif; font-size:300%;">Sorry!!!<br /><span style="font-weight:500; font-family: 'Raleway', sans-serif;">This service is available to investors in Hafez Academy only</span></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- ======= Hero Section ======= -->
+    <div class="row" id="mann">
+
+        <section id="hero" class="d-flex flex-column justify-content-end align-items-center">
+
+            <div id="heroCarousel" data-bs-interval="5000" class="container carousel carousel-fade" data-bs-ride="carousel">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="carousel-container">
+                        <div style="background-color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.5);border-radius:10px;padding:5px;">
+                            <h2 class="animate__animated animate__fadeInDown" style="color:black;">Welcome to <span>Hafez Academy</span></h2>
+                            <h5 class="animate__animated fanimate__adeInUp" style="color:black;">
+                                Learn PFA fast and
+                                get to the top. <br />
+                                <a href="#about" class="btn-get-started btn-dark  animate__animated animate__fadeInUp scrollto" style="color:white;">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="carousel-container">
+                        <div style="background-color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.5);border-radius:10px;padding:5px;">
+                            <h2 class="animate__animated animate__fadeInDown" style="color:black;">With <span>Hafez Academy</span> </h2>
+                            <h5 class="animate__animated animate__fadeInUp" style="color:black;">
+                                Earn your Knowledge and
+                                develop your skills.
+                            </h5>
+                            <a href="#about" class="btn-get-started btn-dark  animate__animated animate__fadeInUp scrollto" style="color:white;">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="carousel-container">
+                        <div style="background-color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.5);border-radius:10px;padding:5px;">
+                            <h2 class="animate__animated animate__fadeInDown" style="color:black;">
+                                With <span>
+                                    Hafez Academy
+                                </span><br />
+                                You ask
+                                we respond!
+                            </h2>
+                            <h5 class="animate__animated animate__fadeInUp" style="color:black;">Ask our top specialists and<br /> get your answers fast while keeping control of your budget...</h5>
+                            <a href="#about" class="btn-get-started btn-dark  animate__animated animate__fadeInUp scrollto" style="color:white;">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <a class="carousel-control-prev" href="#heroCarousel" role="button" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bx bx-chevron-left" aria-hidden="true"></span>
+                </a>
+
+                <a class="carousel-control-next" href="#heroCarousel" role="button" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bx bx-chevron-right" aria-hidden="true"></span>
+                </a>
+
+            </div>
+
+            <svg class="hero-waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28 " preserveAspectRatio="none">
+                <defs>
+                    <path id="wave-path" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z">
+                </defs>
+                <g class="wave1">
+                    <use xlink:href="#wave-path" x="50" y="3" fill="rgba(255,255,255, .1)">
+                </g>
+                <g class="wave2">
+                    <use xlink:href="#wave-path" x="50" y="0" fill="rgba(255,255,255, .2)">
+                </g>
+                <g class="wave3">
+                    <use xlink:href="#wave-path" x="50" y="9" fill="#fff">
+                </g>
+            </svg>
+        </section>
+    </div>
+
+    <!--عرووووووووووووووووض-->
+    <section id="features" class="features" style=" font-family: 'Cairo', sans-serif; ">
+        <div class="container">
+            <div class="tab-content">
+                <div class="tab-pane active show" id="tab-1">
+                    <div class="row">
+
+                        <div class="col-lg-6  mt-3 mt-lg-0" style="line-height: 400%; background-color:aliceblue; text-align: center; align-items: center; ">
+
+                            <p class="fst-italic" style="background-color: #acdbf0;">
+                                <h3 style="font-size: 200%; font-weight: dark; text-align: center; background-color: #fff; color: #000; ">An irreplaceable opportunity with Hafez Academy</h3>
+                                <span style="font-size:200%;text-align:center;background-color:#fff;align-items:center;">An irreplaceable opportunity for students of the Faculty of Commerce</span>
+
+                                <br /><a class="btn  text-white rounded-pill" href="https://www.hafezacademy.com/HafezAcademy/college/" style="background-color: #3d73b1;text-align:center;align-items:center;">Read More</a>
+                            </p>
+
+                        </div>
+                        <div class="col-lg-6  text-center">
+                            <img src="Heroo.png" alt="" class="img-fluid">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <main id="main">
+
+        <!-- ======= About Section ======= -->
+        <section id="about" class="about">
+            <div class="container">
+
+                <div class="section-title" data-aos="zoom-out">
+                    <h2>About</h2>
+                    <p>Who we are</p>
+                </div>
+
+                <div class="row content" data-aos="fade-up">
+                    <div class="col-lg-6">
+                        <p>
+                            In 2019, Hafez Academic Office was established, which seeks to create a generation based on awareness with knowledge and culture that makes it able to successfully enter the labor market by providing:
+                        </p>
+                        <ul>
+                            <li><i class="ri-check-double-line"></i> Initial accounting courses to enter the labor market</li>
+                            <li><i class="ri-check-double-line"></i>Accounting at the lowest cost</li>
+                            <li><i class="ri-check-double-line"></i> Provide support to young people and work to solve their problems</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6 pt-4 pt-lg-0">
+                        <p>
+                            I also believe that in order to enjoy a successful career in today's business world, you must master IFRS and move forward with confidence in your day-to-day work. This is what we strive to present to you in a simple form.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- End About Section -->
+        <!-- ======= Features Section ======= -->
+        <main>
+
+            <div class="album">
+                <div class="container">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-md-3 g-3">
+                        <div class="col-lg-2 col-md-4">
+                            <div class="card shadow-sm">
+
+
+                                <!--<svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c" /><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>-->
+
+
+                                <img src="6573.jpg" height="350" />
+
+                                <div class="card-body" style="background-color:#dfebe9;height:250px;">
+                                    <p class="card-text">
+                                        <span style="font-size:200%;color:black;position:center"><b>PFA</b></span><br />
+                                        <span style="        color: black;
+        padding-left: 5px;
+        padding-bottom: 5px;
+        font-size: 150%;
+        background-image: url('pfa1.webp');
+">Professional Financial Accountant</span>
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center">
+
+                                        <button type="button" class="btn btn-outline-secondary rounded-pill" id="bot" style="color:black;background-color:lightgray;" onclick="clickCounter()">ShowPrice</button>
+
+                                        <a href="/Home/Index" class="btn btn-lg btn-outline-secondary rounded-pill" style="color:black;background-color:lightgray;">BUY NOW</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <br /><br /><br /><br /><br />
+                        <div class="col-lg-1" style="margin:60px;"></div>
+                        <div class="col-lg-2 col-md-4">
+                            <div class="card shadow-sm">
+                                <!--<img src="Cap.PNG" width="100%" height="300" />-->
+
+                                <img src="4359.jpg" height="350" />
+                                <div class="card-body" style="background-color:#dfebe9;height:250px">
+                                    <p class="card-text">
+                                        <span style="font-size:300%;color:black;position:center"><b>TRY</b></span><br />
+                                        <span style="color:black;padding-left:5px;padding-bottom:5px;font-size:150%;">  try it for free</span>
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <a href="Try.html" type="button" class="btn btn-lg btn-outline-secondary rounded-pill clickButton" style="color:black;background-color:lightgray;" onclick="clickButtonFunction()">TRY NOW</a>
+                                        <!--<div id='clickCounter'></div>-->
+                                        <!--<button class='clickButton' onclick="clickReset()" style="opacity:0;">Reset count</button>-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <br /><br /><br />
+                        <div class="col-lg-1" style="margin:60px;"></div>
+                        <div class="col-lg-2 col-md-4">
+                            <div class="card shadow-sm">
+                                <!--<img src="test.PNG" width="100%" height="225" />-->
+
+                                <img src="2119420.jpg" height="350" />
+
+
+                                <div class="card-body" style="background-color:#dfebe9;height:250px">
+                                    <p class="card-text">
+                                        <span style="font-size:300%;color:black;position:center">
+                                            <b>TEST</b>
+                                        </span><br />
+                                        <span style="color:black;padding-left:5px;padding-bottom:5px;font-size:150%;">
+                                            test yourself in accounting
+                                        </span>
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <a href="#" class="btn btn-lg btn-outline-secondary rounded-pill" style="color:black;background-color:lightgray;" id="tes">TEST NOW</a>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+
+
+
+
+        <!--صفحة الاسئلة درس 777777-->
+        <!-- Modal-->
+        <div class="modal  fade" id="myModalPartial8" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true" ">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content" style="background-color:rgba(0,0,0,.9);">
+                    <div class="modal-body" id="myModalBodyDivv" style="background-color:rgba(0,0,0,.9);height:200px;">
+                        <div class="container">
+                            <div class="d-flex justify-content-center">
+                                <div class="card ee" style="font-size:large;background-color:rgba(0,0,0,.9);">
+
+                                    <!-- start Quiz button -->
+                                    <div class="start_btn8" style="margin:10px;padding:10px;">
+
+                                        <p id="price" style="color:white;display:none;padding:3px;border-radius:6px;">
+
+                                            <h4>
+                                                <span style="color:orangered;">
+                                                    Course price
+                                                    ( 700 EGP )
+                                                </span>
+                                            </h4>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><br /><br /><br /><br /><br />
+
+
+        <!--صفحة الاسئلة درس 777777-->
+        <!-- Modal-->
+        <div class="modal  fade" id="myModalPartiall7" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true" ">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content" style="background-color:#fff;">
+                    <div class="modal-body" id="myModalBodyDivv" style="background-color:#fff;">
+                        <div class="container">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="card ee" style="font-size:large;background-color:#fff;">
+
+                                    <!-- start Quiz button -->
+                                    <div class="start_btn7" style="background-color:#fff;margin:10px;padding:10px;">
+
+                                        <p class="start_btn7" id="q5">
+                                            I want to solve 5 questions
+                                            <a href="CHTEST5.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                        </p>
+                                        <p class="start_btn7">
+                                            I want to solve 10 questions
+                                            <a href="CHTEST10.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                        </p>
+                                        <p class="start_btn7">
+                                            I want to solve 15 questions
+                                            <a href="CHTEST15.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                        </p>
+                                        <p class="start_btn7">
+                                            I want to solve 20 questions
+                                            <a href="CHTEST20.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                        </p>
+                                        <p>
+                                            I want to solve 25 questions
+                                            <a href="CHTEST25.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                        </p>
+                                        <p class="start_btn7">
+                                            I want to solve 30 questions
+                                            <a href="CHTEST30.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                        </p>
+                                        <p class="start_btn7">
+                                            I want to solve 35 questions
+                                            <a href="CHTEST35.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                        </p>
+
+                                        <!--<button style="text-decoration-style:none;color:white;" class="btn btn-danger close_btn7"  data-bs-toggle="modal" data-bs-target="#myModalPartiall7">Close</button>-->
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            $("#tes").click(function () { $("#myModalPartiall7").modal("show") });
+            $("#bot").click(function () { $("#myModalPartial8").modal("show") });
+
+        </script>
+
+
+
+        <style>
+
+            /* importing google fonts */
+            @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+
+            .start_btn7 button {
+                /*font-size: 25px;*/
+                font-weight: 500;
+                /*color: #007bff;*/
+                padding: 15px 30px;
+                /*outline: none;*/
+                border: none;
+                border-radius: 5px;
+                /*background: #fff;*/
+                cursor: pointer;
+            }
+        </style>
+        <script>
+            // This function increases the count
+            function clickButtonFunction() {
+
+                console.log('run');
+
+                //Check to see if the localstorage variable exists. If it does not, this is the first time coming to the page, and we need to initalize it to 0
+                if (localStorage.getItem("clickCounter") === null) {
+                    // Store
+                    localStorage.setItem("clickCounter", "0");
+                }
+
+                // Get the value from local storage
+                var value = parseInt(localStorage.getItem("clickCounter"));
+
+                // Incrememtnt the count by 1
+                var newValue = value + 1
+
+                //Write the value back to local storage
+                localStorage.setItem("clickCounter", newValue);
+
+
+                // Write the value to the div
+                document.getElementById("clickCounter").innerHTML = newValue
+
+            }
+
+            // Reset local storage to 0
+            function clickReset() {
+
+                localStorage.setItem("clickCounter", "0");
+                // Write the value to the div
+                document.getElementById("clickCounter").innerHTML = '0'
+
+
+            }
+            clickCounter();
+
+            function clickCounter() {
+                if (localStorage.clickcount) {
+                    localStorage.clickcount = Number(localStorage.clickcount) + 1;
+                } else {
+                    localStorage.clickcount = 1;
+                }
+                document.getElementById("demo").innerHTML = localStorage.clickcount;
+            }
+        </script>
+
+        <!--<section id="features" class="features">
+            <div class="container">
+
+                <ul class="nav nav-tabs row d-flex">
+                    <li class="nav-item col-3" data-aos="zoom-in">
+                        <a class="nav-link active show" data-bs-toggle="tab" href="#tab-1">
+                            <i class="ri-gps-line"></i>
+                            <h4 class="d-none d-lg-block">Modi sit est dela pireda nest</h4>
+                        </a>
+                    </li>
+                    <li class="nav-item col-3" data-aos="zoom-in" data-aos-delay="100">
+                        <a class="nav-link" data-bs-toggle="tab" href="#tab-2">
+                            <i class="ri-body-scan-line"></i>
+                            <h4 class="d-none d-lg-block">Unde praesenti mara setra le</h4>
+                        </a>
+                    </li>
+                    <li class="nav-item col-3" data-aos="zoom-in" data-aos-delay="200">
+                        <a class="nav-link" data-bs-toggle="tab" href="#tab-3">
+                            <i class="ri-sun-line"></i>
+                            <h4 class="d-none d-lg-block">Pariatur explica nitro dela</h4>
+                        </a>
+                    </li>
+                    <li class="nav-item col-3" data-aos="zoom-in" data-aos-delay="300">
+                        <a class="nav-link" data-bs-toggle="tab" href="#tab-4">
+                            <i class="ri-store-line"></i>
+                            <h4 class="d-none d-lg-block">Nostrum qui dile node</h4>
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="tab-content" data-aos="fade-up">
+                    <div class="tab-pane active show" id="tab-1">
+                        <div class="row">
+                            <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                                <h3>Voluptatem dignissimos provident quasi corporis voluptates sit assumenda.</h3>
+                                <p class="fst-italic">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna aliqua.
+                                </p>
+                                <ul>
+                                    <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                    <li><i class="ri-check-double-line"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                                    <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+                                </ul>
+                                <p>
+                                    Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                    velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+                                    culpa qui officia deserunt mollit anim id est laborum
+                                </p>
+                            </div>
+                            <div class="col-lg-6 order-1 order-lg-2 text-center">
+                                <img src="assets/img/features-1.png" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-2">
+                        <div class="row">
+                            <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                                <h3>Neque exercitationem debitis soluta quos debitis quo mollitia officia est</h3>
+                                <p>
+                                    Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                    velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+                                    culpa qui officia deserunt mollit anim id est laborum
+                                </p>
+                                <p class="fst-italic">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna aliqua.
+                                </p>
+                                <ul>
+                                    <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                    <li><i class="ri-check-double-line"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                                    <li><i class="ri-check-double-line"></i> Provident mollitia neque rerum asperiores dolores quos qui a. Ipsum neque dolor voluptate nisi sed.</li>
+                                    <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-6 order-1 order-lg-2 text-center">
+                                <img src="assets/img/features-2.png" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-3">
+                        <div class="row">
+                            <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                                <h3>Voluptatibus commodi ut accusamus ea repudiandae ut autem dolor ut assumenda</h3>
+                                <p>
+                                    Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                    velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+                                    culpa qui officia deserunt mollit anim id est laborum
+                                </p>
+                                <ul>
+                                    <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                    <li><i class="ri-check-double-line"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                                    <li><i class="ri-check-double-line"></i> Provident mollitia neque rerum asperiores dolores quos qui a. Ipsum neque dolor voluptate nisi sed.</li>
+                                </ul>
+                                <p class="fst-italic">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                                    magna aliqua.
+                                </p>
+                            </div>
+                            <div class="col-lg-6 order-1 order-lg-2 text-center">
+                                <img src="assets/img/features-3.png" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="tab-4">
+                        <div class="row">
+                            <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+                                <h3>Omnis fugiat ea explicabo sunt dolorum asperiores sequi inventore rerum</h3>
+                                <p>
+                                    Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                    velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+                                    culpa qui officia deserunt mollit anim id est laborum
+                                </p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                                <p class="fst-italic">
+                                    magna aliqua.
+                                </p>
+                                <ul>
+                                    <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                    <li><i class="ri-check-double-line"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                                    <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-6 order-1 order-lg-2 text-center">
+                                <img src="assets/img/features-4.png" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>-->
+        <!-- End Features Section -->
+        <!-- ======= Services Section ======= -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-title" data-aos="zoom-out">
+                    <h2>Services</h2>
+                    <p>What we do offer</p>
+                </div>
+                <main>
+                    <div class="container marketing">
+
+                        <!-- Three columns of text below the carousel -->
+                        <div class="row">
+                            <div class="col-lg-6 col-md-12 text-black" data-aos="fade-up">
+
+                                <h2>
+                                    Learn accounting courses and reach the top
+                                </h2>
+                                <p>
+
+                                    Hafez Academy is an Arab platform that seeks to provide high quality accounting courses at the lowest prices in order to help enter the labor market
+                                </p>
+                                <p><a class="btn btn-dark text-white rounded-pill" href="PFACourse.html">View details &raquo;</a></p>
+                            </div><!-- /.col-lg-4 -->
+
+                            <div class="col-lg-6 col-md-12 text-black" data-aos="zoom-out">
+
+                                <h2>
+                                    You ask...we answer!
+                                </h2>
+                                <p>                      We have the best accountants and auditors to manage the accounts of small and medium  companies, analyze customers and stores to help you start your own project and answer all your inquiries</p>
+                                <!--<p><a class="btn btn-dark text-white rounded-pill" href="#">View details &raquo;</a></p>-->
+                            </div>
+                        </div>
+
+                    </div>
+                </main>
+
+
+
+            </div>
+        </section>
+
+
+        <!-- ======= Testimonials Section ======= -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+
+                <div class="section-title" data-aos="zoom-out">
+                    <h2>Testimonials</h2>
+                    <p>WHAT LEARNERS ARE SAYING</p>
+                </div>
+
+                <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <p>
+                                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+
+                                    Hafez Academy training gave me all the answers I needed and let me get to the bottom of things with minimum effort. Soon I found the job I was looking for
+                                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                                </p>
+                                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
+                                <h3>Ahmed Tarek</h3>
+
+                            </div>
+                        </div>
+                        <!--End testimonial item-->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <p>
+                                    <i class="bx bxs-quote-alt-left quote-icon-left"> </i>
+
+                                    Masha Allah, the course has really benefited me from a scientific point of view and benefited me more and more from a practical point of view
+                                    At first, I felt like I was lost, but really, Mr. Ibrahim was honest when he said that the course bridges the gap between theoretical life in study and practical life.
+                                    Thank you very much
+                                    <i class="bx bxs-quote-alt-right quote-icon-right"> </i>
+                                </p>
+                                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
+                                <h3>Ahmed Atia</h3>
+
+                            </div>
+                        </div>
+                        <!--End testimonial item-->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <p>
+                                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+
+                                    I just started working on learning the materials in Hafez Academy  but I have already found that it cleared so many confusions and it taught me so many new concepts. Thank Hafez Academy for working out such wonderful materials and I would never thank you enough for this!
+                                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                                </p>
+                                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
+                                <h3>Amira Ahmed</h3>
+
+                            </div>
+                        </div>
+                        <!--End testimonial item-->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <p>
+                                    <i class="bx bxs-quote-alt-left quote-icon-left"></i>
+                                    The course is very helpful, and I liked the questions that come after each lecture. You really make sure that I understood the content well.
+                                    <i class="bx bxs-quote-alt-right quote-icon-right"></i>
+                                </p>
+                                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
+
+                                <h3>Mahmoud Kabol</h3>
+                            </div>
+                        </div>
+                        <!--End testimonial item-->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <p>
+                                    <i class="bx bxs-quote-alt-left quote-icon-left"> </i>
+                                    Seriously, Mashallah, the course is very, very rich. The teams with me have been very difficult in my work. Alhamdulillah, I am currently preparing for the first budget that I make in my life. Thanks be to God, then to the course and the most important thing that separated me, as well as the method of the lecturer and follow-up of the team of the office. The speed of response and the process in my private work.. Seriously, thank you Mr. Ibrahim, thank you Hafez Academic Office
+                                    <i class="bx bxs-quote-alt-right quote-icon-right"> </i>
+                                </p>
+                                <img src="asset / img / testimonials / testimonials-5.jpg" class="testimonial-img" alt="">
+                                <h3> Muhammad Jamal </h3>
+                            </div>
+                        </div>
+                        <!--End testimonial item-->
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+            </div>
+        </section>
+        <!-- End Testimonials Section
+
+
+        </main><!-- End #main -->
+        <!-- Modal -->
+        <div class="modal fade" id="myModalPartial" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-body" id="myModalBodyDiv">
+                        <div class="container">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="card">
+                                    <div class="card-header">
+                                        <h3 class="mt-2 h3">USER LOGIN</h3>
+
+                                        <div class="d-flex justify-content-end social_icon">
+                                            <a href="https://www.facebook.com/Hafez-Academy-105036561935009/"><span><i class="fa fa-facebook-square"></i></span></a>
+                                            <span><i class="fa fa-google-plus-square"></i></span>
+                                            <span><i class="fa fa-twitter-square"></i></span>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <form>
+                                            <div class="input-group form-group">
+                                                <div class="input-group-prepend">
+                                                    <span class="input-group-text"><i class="fa fa-user"></i></span>
+                                                </div>
+                                                <div><input type="text" class="form-control" placeholder="userName"></div>
+                                            </div>
+
+                                            <div class="input-group form-group">
+                                                <div class="input-group-prepend">
+                                                    <span class="input-group-text"><i class="bi bi-key"></i></span>
+                                                </div>
+                                                <div><input type="password" class="form-control" placeholder="password"></div>
+                                            </div>
+                                            <div class="row align-items-center remember">
+                                                <input type="checkbox">Remember Me
+                                            </div>
+                                            <div class="form-group">
+                                                <input type="submit" value="Login" class="btn float-right login_btn">
+                                                <input type="button" value="Close" class="btn float-right btn-warning close_btn" data-bs-dismiss="modal">
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <hr style="color:gray" />
+                                    <div class="card-footer">
+                                        <div class="d-flex justify-content-center links">
+                                            Don't have an account?<a href="#">Sign Up</a>
+                                        </div>
+                                        <div class="d-flex justify-content-center links">
+                                            <a href="#">Forgot your password?</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal 22222-->
+        <div class="modal aa fade" id="myModalPartiall" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog bb modal-dialog-centered">
+                <div class="modal-content cc">
+                    <div class="modal-body dd" id="myModalBodyDivv">
+                        <div class="container">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="card ee" style="font-size:large;">
+                                    <div class="card-header">
+                                        <!--<img src="WhatsApp Image 2021-10-05 at 3.57.59 AM.jpeg" width="60" height="60" class="text-center"/>-->
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="color:white;background-color:white;float:right"></button>
+
+                                        <h3 class="text-center">
+                                            JOIN OUR
+                                            <span style="color:darkorange;font-size:xx-large;"> FREE  </span>NEWSLETTER<br />
+
+                                        </h3>
+
+                                        <hr style="color:white;font-weight:600;" />
+                                    </div>
+                                    <div class="card-body">
+                                        <form action="https://formsubmit.co/f0771386b7ec973da587ec02647346cb" method="POST">
+
+
+                                            <input type="hidden" name="_subject" value="Hafez Academy">
+
+                                            <div>
+
+
+                                                <input type="hidden" name="Hello !!" required value="
+
+Thank you Singning up for our free resources.
+
+Just 1 step  to access : please click on the confirmation link below to finish your registration,
+and you will receive the free stuff from us shortly.
+
+ https://www.hafezacademy.com/HafezAcademy/AfterSubAr.html
+
+By clicking the link above,you agree with our privacy policy
+
+If you received this e-mail by mistake, please  ignore it and accept my apologies! Otherwise, Welcome on board." />
+                                            </div>
+                                            <input type="hidden" name="_captcha" value="false">
+                                            <label style="color:white;" class="form-label">Write your Email :</label><br /><br />
+                                            <input type="email" name="_cc" value=" " class="d-grid col-xl-1 form-control">
+                                            <input type="text" name="_honey" style="display:none">
+                                            <input type="hidden" name="_ next" value="http://alaagamalabd-001-site1.itempurl.com/HafezAcademy/HafezAcademyAr.html">
+
+                                            <br />
+                                            <div class="form-group" style="position:center;width:100%;transform:translate(70px)">
+
+                                                <button type="submit" class="btn btn-outline  login_btnn d-grid" id="login_btnn"><b>SIGN ME UP</b></button>
+
+                                            </div>
+                                            <br /><br />
+                                            <hr style="color:gray" />
+                                            <div class="card-footer text-center" style="color:white;">
+
+                                                PLEASE CHECK YOUR INBOX TO CONFIRM YOUR SUBSCRIPTION
+                                            </div>
+                                        </form>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--لما المستخدم يدخل ايميله-->
+        <!-- Modal 3333333-->
+        <div class="modal aa fade" id="aftersignup" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog bb modal-dialog-centered">
+                <div class="modal-content cc">
+                    <div class="modal-body dd" id="myModalBodyDivvv">
+                        <div class="container">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="card ee" style="font-size:large;">
+                                    <div class="card-header">
+                                        <!--<img src="WhatsApp Image 2021-10-05 at 3.57.59 AM.jpeg" width="60" height="60" class="text-center"/>-->
+
+                                        <h3 class="text-center">
+                                            JOIN OUR
+                                            <span style="color:darkorange;font-size:xx-large;"> FREE  </span>NEWSLETTER<br />
+
+                                        </h3>
+                                    </div>
+                                    <br />
+                                    <hr style="color:white;font-weight:600;" />
+                                    <div class="card-body">
+
+                                        <p style="position:center;color:white;" class="text-center"> CHECK YOUR INBOX <br />OR SPAM FOLDER NOW<br />TO CONFIRM YOUR SUBSCRIPTION</p>
+                                        <br />
+                                        <hr style="color:white;font-weight:600;" />
+                                        <div class="card-footer text-center" style="color:white;">
+                                            Please Check Your Inbox To Confirm Your Subscription
+                                        </div>
+                                        <button type="button" class="btn close_btn" data-bs-dismiss="modal" aria-label="Close">Close</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Features for the first 100 subscribers-->
+        <div class="modal aa fade" id="mymodal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden=" true">
+            <div class="modal-dialog bb modal-dialog-centered">
+                <div class="modal-content cc">
+                    <div class="modal-body dd" id="myModalBodyDivv" style="background-color:#000;">
+                        <div class="container">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="card ee" style="font-size:large;">
+                                    <div class="card-header">
+                                        <!--<img src="WhatsApp Image 2021-10-05 at 3.57.59 AM.jpeg" width="60" height="60" class="text-center"/>-->
+                                        <button id="sshh" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" style="color:white;background-color:white;float: right"></button>
+
+                                        <h4 class="text-center" style="
+  color: orangered;font-size:200%;">
+                                            Features for the first 100 subscribers
+                                        </h4>
+                                        <hr style="color:white;font-weight:600;" />
+                                    </div>
+                                    <div class="card-body text-light">
+                                        <ul>
+
+                                            <li>
+                                                Follow-up by phone until obtaining a suitable job opportunity and seeking to provide this opportunity.<svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16" style="color:orangered;padding:4px;">
+                                                    <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                                                </svg>
+                                            </li>
+
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======= Footer ======= -->
+        <footer id="footer" style="background-color: #06517a; color: #fff; margin: auto;text-align:center;padding:10px;">
+
+
+            <h3>With Hafez Academic you reach the top</h3>
+            <p style="color:#fff;"> Hafez Academy is an Arab platform that seeks to provide high-quality accounting courses at the lowest prices in order to help break into the labor market</p>
+            <p style="padding:5px;color:darkorange;">
+                <a href="https://www.facebook.com/Hafez-Academy-105036561935009/" target="_blank" style="text-decoration:none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16" style="color:darkorange;">
+                        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                    </svg>
+                </a>
+                <a href="https://instagram.com/hafezacademy1?igshid=NTc4MTIwNjQ2YQ==" target="_blank" style="text-decoration:none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16" style="color:darkorange;">
+                        <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z" />
+                    </svg>
+                </a>
+                <a href="https://twitter.com/HafezAcademy" target="_blank" style="text-decoration:none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16" style="color:darkorange;">
+                        <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z" />
+                    </svg>
+                </a>
+
+
+
+            </p>
+            <p>© 2023-2019 Hafez Academy</p>
+        </footer><!-- End Footer -->
+
+        <br /><br /><br>
+        <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+        <style>
+            @font-face {
+                font-family: 'Raleway', sans-serif;
+                src: url(~/fonts/Raleway-VariableFont_wght.ttf)
+            }
+
+            html, body {
+                margin: 0;
+                padding: 0;
+                font-family: 'Raleway', sans-serif;
+            }
+
+            #ad {
+                padding: 20px;
+                background-color: orangered;
+                text-align: center;
+                color: ButtonFace;
+                font-size: 150%;
+            }
+
+            #arrow {
+                padding: 10px;
+                padding-right: 20px;
+                float: right;
+                cursor: pointer;
+            }
+
+
+
+            .container {
+                height: 100%;
+                align-content: center;
+            }
+
+            .card {
+                height: 400px;
+                margin-top: auto;
+                margin-bottom: auto;
+                width: 400px;
+                background-color: rgba(255,255,255,0) !important;
+            }
+
+            .social_icon span {
+                font-size: 60px;
+                margin-left: 10px;
+                color: darkorange;
+            }
+
+                .social_icon span:hover {
+                    color: white;
+                    cursor: pointer;
+                }
+
+            .card-header h3 {
+                color: white;
+            }
+
+            .social_icon {
+                position: absolute;
+                right: 20px;
+                top: -65px;
+            }
+
+            .input-group-prepend span {
+                margin: 12px;
+                background-color: darkorange;
+                color: white;
+                border: 0 !important;
+                transform: translateY(-9px);
+            }
+
+            input:focus {
+                outline: 0 0 0 0 !important;
+                box-shadow: 0 0 0 0 !important;
+            }
+
+            .remember {
+                color: white;
+            }
+
+                .remember input {
+                    width: 20px;
+                    height: 20px;
+                    margin-left: 15px;
+                    margin-right: 5px;
+                }
+
+            .login_btn {
+                color: white;
+                background-color: darkorange;
+                width: 100px;
+                margin-top: 30px;
+            }
+
+            .login_btnn {
+                color: white;
+                background-color: darkorange;
+                /*width: 100px;*/
+                margin-top: 30px;
+                position: center;
+                font-weight: 200;
+            }
+
+            .close_btn {
+                margin-top: 30px;
+                background-color: darkorange;
+                color: white;
+            }
+
+            .links {
+                color: wheat;
+            }
+
+                .links a {
+                    color: darkorange;
+                    margin-left: 4px;
+                }
+
+            .modal-body {
+                background-color: rgba(255,255,255,0.1) !important;
+                width: 400px;
+            }
+
+            .modal-dialog {
+                background-color: rgba(255,255,255,0) !important;
+                width: 400px;
+                height: 370px;
+            }
+
+            .modal {
+                background-color: rgba(255,255,255,0);
+            }
+
+            .modal-content {
+                background-color: rgba(0,0,0,0);
+            }
+
+            .h3 {
+                font-size: large;
+                margin-top: 10px;
+            }
+
+            #but {
+                height: 30px;
+                padding: 6px;
+                cursor: pointer;
+                color: white;
+                height: 32px;
+            }
+
+            #lang {
+                padding: 20px;
+                font-size: 150%;
+                cursor: pointer;
+                color: white;
+                font-size: large;
+            }
+
+            .bi-arrow-down {
+                color: antiquewhite;
+                cursor: pointer;
+            }
+
+            .bi-arrow-up {
+                color: antiquewhite;
+                cursor: pointer;
+            }
+
+            .dropdown-content {
+                display: none;
+                position: absolute;
+                background-color: lightgoldenrodyellow;
+                /*min-width: 300px;*/
+                color: black;
+                height: 24px;
+                box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+                /*padding: 12px 16px;*/
+                z-index: 1;
+            }
+
+            .dropdown {
+                position: relative;
+                display: inline-block;
+            }
+
+                .dropdown:hover .dropdown-content {
+                    display: block;
+                }
+
+
+            .ee {
+                background-color: #000;
+                height: 500px;
+            }
+
+            .dd {
+                background-color: #000;
+            }
+
+            .bb {
+                background-color: #000;
+            }
+
+            .aa {
+                background-color: rgba(0,0,0,0);
+            }
+
+            .cc {
+                background-color: #000;
+            }
+        </style>
+        <script>
+            $(document).ready(function () {
+                urll = "HafezAcademyrEn.html"
+                $("#but").click(function () { $("#ad").hide() });
+                $("#but").click(function () { $("#sho").show() });
+                $("#sho").click(function () { $("#ad").show() });
+                $("#sho").click(function () { $("#sho").hide() });
+                //$("#myModalBodyDiv").load(url, setTimeout(function () { $("#myModalPartiall").modal("show") }, 25000));
+                //$("#myModalBodyDivvv").load(url, setTimeout(function () { $("#aftersignup").modal("show") }, 40000));
+
+            });
+        </script>
+
+        <!-- Vendor JS Files -->
+        <script src="assets/vendor/aos/aos.js"></script>
+        <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+        <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+        <script src="assets/vendor/php-email-form/validate.js"></script>
+        <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+        <!-- Template Main JS File -->
+        <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="SchoolMvcLec2Contextt-Web.config Connection String" description="SchoolMvcLec2Contextt Connection String used in web.config by the application to access the database." defaultValue="Data Source=SQL5063.site4now.net;Initial Catalog=db_a97f1a_hafezclients19;User Id=db_a97f1a_hafezclients19_admin;Password=hafez12345" tags="SqlConnectionString">
+    <parameterEntry kind="XmlFile" scope="D:\\موقع\ حافظ2022\\akrmra\\akrmra\\obj\\Debug\\Package\\PackageTmp\\Web\.config$" match="/configuration/connectionStrings/add[@name='SchoolMvcLec2Contextt']/@connectionString" />
+  </parameter>
+</parameters>

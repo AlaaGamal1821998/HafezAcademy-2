@@ -1,0 +1,194 @@
+﻿<<!--!-- Created By CodingNepal - www.codingnepalweb.com  -->
+<!DOCTYPE html>
+<html lang="en">
+<head oncontextmenu="return false">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accounting question</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAweome CDN Link for Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="../Content/bootstrap.rtl.css" rel="stylesheet" />
+    <link href="../Content/font-awesome.css" rel="stylesheet" />
+    <link href="../Content/fontawesome.css" rel="stylesheet" />
+    <link href="../Content/solid.css" rel="stylesheet" />
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <script src="questions.js"></script>
+</head>
+<body oncontextmenu="return false">
+    <style>
+        .container {
+            height: 100%;
+            align-content: center;
+        }
+
+        .card {
+            height: auto;
+            margin-top: auto;
+            margin-bottom: auto;
+            width: 400px;
+            background-color: rgba(255,255,255,0) !important;
+        }
+
+        .modal-body {
+            background-color: rgba(255,255,255,0.8) !important;
+            width: 400px;
+        }
+
+        .modal-dialog {
+            background-color: rgba(255,255,255,0) !important;
+            width: 400px;
+            height: 370px;
+        }
+
+        .modal {
+            background-color: rgba(255,255,255,0);
+        }
+
+        .modal-content {
+            background-color: rgba(255,255,255,0);
+        }
+    </style>
+
+    <!-- Modal-->
+    <div class="modal  fade" id="myModalPartiall" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body" id="myModalBodyDivv">
+                    <div class="container">
+                        <div class="d-flex justify-content-center h-100">
+                            <div class="card ee" style="font-size:large;">
+
+                                <!-- start Quiz button -->
+                                <div class="start_btn">
+
+                                    <p>
+                                        The University of Kansas is the state’s flagship university and one of just 66 invited members of the prestigious Association of American Universities (AAU). We consistently earn high rankings for academics and recognition as a premier research university.
+                                        </p>
+                                     <button class="btn btn-dark start_btn" id="butt">Start</button>
+                                 <button class="btn btn-danger close_btn" data-bs-dismiss="modal">Close</button>
+                                  
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Info Box -->
+    <div class="info_box">
+        <div class="info-title"><span>Some Rules of this Quiz</span></div>
+        <div class="info-list">
+            <div class="info">1. You will have only <span>15 seconds</span> per each question.</div>
+            <div class="info">2. Once you select your answer, it can't be undone.</div>
+            <div class="info">3. You can't select any option once time goes off.</div>
+            <div class="info">4. You can't exit from the Quiz while you're playing.</div>
+            <div class="info">5. You'll get points on the basis of your correct answers.</div>
+        </div>
+        <div class="buttons">
+            <button class="quit">Exit Quiz</button>
+            <button class="restart">Continue</button>
+        </div>
+    </div>
+
+    <!--Modal-->
+    <div class="modal fade" id="quiz" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="container">
+                        <div class="d-flex justify-content-center h-100">
+                            <div class="card ee" style="font-size:large;">
+
+                                <!--Quiz Box-->
+                                <div class="quiz_box">
+                                    <header>
+                                        <div class="title">Accounting question....</div>
+
+                                        <div class="timer">
+                                            <div class="time_left_txt">Time Left</div>
+                                            <div class="timer_sec">15</div>
+                                        </div>
+                                        <div class="time_line"></div>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </header>
+                                    <section>
+                                        <div class="que_text">
+                                            <!--Here I've inserted question from JavaScript-->
+                                        </div>
+                                        <div class="option_list">
+                                            <!--Here I've inserted options from JavaScript-->
+                                        </div>
+                                    </section>
+
+                                    <!--footer of Quiz Box-->
+                                    <footer>
+                                        <div class="total_que">
+                                            <!--Here I've inserted Question Count Number from JavaScript-->
+                                        </div>
+                                        <button class="next_btn">Next Que</button>
+                                    </footer>
+                                </div>
+
+
+
+
+                                <!--Result Box-->
+                                <div class="result_box">
+                                    <div class="icon">
+                                        <i class="fas fa-crown"></i>
+                                    </div>
+                                    <div class="complete_text">You've completed the Quiz!</div>
+                                    <div class="score_text">
+                                        <!--Here I've inserted Score Result from JavaScript-->
+                                    </div>
+                                    <div class="buttons">
+                                        <button class="restart">Replay Quiz</button>
+                                        <button class="quit">Quit Quiz</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script>
+        $(document).ready(function () {
+            var url = "/index.html"
+            $("#myModalBodyDivv").load(url, function () { $("#myModalPartiall").modal("show") });
+            $("#butt").click(function () { $("#quiz").modal("show") });
+
+
+
+
+
+
+
+
+        });
+    </script>
+    <script src="../Scripts/jquery.validate.js"></script>
+    <script src="../Scripts/jquery-3.6.0.js"></script>
+    <script src="../Scripts/bootstrap.js"></script>
+    <script src="../Scripts/bootstrap.bundle.min.js"></script>
+    <!--Inside this JavaScript file I've inserted Questions and Options only-->
+    <script src="js/questions.js"></script>
+    <script src="questions.js"></script>
+    <!--Inside this JavaScript file I've coded all Quiz Codes-->
+    <script src="js/script.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>-->

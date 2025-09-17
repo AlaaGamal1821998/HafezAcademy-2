@@ -1,0 +1,78 @@
+﻿@font-face {
+    font-family: 'Raleway', sans-serif;
+    src: url(~/fonts/Raleway-VariableFont_wght.ttf)
+}
+
+@font-face {
+    font-family: 'Cairo', sans-serif;
+    src: url(~/fonts/Raleway-VariableFont_wght.ttf)
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Cairo, sans-serif;
+}
+@media only screen and (min-width: 400px) {
+    .photo {
+        width: 650px;
+    }
+}
+
+@media only screen and (min-width: 600px) {
+    .photo {
+        width: 1000px;
+        margin-left: 230px;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .photo {
+        width: 2000px;
+    }
+}
+
+@media only screen and (min-width: 400px) {
+    #photoo {
+        width: 650px;
+    }
+}
+
+@media only screen and (min-width: 600px) {
+    #photoo {
+        width: 750px;
+        margin-left: 50px;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    #photoo {
+        width: 2000px;
+        display: none;
+    }
+}
+/* Add Animation */
+@-webkit-keyframes animatetop {
+    from {
+        top: -300px;
+        opacity: 0
+    }
+
+    to {
+        top: 0;
+        opacity: 1
+    }
+}
+
+@keyframes animatetop {
+    from {
+        top: -300px;
+        opacity: 0
+    }
+
+    to {
+        top: 0;
+        opacity: 1
+    }
+}

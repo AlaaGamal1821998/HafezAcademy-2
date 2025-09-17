@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html class="bg-image img1">
+<head oncontextmenu="return false">
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icon2s@1.5.0/font/bootstrap-icon2s.css">
+    <link rel="canoncial" hreflang="en" />
+    <link rel="alternate" hreflang="ar" href="./HafezAcademyAr.html" />
+
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="bootstrap-icon2s-1.5.0/bootstrap-icon2s.css" rel="stylesheet" />
+    <link href="../Content/Site.css" rel="stylesheet" />
+    <link href="../Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="../Content/bootstrap.rtl.css" rel="stylesheet" />
+
+
+    <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/sign-in/">
+
+    <link rel="canonical" href="Https://preview.keenthemes.com/metronic8" />
+    <link rel="shortcut icon2" href="assets/media/logos/favicon2.ico" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" />
+    <link href="assets/plugins/global/plugins.bundle.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/style.bundle.css" rel="stylesheet" type="text/css" />
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/carousel/">
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="../bootstrap-icon2s-1.5.0/bootstrap-icon2s.css" rel="stylesheet" />
+    <link href="../Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="../Content/Site.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="VIDEOKKHAN.css" rel="stylesheet" />
+    <!-- Bootstrap core CSS -->
+    <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body oncontextmenu="return false">
+    <!--صفحة عرض الفيديو1-->
+    <!-- Modal -->
+    <div class="modal fade" id="videoooo1" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered  modal-xl">
+            <div class="modal-content" style="height:70%;">
+                <div class="modal-he ">
+
+                    <a href="Try.html" style="text-decoration-style:none;float:right;color:white;" class="btn-close" aria-label="Close" id="closevideo" onclick="pauseVid()"></a>
+                </div>
+                <video oncontextmenu="return false" controls="controls" controlsList="nofullscreen nodownload" width="400" style="width:100%;height:auto;" id="vid1" autoplay>
+                    <source src="/HafezAcademy/Chapter3/L1/ch3 L1 Excel.mp4" type="video/mp4" id="vidd1" />
+                    <source src="/HafezAcademy/Chapter3/L1/ch3 L1 Excel.mp4" type="video/ogg" id="vidd1" />
+
+                    Your browser does not support the video tag!
+
+                </video>
+
+
+
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        var x = document.getElementById("vid1");
+        function pauseVid() {
+            x.pause();
+        }
+        $(document).ready(function () {
+            var url = "/videos.html"
+            $(".modal").load(url, $("#videoooo1").modal("show"));
+            $("#closevideo").click(function (event) { $('#vidd1').trigger('pause') });
+
+
+        });
+
+    </script>
+    <script src="../Scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>

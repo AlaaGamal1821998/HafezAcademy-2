@@ -1,0 +1,130 @@
+﻿@model lec2.Models.Data2
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Data2</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Name)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Name)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Email)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Email)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Learn)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Learn)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Phone)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Phone)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Phone2)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Phone2)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Mohfza)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Mohfza)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Mdina)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Mdina)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.IqamaHalia)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.IqamaHalia)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Nationality)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Nationality)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.BirthDay)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.BirthDay)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.DataGratuate)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.DataGratuate)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Gmaa)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Gmaa)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Colluge)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Colluge)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.Kbra)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Kbra)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Id }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

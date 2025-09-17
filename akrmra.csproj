@@ -1,0 +1,1830 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D9AA06A4-18F2-43DE-AAA9-F11E564D7A60}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>akrmra</RootNamespace>
+    <AssemblyName>akrmra</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.5.0.0\lib\net461\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="RestSharp, Version=108.0.2.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.108.0.2\lib\netstandard2.0\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Swashbuckle.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cd1bb07a5ac7c7bc, processorArchitecture=MSIL">
+      <HintPath>..\packages\Swashbuckle.Core.5.6.0\lib\net40\Swashbuckle.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.9.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Client.5.2.9\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encodings.Web, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.5.0.0\lib\net461\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Json.5.0.0\lib\net461\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Http, Version=5.2.9.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.Core.5.2.9\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.2.9.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.9\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.11.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="WebActivatorEx, Version=2.0.0.0, Culture=neutral, PublicKeyToken=7b26dc2a43f6a0d4, processorArchitecture=MSIL">
+      <HintPath>..\packages\WebActivatorEx.2.0\lib\net40\WebActivatorEx.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="App_Start\SwaggerConfig.cs" />
+    <Compile Include="App_Start\WebApiConfig.cs" />
+    <Compile Include="Controllers\CommentsController.cs" />
+    <Compile Include="Controllers\ContactsController.cs" />
+    <Compile Include="Controllers\Data2Controller.cs" />
+    <Compile Include="Controllers\DefaultController.cs" />
+    <Compile Include="Controllers\DiscountsController.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\IqrarsController.cs" />
+    <Compile Include="Controllers\model1Controller.cs" />
+    <Compile Include="Controllers\UsersController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202110310249237_SecureContext.cs" />
+    <Compile Include="Migrations\202110310249237_SecureContext.Designer.cs">
+      <DependentUpon>202110310249237_SecureContext.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202110310348007_initialContext.cs" />
+    <Compile Include="Migrations\202110310348007_initialContext.Designer.cs">
+      <DependentUpon>202110310348007_initialContext.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202110310404204_user3.cs" />
+    <Compile Include="Migrations\202110310404204_user3.Designer.cs">
+      <DependentUpon>202110310404204_user3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202206202304506_Data.cs" />
+    <Compile Include="Migrations\202206202304506_Data.Designer.cs">
+      <DependentUpon>202206202304506_Data.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202206210249344_Newwws.cs" />
+    <Compile Include="Migrations\202206210249344_Newwws.Designer.cs">
+      <DependentUpon>202206210249344_Newwws.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202206222320054_Comment.cs" />
+    <Compile Include="Migrations\202206222320054_Comment.Designer.cs">
+      <DependentUpon>202206222320054_Comment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202206222354295_arabi.cs" />
+    <Compile Include="Migrations\202206222354295_arabi.Designer.cs">
+      <DependentUpon>202206222354295_arabi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202206230018013_commmmmment.cs" />
+    <Compile Include="Migrations\202206230018013_commmmmment.Designer.cs">
+      <DependentUpon>202206230018013_commmmmment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202207030026434_addressData.cs" />
+    <Compile Include="Migrations\202207030026434_addressData.designer.cs">
+      <DependentUpon>202207030026434_addressData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202207080424059_Quiz.cs" />
+    <Compile Include="Migrations\202207080424059_Quiz.designer.cs">
+      <DependentUpon>202207080424059_Quiz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202207080432063_Quizzz.cs" />
+    <Compile Include="Migrations\202207080432063_Quizzz.designer.cs">
+      <DependentUpon>202207080432063_Quizzz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202207112353554_model1.cs" />
+    <Compile Include="Migrations\202207112353554_model1.designer.cs">
+      <DependentUpon>202207112353554_model1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202207182139396_Timer.cs" />
+    <Compile Include="Migrations\202207182139396_Timer.designer.cs">
+      <DependentUpon>202207182139396_Timer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202207200247451_IqrarAndIshtrak.cs" />
+    <Compile Include="Migrations\202207200247451_IqrarAndIshtrak.designer.cs">
+      <DependentUpon>202207200247451_IqrarAndIshtrak.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202207200251336_IqraranddIshtrak.cs" />
+    <Compile Include="Migrations\202207200251336_IqraranddIshtrak.designer.cs">
+      <DependentUpon>202207200251336_IqraranddIshtrak.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202209212330241_Kobon.cs" />
+    <Compile Include="Migrations\202209212330241_Kobon.designer.cs">
+      <DependentUpon>202209212330241_Kobon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202209212347462_Delete.cs" />
+    <Compile Include="Migrations\202209212347462_Delete.designer.cs">
+      <DependentUpon>202209212347462_Delete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202210040443385_Discount.cs" />
+    <Compile Include="Migrations\202210040443385_Discount.Designer.cs">
+      <DependentUpon>202210040443385_Discount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202211131028177_Dataa2.cs" />
+    <Compile Include="Migrations\202211131028177_Dataa2.Designer.cs">
+      <DependentUpon>202211131028177_Dataa2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202211131400375_datatt.cs" />
+    <Compile Include="Migrations\202211131400375_datatt.Designer.cs">
+      <DependentUpon>202211131400375_datatt.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202308262033270_Contact.cs" />
+    <Compile Include="Migrations\202308262033270_Contact.Designer.cs">
+      <DependentUpon>202308262033270_Contact.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202308271854123_cccoooo.cs" />
+    <Compile Include="Migrations\202308271854123_cccoooo.Designer.cs">
+      <DependentUpon>202308271854123_cccoooo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202309070651061_NewContact.cs" />
+    <Compile Include="Migrations\202309070651061_NewContact.Designer.cs">
+      <DependentUpon>202309070651061_NewContact.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202309082114285_fffffff.cs" />
+    <Compile Include="Migrations\202309082114285_fffffff.Designer.cs">
+      <DependentUpon>202309082114285_fffffff.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202309082115297_ggggggggg.cs" />
+    <Compile Include="Migrations\202309082115297_ggggggggg.Designer.cs">
+      <DependentUpon>202309082115297_ggggggggg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\Configuration.cs" />
+    <Compile Include="Models\AfterBuy.cs" />
+    <Compile Include="Models\Comment.cs" />
+    <Compile Include="Models\Contact.cs" />
+    <Compile Include="Models\Data2.cs" />
+    <Compile Include="Models\Discount.cs" />
+    <Compile Include="Models\Iqrar.cs" />
+    <Compile Include="Models\Ishtrak.cs" />
+    <Compile Include="Models\model1.cs" />
+    <Compile Include="Models\Role.cs" />
+    <Compile Include="Models\SchoolMvcLec2Contextt.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ViewModels\UserViewModel.cs" />
+    <Compile Include="WebAPI Controllers\DiscountsController.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\akrmra.dll" />
+    <Content Include="bin\akrmra.dll.config" />
+    <Content Include="bin\akrmra.pdb" />
+    <Content Include="bin\Antlr3.Runtime.dll" />
+    <Content Include="bin\Antlr3.Runtime.pdb" />
+    <Content Include="bin\EntityFramework.dll" />
+    <Content Include="bin\EntityFramework.SqlServer.dll" />
+    <Content Include="bin\EntityFramework.SqlServer.xml" />
+    <Content Include="bin\EntityFramework.xml" />
+    <Content Include="bin\Microsoft.Bcl.AsyncInterfaces.dll" />
+    <Content Include="bin\Microsoft.Bcl.AsyncInterfaces.xml" />
+    <Content Include="bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll" />
+    <Content Include="bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml" />
+    <Content Include="bin\Microsoft.Web.Infrastructure.dll" />
+    <Content Include="bin\Newtonsoft.Json.dll" />
+    <Content Include="bin\Newtonsoft.Json.xml" />
+    <Content Include="bin\RestSharp.dll" />
+    <Content Include="bin\RestSharp.xml" />
+    <Content Include="bin\roslyn\csc.exe" />
+    <Content Include="bin\roslyn\csc.exe.config" />
+    <Content Include="bin\roslyn\csc.rsp" />
+    <Content Include="bin\roslyn\csi.exe" />
+    <Content Include="bin\roslyn\csi.exe.config" />
+    <Content Include="bin\roslyn\csi.rsp" />
+    <Content Include="bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll" />
+    <Content Include="bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll" />
+    <Content Include="bin\roslyn\Microsoft.CSharp.Core.targets" />
+    <Content Include="bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll" />
+    <Content Include="bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll" />
+    <Content Include="bin\roslyn\Microsoft.Managed.Core.targets" />
+    <Content Include="bin\roslyn\Microsoft.VisualBasic.Core.targets" />
+    <Content Include="bin\roslyn\System.AppContext.dll" />
+    <Content Include="bin\roslyn\System.Collections.Immutable.dll" />
+    <Content Include="bin\roslyn\System.Console.dll" />
+    <Content Include="bin\roslyn\System.Diagnostics.FileVersionInfo.dll" />
+    <Content Include="bin\roslyn\System.Diagnostics.StackTrace.dll" />
+    <Content Include="bin\roslyn\System.IO.Compression.dll" />
+    <Content Include="bin\roslyn\System.IO.FileSystem.dll" />
+    <Content Include="bin\roslyn\System.IO.FileSystem.Primitives.dll" />
+    <Content Include="bin\roslyn\System.IO.Pipes.AccessControl.dll" />
+    <Content Include="bin\roslyn\System.IO.Pipes.dll" />
+    <Content Include="bin\roslyn\System.Reflection.Metadata.dll" />
+    <Content Include="bin\roslyn\System.Security.AccessControl.dll" />
+    <Content Include="bin\roslyn\System.Security.Claims.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.Algorithms.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.Encoding.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.Primitives.dll" />
+    <Content Include="bin\roslyn\System.Security.Cryptography.X509Certificates.dll" />
+    <Content Include="bin\roslyn\System.Security.Principal.Windows.dll" />
+    <Content Include="bin\roslyn\System.Text.Encoding.CodePages.dll" />
+    <Content Include="bin\roslyn\System.ValueTuple.dll" />
+    <Content Include="bin\roslyn\System.Xml.ReaderWriter.dll" />
+    <Content Include="bin\roslyn\System.Xml.XmlDocument.dll" />
+    <Content Include="bin\roslyn\System.Xml.XPath.dll" />
+    <Content Include="bin\roslyn\System.Xml.XPath.XDocument.dll" />
+    <Content Include="bin\roslyn\vbc.exe" />
+    <Content Include="bin\roslyn\vbc.exe.config" />
+    <Content Include="bin\roslyn\vbc.rsp" />
+    <Content Include="bin\roslyn\VBCSCompiler.exe" />
+    <Content Include="bin\roslyn\VBCSCompiler.exe.config" />
+    <Content Include="bin\Swashbuckle.Core.dll" />
+    <Content Include="bin\System.Buffers.dll" />
+    <Content Include="bin\System.Buffers.xml" />
+    <Content Include="bin\System.Memory.dll" />
+    <Content Include="bin\System.Memory.xml" />
+    <Content Include="bin\System.Net.Http.Formatting.dll" />
+    <Content Include="bin\System.Net.Http.Formatting.xml" />
+    <Content Include="bin\System.Numerics.Vectors.dll" />
+    <Content Include="bin\System.Numerics.Vectors.xml" />
+    <Content Include="bin\System.Runtime.CompilerServices.Unsafe.dll" />
+    <Content Include="bin\System.Runtime.CompilerServices.Unsafe.xml" />
+    <Content Include="bin\System.Text.Encodings.Web.dll" />
+    <Content Include="bin\System.Text.Encodings.Web.xml" />
+    <Content Include="bin\System.Text.Json.dll" />
+    <Content Include="bin\System.Text.Json.xml" />
+    <Content Include="bin\System.Threading.Tasks.Extensions.dll" />
+    <Content Include="bin\System.Threading.Tasks.Extensions.xml" />
+    <Content Include="bin\System.ValueTuple.dll" />
+    <Content Include="bin\System.ValueTuple.xml" />
+    <Content Include="bin\System.Web.Helpers.dll" />
+    <Content Include="bin\System.Web.Helpers.xml" />
+    <Content Include="bin\System.Web.Http.dll" />
+    <Content Include="bin\System.Web.Http.WebHost.dll" />
+    <Content Include="bin\System.Web.Http.WebHost.xml" />
+    <Content Include="bin\System.Web.Http.xml" />
+    <Content Include="bin\System.Web.Mvc.dll" />
+    <Content Include="bin\System.Web.Mvc.xml" />
+    <Content Include="bin\System.Web.Optimization.dll" />
+    <Content Include="bin\System.Web.Optimization.xml" />
+    <Content Include="bin\System.Web.Razor.dll" />
+    <Content Include="bin\System.Web.Razor.xml" />
+    <Content Include="bin\System.Web.WebPages.Deployment.dll" />
+    <Content Include="bin\System.Web.WebPages.Deployment.xml" />
+    <Content Include="bin\System.Web.WebPages.dll" />
+    <Content Include="bin\System.Web.WebPages.Razor.dll" />
+    <Content Include="bin\System.Web.WebPages.Razor.xml" />
+    <Content Include="bin\System.Web.WebPages.xml" />
+    <Content Include="bin\WebActivatorEx.dll" />
+    <Content Include="bin\WebGrease.dll" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker.min.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker.standalone.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker.standalone.min.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker3.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker3.min.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker3.standalone.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\css\bootstrap-datepicker3.standalone.min.css" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\js\bootstrap-datepicker.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\js\bootstrap-datepicker.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker-en-CA.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ar-tn.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ar.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.az.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.bg.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.bm.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.bn.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.br.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.bs.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ca.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.cs.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.cy.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.da.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.de.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.el.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.en-AU.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.en-CA.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.en-GB.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.en-IE.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.en-NZ.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.en-ZA.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.eo.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.es.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.et.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.eu.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.fa.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.fi.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.fo.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.fr-CH.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.fr.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.gl.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.he.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.hi.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.hr.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.hu.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.hy.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.id.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.is.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.it-CH.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.it.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ja.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ka.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.kh.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.kk.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.km.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ko.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.kr.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.lt.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.lv.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.me.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.mk.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.mn.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ms.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.nl-BE.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.nl.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.no.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.oc.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.pl.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.pt-BR.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.pt.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ro.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.rs-latin.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.rs.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ru.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.si.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.sk.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.sl.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.sq.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.sr-latin.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.sr.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.sv.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.sw.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.ta.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.tg.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.th.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.tk.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.tr.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.uk.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.uz-cyrl.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.uz-latn.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.vi.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.zh-CN.min.js" />
+    <Content Include="bootstrap-datepicker-1.9.0-dist\locales\bootstrap-datepicker.zh-TW.min.js" />
+    <Content Include="Content\all.css" />
+    <Content Include="Content\all.min.css" />
+    <Content Include="Content\bootstrap-grid.css" />
+    <Content Include="Content\bootstrap-grid.min.css" />
+    <Content Include="Content\bootstrap-grid.rtl.css" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css" />
+    <Content Include="Content\bootstrap-reboot.css" />
+    <Content Include="Content\bootstrap-reboot.min.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Content\bootstrap-utilities.css" />
+    <Content Include="Content\bootstrap-utilities.min.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\bootstrap.rtl.css" />
+    <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="Content\brands.css" />
+    <Content Include="Content\brands.min.css" />
+    <Content Include="Content\fontawesome.css" />
+    <Content Include="Content\fontawesome.min.css" />
+    <Content Include="Content\HomeControllerIndexStyle.css" />
+    <Content Include="Content\regular.css" />
+    <Content Include="Content\regular.min.css" />
+    <Content Include="Content\solid.css" />
+    <Content Include="Content\solid.min.css" />
+    <Content Include="Content\svg-with-js.css" />
+    <Content Include="Content\svg-with-js.min.css" />
+    <Content Include="Content\v4-shims.css" />
+    <Content Include="Content\v4-shims.min.css" />
+    <Content Include="Controllers\AAfterbuy.css" />
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="Content\Site.css" />
+    <Content Include="HafezAcademy\2002.i039.010_chatbot_messenger_ai_isometric_set-11.jpg" />
+    <Content Include="HafezAcademy\2004.i603.001_online_education_set-04.jpg" />
+    <Content Include="HafezAcademy\2020-01.png" />
+    <Content Include="HafezAcademy\20944201.jpg" />
+    <Content Include="HafezAcademy\20945183.jpg" />
+    <Content Include="HafezAcademy\2108.w018.n001.914B.p30.914.jpg" />
+    <Content Include="HafezAcademy\2119420.jpg" />
+    <Content Include="HafezAcademy\21421.jpg" />
+    <Content Include="HafezAcademy\2333625.jpg" />
+    <Content Include="HafezAcademy\3.jpg" />
+    <Content Include="HafezAcademy\32-01.png" />
+    <Content Include="HafezAcademy\333.png" />
+    <Content Include="HafezAcademy\3333333333333333-01.png" />
+    <Content Include="HafezAcademy\360230-01.png" />
+    <Content Include="HafezAcademy\3757762.jpg" />
+    <Content Include="HafezAcademy\3811249.jpg" />
+    <Content Include="HafezAcademy\40081.jpg" />
+    <Content Include="HafezAcademy\4359.jpg" />
+    <Content Include="HafezAcademy\5606.jpg" />
+    <Content Include="HafezAcademy\5891.jpg" />
+    <Content Include="HafezAcademy\6573.jpg" />
+    <Content Include="HafezAcademy\AfterSub.html" />
+    <Content Include="HafezAcademy\AfterSubAr.html" />
+    <Content Include="HafezAcademy\Article1.html" />
+    <Content Include="HafezAcademy\Articles.html" />
+    <Content Include="HafezAcademy\assetsss\css\animated.css" />
+    <Content Include="HafezAcademy\assetsss\css\fontawesome.css" />
+    <Content Include="HafezAcademy\assetsss\css\owl.css" />
+    <Content Include="HafezAcademy\assetsss\css\templatemo-seo-dream.css" />
+    <Content Include="HafezAcademy\assetsss\fonts\flexslider-icon.svg" />
+    <Content Include="HafezAcademy\assetsss\fonts\fontawesome-webfont.svg" />
+    <Content Include="HafezAcademy\assetsss\fonts\slick.svg" />
+    <Content Include="HafezAcademy\assetsss\js\animation.js" />
+    <Content Include="HafezAcademy\assetsss\js\custom.js" />
+    <Content Include="HafezAcademy\assetsss\js\imagesloaded.js" />
+    <Content Include="HafezAcademy\assetsss\js\isotope.js" />
+    <Content Include="HafezAcademy\assetsss\js\owl-carousel.js" />
+    <Content Include="HafezAcademy\assetsss\js\tabs.js" />
+    <Content Include="HafezAcademy\assets\css\style.css" />
+    <Content Include="HafezAcademy\assets\img\apple-touch-icon.png" />
+    <Content Include="HafezAcademy\assets\img\favicon.png" />
+    <Content Include="HafezAcademy\assets\img\features-1.png" />
+    <Content Include="HafezAcademy\assets\img\features-2.png" />
+    <Content Include="HafezAcademy\assets\img\features-3.png" />
+    <Content Include="HafezAcademy\assets\img\features-4.png" />
+    <Content Include="HafezAcademy\assets\img\Hafez course 4 F.jpg" />
+    <Content Include="HafezAcademy\assets\js\main.js" />
+    <Content Include="HafezAcademy\assets\vendor\animate.css\animate.compat.css" />
+    <Content Include="HafezAcademy\assets\vendor\animate.css\animate.css" />
+    <Content Include="HafezAcademy\assets\vendor\animate.css\animate.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\aos\aos.css" />
+    <Content Include="HafezAcademy\assets\vendor\aos\aos.js" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap-icons\bootstrap-icons.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap-icons\index.html" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.rtl.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.rtl.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.bundle.js" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.esm.js" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.esm.min.js" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\css\animations.css" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\css\boxicons.css" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\css\boxicons.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\css\transformations.css" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\fonts\boxicons.svg" />
+    <Content Include="HafezAcademy\assets\vendor\glightbox\css\glightbox.css" />
+    <Content Include="HafezAcademy\assets\vendor\glightbox\css\glightbox.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\glightbox\js\glightbox.js" />
+    <Content Include="HafezAcademy\assets\vendor\glightbox\js\glightbox.min.js" />
+    <Content Include="HafezAcademy\assets\vendor\isotope-layout\isotope.pkgd.js" />
+    <Content Include="HafezAcademy\assets\vendor\isotope-layout\isotope.pkgd.min.js" />
+    <Content Include="HafezAcademy\assets\vendor\php-email-form\validate.js" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.css" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.svg" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.symbol.svg" />
+    <Content Include="HafezAcademy\assets\vendor\swiper\swiper-bundle.min.css" />
+    <Content Include="HafezAcademy\assets\vendor\swiper\swiper-bundle.min.js" />
+    <Content Include="HafezAcademy\back ground-01.png" />
+    <Content Include="HafezAcademy\Beep.mp3" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\alarm-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\alarm.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\align-bottom.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\align-center.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\align-end.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\align-middle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\align-start.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\align-top.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\alt.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\app-indicator.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\app.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\archive-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\archive.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-90deg-down.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-90deg-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-90deg-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-90deg-up.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-bar-down.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-bar-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-bar-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-bar-up.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-clockwise.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-counterclockwise.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-left-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-left-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-left-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-left-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-right-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-right-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-right-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-right-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-short.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down-up.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-down.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-left-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-left-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-left-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-left-short.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-left-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-left-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-repeat.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-return-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-return-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-right-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-right-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-right-short.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-right-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-right-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-left-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-left-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-left-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-left-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-right-circle-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-right-circle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-right-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-right-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-short.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrow-up.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrows-angle-contract.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrows-angle-expand.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrows-collapse.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrows-expand.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrows-fullscreen.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\arrows-move.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\aspect-ratio-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\aspect-ratio.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\asterisk.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\at.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\award-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\award.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\back.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\backspace-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\backspace-reverse-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\backspace-reverse.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\backspace.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-3d-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-3d.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-4k-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-4k.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-8k-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-8k.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-ad-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-ad.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-ar-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-ar.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-cc-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-cc.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-hd-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-hd.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-tm-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-tm.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-vo-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-vo.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-vr-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-vr.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-wc-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\badge-wc.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-check-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-check.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-dash-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-dash.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-plus-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-plus.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-x-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag-x.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bag.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bank.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bank2.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bar-chart-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bar-chart-line-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bar-chart-line.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bar-chart-steps.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bar-chart.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\basket-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\basket.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\basket2-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\basket2.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\basket3-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\basket3.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\battery-charging.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\battery-full.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\battery-half.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\battery.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bell-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bell-slash-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bell-slash.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bell.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bezier.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bezier2.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bicycle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\binoculars-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\binoculars.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\blockquote-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\blockquote-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\book-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\book-half.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\book.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-check-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-check.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-dash-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-dash.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-heart-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-heart.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-plus-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-plus.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-star-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-star.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-x-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark-x.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmark.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmarks-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookmarks.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bookshelf.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bootstrap-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bootstrap-icons.css" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bootstrap-icons.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bootstrap-reboot.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bootstrap.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-all.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-bottom.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-center.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-inner.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-middle.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-outer.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-style.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-top.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border-width.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\border.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bounding-box-circles.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bounding-box.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-down-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-down-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-down.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-down-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-down-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-down.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-up-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-up-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-in-up.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-up-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-up-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-arrow-up.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box-seam.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\box.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\braces.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bricks.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\briefcase-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\briefcase.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-alt-high-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-alt-high.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-alt-low-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-alt-low.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-high-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-high.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-low-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brightness-low.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\broadcast-pin.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\broadcast.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brush-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\brush.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bucket-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bucket.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bug-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bug.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\building.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bullseye.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calculator-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calculator.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-check-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-check.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-date-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-date.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-day-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-day.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-event-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-event.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-minus-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-minus.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-month-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-month.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-plus-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-plus.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-range-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-range.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-week-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-week.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-x-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar-x.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-check-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-check.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-date-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-date.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-day-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-day.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-event-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-event.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-minus-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-minus.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-month-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-month.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-plus-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-plus.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-range-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-range.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-week-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-week.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-x-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2-x.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar2.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3-event-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3-event.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3-range-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3-range.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3-week-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3-week.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar3.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar4-event.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar4-range.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar4-week.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\calendar4.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera-reels-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera-reels.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera-video-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera-video-off-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera-video-off.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera-video.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\camera2.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\capslock-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\capslock.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\card-checklist.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\card-heading.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\card-image.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\card-list.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\card-text.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-down-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-down-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-down-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-down.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-left-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-left-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-left-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-right-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-right-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-right-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-up-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-up-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-up-square.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\caret-up.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-check-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-check.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-dash-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-dash.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-plus-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-plus.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-x-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart-x.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart2.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart3.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cart4.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cash-coin.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cash-stack.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cash.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\cast.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-dots-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-dots.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left-dots-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left-dots.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left-quote-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left-quote.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left-text-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left-text.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-left.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-quote-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-quote.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right-dots-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right-dots.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right-quote-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right-quote.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right-text-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right-text.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-right.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-square-dots-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-square-dots.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-square-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-square-quote-fill.svg" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\chat-square-quote.svg" />
+    <Content Include="HafezAcademy\Cartoon man and robot sitting at laptops in workplace together.jpg" />
+    <Content Include="HafezAcademy\Cash.html" />
+    <Content Include="HafezAcademy\CashEn.html" />
+    <Content Include="HafezAcademy\Ch1L1.html" />
+    <Content Include="HafezAcademy\CH1L10.html" />
+    <Content Include="HafezAcademy\CH1L11.html" />
+    <Content Include="HafezAcademy\CH1L12.html" />
+    <Content Include="HafezAcademy\CH1L13.html" />
+    <Content Include="HafezAcademy\CH1L14.html" />
+    <Content Include="HafezAcademy\CH1L15.html" />
+    <Content Include="HafezAcademy\CH1L2.html" />
+    <Content Include="HafezAcademy\CH1L4.html" />
+    <Content Include="HafezAcademy\CH1L5.html" />
+    <Content Include="HafezAcademy\CH1L6.html" />
+    <Content Include="HafezAcademy\CH1L7.html" />
+    <Content Include="HafezAcademy\CH1L8.html" />
+    <Content Include="HafezAcademy\CH2L1.html" />
+    <Content Include="HafezAcademy\CH2L2.html" />
+    <Content Include="HafezAcademy\CH2L3.html" />
+    <Content Include="HafezAcademy\CH2L4.html" />
+    <Content Include="HafezAcademy\CH2L5.html" />
+    <Content Include="HafezAcademy\CH2L6.html" />
+    <Content Include="HafezAcademy\CH2L7.html" />
+    <Content Include="HafezAcademy\CH2L8.html" />
+    <Content Include="HafezAcademy\CH2L9.html" />
+    <Content Include="HafezAcademy\Ch2Lessons.html" />
+    <Content Include="HafezAcademy\CH3L1.html" />
+    <Content Include="HafezAcademy\CH3L10.html" />
+    <Content Include="HafezAcademy\CH3L11.html" />
+    <Content Include="HafezAcademy\CH3L12.html" />
+    <Content Include="HafezAcademy\CH3L13.html" />
+    <Content Include="HafezAcademy\CH3L14.html" />
+    <Content Include="HafezAcademy\CH3L15.html" />
+    <Content Include="HafezAcademy\CH3L16.html" />
+    <Content Include="HafezAcademy\CH3L17.html" />
+    <Content Include="HafezAcademy\CH3L18.html" />
+    <Content Include="HafezAcademy\CH3L19.html" />
+    <Content Include="HafezAcademy\CH3L2.html" />
+    <Content Include="HafezAcademy\CH3L21.html" />
+    <Content Include="HafezAcademy\CH3L22.html" />
+    <Content Include="HafezAcademy\CH3L23.html" />
+    <Content Include="HafezAcademy\CH3L24.html" />
+    <Content Include="HafezAcademy\CH3L25.html" />
+    <Content Include="HafezAcademy\CH3L26.html" />
+    <Content Include="HafezAcademy\CH3L3.html" />
+    <Content Include="HafezAcademy\CH3L4.html" />
+    <Content Include="HafezAcademy\CH3L5.html" />
+    <Content Include="HafezAcademy\CH3L6.html" />
+    <Content Include="HafezAcademy\CH3L7.html" />
+    <Content Include="HafezAcademy\CH3L8.html" />
+    <Content Include="HafezAcademy\CH3L9.html" />
+    <Content Include="HafezAcademy\Ch3Lessons.html" />
+    <Content Include="HafezAcademy\Ch4Lessons.html" />
+    <Content Include="HafezAcademy\Ch5Lessons.html" />
+    <Content Include="HafezAcademy\Ch6Lessons.html" />
+    <Content Include="HafezAcademy\CH7L1.html" />
+    <Content Include="HafezAcademy\CH7L10.html" />
+    <Content Include="HafezAcademy\CH7L11.html" />
+    <Content Include="HafezAcademy\CH7L12.html" />
+    <Content Include="HafezAcademy\CH7L13.html" />
+    <Content Include="HafezAcademy\CH7L14.html" />
+    <Content Include="HafezAcademy\CH7L15.html" />
+    <Content Include="HafezAcademy\CH7L16.html" />
+    <Content Include="HafezAcademy\CH7L2.html" />
+    <Content Include="HafezAcademy\CH7L3.html" />
+    <Content Include="HafezAcademy\CH7L4.html" />
+    <Content Include="HafezAcademy\CH7L5.html" />
+    <Content Include="HafezAcademy\CH7L6.html" />
+    <Content Include="HafezAcademy\CH7L7.html" />
+    <Content Include="HafezAcademy\CH7L8.html" />
+    <Content Include="HafezAcademy\CH7L9.html" />
+    <Content Include="HafezAcademy\changelog.txt" />
+    <Content Include="HafezAcademy\Heroo.png" />
+    <Content Include="HafezAcademy\Images\businesspeople-working-finance-accounting-analyze-financi %281%29.jpg" />
+    <Content Include="HafezAcademy\Images\flat-lay-business-concept.jpg" />
+    <Content Include="HafezAcademy\Images\man-giving-bar-graph-presentation-using-high-technology-digital-pen.jpg" />
+    <Content Include="HafezAcademy\videoch3l22.html" />
+    <Content Include="HafezAcademy\CHTEST10.html" />
+    <Content Include="HafezAcademy\CHTEST15.html" />
+    <Content Include="HafezAcademy\CHTEST20.html" />
+    <Content Include="HafezAcademy\CHTEST25.html" />
+    <Content Include="HafezAcademy\CHTEST30.html" />
+    <Content Include="HafezAcademy\CHTEST35.html" />
+    <Content Include="HafezAcademy\CHTEST5.html" />
+    <Content Include="HafezAcademy\ConnectUs.html" />
+    <Content Include="HafezAcademy\ConnectUsAr.html" />
+    <Content Include="HafezAcademy\Email.html" />
+    <Content Include="HafezAcademy\HafezAcademrEn.html" />
+    <Content Include="HafezAcademy\HafezAcademyAr.html" />
+    <Content Include="HafezAcademy\HtmlPage1.html" />
+    <Content Include="HafezAcademy\HtmlPage2.html" />
+    <Content Include="HafezAcademy\Ibrahim Hafez resume CMA &amp; MBA.html" />
+    <Content Include="HafezAcademy\Ibrahim Hafez resume CMA &amp; MBAAR.html" />
+    <Content Include="HafezAcademy\ibrahim.jpg" />
+    <Content Include="HafezAcademy\index.css" />
+    <Content Include="HafezAcademy\index.html" />
+    <Content Include="HafezAcademy\indexx.html" />
+    <Content Include="HafezAcademy\learn.PNG" />
+    <Content Include="HafezAcademy\line.png" />
+    <Content Include="HafezAcademy\lololol.png" />
+    <Content Include="HafezAcademy\lose5.mp3" />
+    <Content Include="HafezAcademy\MainPage.css" />
+    <Content Include="HafezAcademy\ODQ5NTI5ODg0.jpg" />
+    <Content Include="HafezAcademy\Online and offline learning comparison.jpg" />
+    <Content Include="HafezAcademy\payment.html" />
+    <Content Include="HafezAcademy\perspective-exterior-nobody-empty-box.jpg" />
+    <Content Include="HafezAcademy\PFA-01.png" />
+    <Content Include="HafezAcademy\PFACourse.html" />
+    <Content Include="HafezAcademy\PFACourseAr.html" />
+    <Content Include="HafezAcademy\positive-right-.mp3" />
+    <Content Include="HafezAcademy\qq.wav" />
+    <Content Include="HafezAcademy\questions.js" />
+    <Content Include="HafezAcademy\Readme.txt" />
+    <Content Include="HafezAcademy\ReviewCh1.html" />
+    <Content Include="HafezAcademy\ReviewCh1Ar.html" />
+    <Content Include="HafezAcademy\rrrrr.png" />
+    <Content Include="HafezAcademy\script.js" />
+    <Content Include="HafezAcademy\style.css" />
+    <Content Include="HafezAcademy\TCh1L1.html" />
+    <Content Include="HafezAcademy\TCH1L2.html" />
+    <Content Include="HafezAcademy\TCH2L1.html" />
+    <Content Include="HafezAcademy\TCH2L2.html" />
+    <Content Include="HafezAcademy\TCH3L1.html" />
+    <Content Include="HafezAcademy\TCH3L2.html" />
+    <Content Include="HafezAcademy\test.PNG" />
+    <Content Include="HafezAcademy\ThanitAugust_54.jpg" />
+    <Content Include="HafezAcademy\Tiny man chatting online with AI assistant.jpg" />
+    <Content Include="HafezAcademy\Tiny women learning online on computer.jpg" />
+    <Content Include="HafezAcademy\Try.html" />
+    <Content Include="HafezAcademy\Tvideoch1l1.html" />
+    <Content Include="HafezAcademy\Tvideoch1L2.html" />
+    <Content Include="HafezAcademy\Tvideoch2l1.html" />
+    <Content Include="HafezAcademy\Tvideoch2l2.html" />
+    <Content Include="HafezAcademy\Tvideoch3l1.html" />
+    <Content Include="HafezAcademy\Tvideoch3l2.html" />
+    <Content Include="HafezAcademy\Tvideoch5l1.html" />
+    <Content Include="HafezAcademy\Tvideoch5l2.html" />
+    <Content Include="HafezAcademy\Tvideooch3l1.html" />
+    <Content Include="HafezAcademy\Tvideosch1l1.html" />
+    <Content Include="HafezAcademy\Tvideosch1L2.html" />
+    <Content Include="HafezAcademy\Tvideosch2l1.html" />
+    <Content Include="HafezAcademy\Tvideosch2L2.html" />
+    <Content Include="HafezAcademy\Tvideosch3l1.html" />
+    <Content Include="HafezAcademy\Tvideosch3l2.html" />
+    <Content Include="HafezAcademy\Tvideosch4l1.html" />
+    <Content Include="HafezAcademy\Tvideosch4L2.html" />
+    <Content Include="HafezAcademy\unnamed.png" />
+    <Content Include="HafezAcademy\videoch1l1.html" />
+    <Content Include="HafezAcademy\videoch1l13.html" />
+    <Content Include="HafezAcademy\videoch1l14.html" />
+    <Content Include="HafezAcademy\videoch1l15.html" />
+    <Content Include="HafezAcademy\videoch1L2.html" />
+    <Content Include="HafezAcademy\videoch1l4.html" />
+    <Content Include="HafezAcademy\videoch1l5.html" />
+    <Content Include="HafezAcademy\videoch1l7.html" />
+    <Content Include="HafezAcademy\videoch2l1.html" />
+    <Content Include="HafezAcademy\videoch2l2.html" />
+    <Content Include="HafezAcademy\videoch2l3.html" />
+    <Content Include="HafezAcademy\videoch2l4.html" />
+    <Content Include="HafezAcademy\videoch2l5.html" />
+    <Content Include="HafezAcademy\videoch2l6.html" />
+    <Content Include="HafezAcademy\videoch2l7.html" />
+    <Content Include="HafezAcademy\videoch2l8.html" />
+    <Content Include="HafezAcademy\videoch2l9.html" />
+    <Content Include="HafezAcademy\videoch3l1.html" />
+    <Content Include="HafezAcademy\videoch3l10.html" />
+    <Content Include="HafezAcademy\videoch3l11.html" />
+    <Content Include="HafezAcademy\videoch3l12.html" />
+    <Content Include="HafezAcademy\videoch3l13.html" />
+    <Content Include="HafezAcademy\videoch3l14.html" />
+    <Content Include="HafezAcademy\videoch3l15.html" />
+    <Content Include="HafezAcademy\videoch3l16.html" />
+    <Content Include="HafezAcademy\videoch3l18.html" />
+    <Content Include="HafezAcademy\videoch3l19.html" />
+    <Content Include="HafezAcademy\videoch3l2.html" />
+    <Content Include="HafezAcademy\videoch3l20.html" />
+    <Content Include="HafezAcademy\videoch3l21.html" />
+    <Content Include="HafezAcademy\videoch3l23.html" />
+    <Content Include="HafezAcademy\videoch3l24.html" />
+    <Content Include="HafezAcademy\videoch3l25.html" />
+    <Content Include="HafezAcademy\videoch3l26.html" />
+    <Content Include="HafezAcademy\videoch3l3.html" />
+    <Content Include="HafezAcademy\videoch3l4.html" />
+    <Content Include="HafezAcademy\videoch3l5.html" />
+    <Content Include="HafezAcademy\videoch3l6.html" />
+    <Content Include="HafezAcademy\videoch3l7.html" />
+    <Content Include="HafezAcademy\videoch3l8.html" />
+    <Content Include="HafezAcademy\videoch3l9.html" />
+    <Content Include="HafezAcademy\videoch5l1.html" />
+    <Content Include="HafezAcademy\videoch5l2.html" />
+    <Content Include="HafezAcademy\videoch5l3.html" />
+    <Content Include="HafezAcademy\videoch5l4.html" />
+    <Content Include="HafezAcademy\videoch5l5.html" />
+    <Content Include="HafezAcademy\videoch5l6.html" />
+    <Content Include="HafezAcademy\videoch5l7.html" />
+    <Content Include="HafezAcademy\videoch5l8.html" />
+    <Content Include="HafezAcademy\videoo2ch3l18.html" />
+    <Content Include="HafezAcademy\videoo3ch3l18.html" />
+    <Content Include="HafezAcademy\videooch2l3.html" />
+    <Content Include="HafezAcademy\videooch2l4.html" />
+    <Content Include="HafezAcademy\videooch2l5.html" />
+    <Content Include="HafezAcademy\videooch2l6.html" />
+    <Content Include="HafezAcademy\videooch2l7.html" />
+    <Content Include="HafezAcademy\videooch2l8.html" />
+    <Content Include="HafezAcademy\videooch2l9.html" />
+    <Content Include="HafezAcademy\videooch3l1.html" />
+    <Content Include="HafezAcademy\videooch3l12.html" />
+    <Content Include="HafezAcademy\videooch3l13.html" />
+    <Content Include="HafezAcademy\videooch3l14.html" />
+    <Content Include="HafezAcademy\videooch3l15.html" />
+    <Content Include="HafezAcademy\videooch3l16.html" />
+    <Content Include="HafezAcademy\videooch3l17.html" />
+    <Content Include="HafezAcademy\videooch3l18.html" />
+    <Content Include="HafezAcademy\videooch3l23.html" />
+    <Content Include="HafezAcademy\videooch3l5.html" />
+    <Content Include="HafezAcademy\videooch3l6.html" />
+    <Content Include="HafezAcademy\videooch3l7.html" />
+    <Content Include="HafezAcademy\videooch3l8.html" />
+    <Content Include="HafezAcademy\videooch3l9.html" />
+    <Content Include="HafezAcademy\videosch1l1.html" />
+    <Content Include="HafezAcademy\VIDEOSCH1L10.html" />
+    <Content Include="HafezAcademy\videosch1l11.html" />
+    <Content Include="HafezAcademy\videosch1l12.html" />
+    <Content Include="HafezAcademy\videosch1l13.html" />
+    <Content Include="HafezAcademy\videosch1l14.html" />
+    <Content Include="HafezAcademy\videosch1l15.html" />
+    <Content Include="HafezAcademy\videosch1L2.html" />
+    <Content Include="HafezAcademy\videosch1l3.html" />
+    <Content Include="HafezAcademy\videosch1l4.html" />
+    <Content Include="HafezAcademy\videosch1l5.html" />
+    <Content Include="HafezAcademy\videosch1l6.html" />
+    <Content Include="HafezAcademy\videosch1l7.html" />
+    <Content Include="HafezAcademy\videosch1l8.html" />
+    <Content Include="HafezAcademy\videosch1l9.html" />
+    <Content Include="HafezAcademy\videosch2l1.html" />
+    <Content Include="HafezAcademy\videosch2L2.html" />
+    <Content Include="HafezAcademy\videosch2l3.html" />
+    <Content Include="HafezAcademy\videosch2l4.html" />
+    <Content Include="HafezAcademy\videosch2l5.html" />
+    <Content Include="HafezAcademy\videosch2l6.html" />
+    <Content Include="HafezAcademy\videosch2l7.html" />
+    <Content Include="HafezAcademy\videosch2l8.html" />
+    <Content Include="HafezAcademy\videosch2l9.html" />
+    <Content Include="HafezAcademy\videosch3l1.html" />
+    <Content Include="HafezAcademy\videosch3l10.html" />
+    <Content Include="HafezAcademy\videosch3l11.html" />
+    <Content Include="HafezAcademy\videosch3l12.html" />
+    <Content Include="HafezAcademy\videosch3l13.html" />
+    <Content Include="HafezAcademy\videosch3l14.html" />
+    <Content Include="HafezAcademy\videosch3l15.html" />
+    <Content Include="HafezAcademy\videosch3l16.html" />
+    <Content Include="HafezAcademy\videosch3l17.html" />
+    <Content Include="HafezAcademy\videosch3l18.html" />
+    <Content Include="HafezAcademy\videosch3l19.html" />
+    <Content Include="HafezAcademy\videosch3l2.html" />
+    <Content Include="HafezAcademy\videosch3l20.html" />
+    <Content Include="HafezAcademy\videosch3l21.html" />
+    <Content Include="HafezAcademy\videosch3l22.html" />
+    <Content Include="HafezAcademy\videosch3l23.html" />
+    <Content Include="HafezAcademy\videosch3l24.html" />
+    <Content Include="HafezAcademy\videosch3l25.html" />
+    <Content Include="HafezAcademy\videosch3l26.html" />
+    <Content Include="HafezAcademy\videosch3l3.html" />
+    <Content Include="HafezAcademy\videosch3l4.html" />
+    <Content Include="HafezAcademy\videosch3l5.html" />
+    <Content Include="HafezAcademy\videosch3l6.html" />
+    <Content Include="HafezAcademy\videosch3l7.html" />
+    <Content Include="HafezAcademy\videosch3l8.html" />
+    <Content Include="HafezAcademy\videosch3l9.html" />
+    <Content Include="HafezAcademy\videosch4l1.html" />
+    <Content Include="HafezAcademy\videosch4L10.html" />
+    <Content Include="HafezAcademy\videosch4L11.html" />
+    <Content Include="HafezAcademy\videosch4L2.html" />
+    <Content Include="HafezAcademy\videosch4L3.html" />
+    <Content Include="HafezAcademy\videosch4L4.html" />
+    <Content Include="HafezAcademy\videosch4L5.html" />
+    <Content Include="HafezAcademy\videosch4L6.html" />
+    <Content Include="HafezAcademy\videosch4L7.html" />
+    <Content Include="HafezAcademy\videosch4L8.html" />
+    <Content Include="HafezAcademy\videosch4L9.html" />
+    <Content Include="HafezAcademy\videosch4test.html" />
+    <Content Include="HafezAcademy\videosch6l1.html" />
+    <Content Include="HafezAcademy\videosch6l10.html" />
+    <Content Include="HafezAcademy\videosch6l11.html" />
+    <Content Include="HafezAcademy\videosch6l12.html" />
+    <Content Include="HafezAcademy\videosch6l13.html" />
+    <Content Include="HafezAcademy\videosch6l14.html" />
+    <Content Include="HafezAcademy\videosch6l15.html" />
+    <Content Include="HafezAcademy\videosch6l16.html" />
+    <Content Include="HafezAcademy\videosch6l17.html" />
+    <Content Include="HafezAcademy\videosch6l18.html" />
+    <Content Include="HafezAcademy\videosch6l19.html" />
+    <Content Include="HafezAcademy\videosch6l2.html" />
+    <Content Include="HafezAcademy\videosch6l20.html" />
+    <Content Include="HafezAcademy\videosch6l3.html" />
+    <Content Include="HafezAcademy\videosch6l4.html" />
+    <Content Include="HafezAcademy\videosch6l5.html" />
+    <Content Include="HafezAcademy\videosch6l6.html" />
+    <Content Include="HafezAcademy\videosch6l7.html" />
+    <Content Include="HafezAcademy\videosch6l8.html" />
+    <Content Include="HafezAcademy\videosch6l9.html" />
+    <Content Include="HafezAcademy\wangsina_333_03_2022_8.jpg" />
+    <Content Include="HafezAcademy\WhatsApp Image 2021-10-05 at 3.57.59 AM.jpeg" />
+    <Content Include="HafezAcademy\wwww.png" />
+    <Content Include="HafezAcademy\youtube %284%29.png" />
+    <Content Include="HafezAcademy\youtube %286%29.png" />
+    <Content Include="HafezAcademy\تترجمة.js" />
+    <Content Include="HafezAcademy\تخرج مقاس مظبوط-01.png" />
+    <Content Include="HafezAcademy\تخرج-01.png" />
+    <Content Include="HafezAcademy\ترجمة.html" />
+    <Content Include="HafezAcademy\جد.png" />
+    <Content Include="HafezAcademy\جدول.png" />
+    <Content Include="HafezAcademy\ش-01.png" />
+    <Content Include="HafezAcademy\نسبة.html" />
+    <Content Include="Ninestars\assets\css\style.css" />
+    <Content Include="Ninestars\assets\img\about-img.svg" />
+    <Content Include="Ninestars\assets\img\apple-touch-icon.png" />
+    <Content Include="Ninestars\assets\img\clients\client-1.png" />
+    <Content Include="Ninestars\assets\img\clients\client-2.png" />
+    <Content Include="Ninestars\assets\img\clients\client-3.png" />
+    <Content Include="Ninestars\assets\img\clients\client-4.png" />
+    <Content Include="Ninestars\assets\img\clients\client-5.png" />
+    <Content Include="Ninestars\assets\img\clients\client-6.png" />
+    <Content Include="Ninestars\assets\img\clients\client-7.png" />
+    <Content Include="Ninestars\assets\img\clients\client-8.png" />
+    <Content Include="Ninestars\assets\img\favicon.png" />
+    <Content Include="Ninestars\assets\img\hero-img.svg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-1.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-2.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-3.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-4.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-5.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-6.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-7.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-8.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-9.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-details-1.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-details-2.jpg" />
+    <Content Include="Ninestars\assets\img\portfolio\portfolio-details-3.jpg" />
+    <Content Include="Ninestars\assets\img\team\team-1.jpg" />
+    <Content Include="Ninestars\assets\img\team\team-2.jpg" />
+    <Content Include="Ninestars\assets\img\team\team-3.jpg" />
+    <Content Include="Ninestars\assets\img\team\team-4.jpg" />
+    <Content Include="Ninestars\assets\js\main.js" />
+    <Content Include="Ninestars\assets\vendor\aos\aos.css" />
+    <Content Include="Ninestars\assets\vendor\aos\aos.js" />
+    <Content Include="Ninestars\assets\vendor\bootstrap-icons\bootstrap-icons.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap-icons\index.html" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.rtl.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.rtl.min.css" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.bundle.js" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.bundle.min.js" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.esm.js" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.esm.min.js" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.js" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.min.js" />
+    <Content Include="Ninestars\assets\vendor\boxicons\css\animations.css" />
+    <Content Include="Ninestars\assets\vendor\boxicons\css\boxicons.css" />
+    <Content Include="Ninestars\assets\vendor\boxicons\css\boxicons.min.css" />
+    <Content Include="Ninestars\assets\vendor\boxicons\css\transformations.css" />
+    <Content Include="Ninestars\assets\vendor\boxicons\fonts\boxicons.svg" />
+    <Content Include="Ninestars\assets\vendor\glightbox\css\glightbox.css" />
+    <Content Include="Ninestars\assets\vendor\glightbox\css\glightbox.min.css" />
+    <Content Include="Ninestars\assets\vendor\glightbox\js\glightbox.js" />
+    <Content Include="Ninestars\assets\vendor\glightbox\js\glightbox.min.js" />
+    <Content Include="Ninestars\assets\vendor\isotope-layout\isotope.pkgd.js" />
+    <Content Include="Ninestars\assets\vendor\isotope-layout\isotope.pkgd.min.js" />
+    <Content Include="Ninestars\assets\vendor\php-email-form\validate.js" />
+    <Content Include="Ninestars\assets\vendor\swiper\swiper-bundle.min.css" />
+    <Content Include="Ninestars\assets\vendor\swiper\swiper-bundle.min.js" />
+    <Content Include="Ninestars\changelog.txt" />
+    <Content Include="Ninestars\forms\contact.php" />
+    <Content Include="Ninestars\forms\Readme.txt" />
+    <Content Include="Ninestars\index.html" />
+    <Content Include="Ninestars\inner-page.html" />
+    <Content Include="Ninestars\portfolio-details.html" />
+    <Content Include="Ninestars\Readme.txt" />
+    <Content Include="obj\Debug\akrmra.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\akrmra.dll" />
+    <Content Include="obj\Debug\akrmra.pdb" />
+    <Content Include="obj\Debug\akrmra.csproj.CopyComplete" />
+    <Content Include="obj\Debug\akrmra.csproj.CoreCompileInputs.cache" />
+    <Content Include="obj\Debug\akrmra.csprojAssemblyReference.cache" />
+    <Content Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <Content Include="HafezAcademy\assetsss\fonts\Flaticon.woff" />
+    <Content Include="HafezAcademy\assetsss\fonts\flexslider-icon.eot" />
+    <Content Include="HafezAcademy\assetsss\fonts\flexslider-icon.ttf" />
+    <Content Include="HafezAcademy\assetsss\fonts\flexslider-icon.woff" />
+    <Content Include="HafezAcademy\assetsss\fonts\fontawesome-webfont.eot" />
+    <Content Include="HafezAcademy\assetsss\fonts\fontawesome-webfont.ttf" />
+    <Content Include="HafezAcademy\assetsss\fonts\fontawesome-webfont.woff" />
+    <Content Include="HafezAcademy\assetsss\fonts\fontawesome-webfont.woff2" />
+    <Content Include="HafezAcademy\assetsss\fonts\FontAwesome.otf" />
+    <Content Include="HafezAcademy\assetsss\fonts\slick.eot" />
+    <Content Include="HafezAcademy\assetsss\fonts\slick.ttf" />
+    <Content Include="HafezAcademy\assetsss\fonts\slick.woff" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap-icons\bootstrap-icons.json" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff2" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.rtl.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\css\bootstrap.rtl.min.css.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.bundle.js.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.bundle.min.js.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.esm.js.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.esm.min.js.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.js.map" />
+    <Content Include="HafezAcademy\assets\vendor\bootstrap\js\bootstrap.min.js.map" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\fonts\boxicons.eot" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\fonts\boxicons.ttf" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\fonts\boxicons.woff" />
+    <Content Include="HafezAcademy\assets\vendor\boxicons\fonts\boxicons.woff2" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.eot" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.less" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.ttf" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.woff" />
+    <Content Include="HafezAcademy\assets\vendor\remixicon\remixicon.woff2" />
+    <Content Include="HafezAcademy\bootstrap-icons-1.5.0\bootstrap-icons.json" />
+    <Content Include="HafezAcademy\logo.png.webp" />
+    <Content Include="HafezAcademy\pfa1.webp" />
+    <Content Include="HafezAcademy\sss.config" />
+    <Content Include="Ninestars\assets\vendor\bootstrap-icons\bootstrap-icons.json" />
+    <Content Include="Ninestars\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff" />
+    <Content Include="Ninestars\assets\vendor\bootstrap-icons\fonts\bootstrap-icons.woff2" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.rtl.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.rtl.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\css\bootstrap.rtl.min.css.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.bundle.js.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.bundle.min.js.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.esm.js.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.esm.min.js.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.js.map" />
+    <Content Include="Ninestars\assets\vendor\bootstrap\js\bootstrap.min.js.map" />
+    <Content Include="Ninestars\assets\vendor\boxicons\fonts\boxicons.eot" />
+    <Content Include="Ninestars\assets\vendor\boxicons\fonts\boxicons.ttf" />
+    <Content Include="Ninestars\assets\vendor\boxicons\fonts\boxicons.woff" />
+    <Content Include="Ninestars\assets\vendor\boxicons\fonts\boxicons.woff2" />
+    <Content Include="Quiz\index.html" />
+    <Content Include="Quiz\js\questions.js" />
+    <Content Include="Quiz\js\script.js" />
+    <Content Include="Quiz\style.css" />
+    <Content Include="Scripts\bootstrap.bundle.js" />
+    <Content Include="Scripts\bootstrap.bundle.min.js" />
+    <Content Include="Scripts\bootstrap.esm.js" />
+    <Content Include="Scripts\bootstrap.esm.min.js" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="Scripts\bootstrap.min.js.map" />
+    <Content Include="Scripts\bootstrap.js.map" />
+    <Content Include="Scripts\bootstrap.esm.min.js.map" />
+    <Content Include="Scripts\bootstrap.esm.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.min.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.js.map" />
+    <Content Include="Content\bootstrap.rtl.min.css.map" />
+    <Content Include="Content\bootstrap.rtl.css.map" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Content\bootstrap-utilities.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Content\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.css.map" />
+    <Content Include="Content\bootstrap-grid.min.css.map" />
+    <Content Include="Content\bootstrap-grid.css.map" />
+    <Content Include="Professional OF Financial Accountant 1st ed.pdf" />
+    <None Include="Properties\PublishProfiles\HafezAcademy.pubxml" />
+    <None Include="Scripts\jquery-3.6.0.intellisense.js" />
+    <Content Include="Scripts\fontawesome\all.js" />
+    <Content Include="Scripts\fontawesome\all.min.js" />
+    <Content Include="Scripts\fontawesome\brands.js" />
+    <Content Include="Scripts\fontawesome\brands.min.js" />
+    <Content Include="Scripts\fontawesome\conflict-detection.js" />
+    <Content Include="Scripts\fontawesome\conflict-detection.min.js" />
+    <Content Include="Scripts\fontawesome\fontawesome.js" />
+    <Content Include="Scripts\fontawesome\fontawesome.min.js" />
+    <Content Include="Scripts\fontawesome\regular.js" />
+    <Content Include="Scripts\fontawesome\regular.min.js" />
+    <Content Include="Scripts\fontawesome\solid.js" />
+    <Content Include="Scripts\fontawesome\solid.min.js" />
+    <Content Include="Scripts\fontawesome\v4-shims.js" />
+    <Content Include="Scripts\fontawesome\v4-shims.min.js" />
+    <Content Include="Scripts\jquery-3.6.0.js" />
+    <Content Include="Scripts\jquery-3.6.0.min.js" />
+    <Content Include="Scripts\jquery-3.6.0.slim.js" />
+    <Content Include="Scripts\jquery-3.6.0.slim.min.js" />
+    <Content Include="Scripts\jquery-3.6.0.slim.min.map" />
+    <Content Include="Scripts\jquery-3.6.0.min.map" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\Home\About.cshtml" />
+    <Content Include="Views\Home\Contact.cshtml" />
+    <Content Include="Views\Home\Index.cshtml" />
+    <Content Include="Views\Default\Index.cshtml" />
+    <Content Include="Views\Comments\Create.cshtml" />
+    <Content Include="Views\Comments\Delete.cshtml" />
+    <Content Include="Views\Comments\Details.cshtml" />
+    <Content Include="Views\Comments\Edit.cshtml" />
+    <Content Include="Views\Comments\Index.cshtml" />
+    <Content Include="Views\Users\Create.cshtml" />
+    <Content Include="Views\Users\Login.cshtml" />
+    <Content Include="Views\Users\LoginEn.cshtml" />
+    <Content Include="Views\Users\AAfterbuy.cshtml" />
+    <Content Include="webfonts\fa-brands-400.svg" />
+    <Content Include="webfonts\fa-regular-400.svg" />
+    <Content Include="webfonts\fa-solid-900.svg" />
+    <Content Include="webfonts\fa-solid-900.woff2" />
+    <Content Include="webfonts\fa-solid-900.woff" />
+    <Content Include="webfonts\fa-solid-900.ttf" />
+    <Content Include="webfonts\fa-solid-900.eot" />
+    <Content Include="webfonts\fa-regular-400.woff2" />
+    <Content Include="webfonts\fa-regular-400.woff" />
+    <Content Include="webfonts\fa-regular-400.ttf" />
+    <Content Include="webfonts\fa-regular-400.eot" />
+    <Content Include="webfonts\fa-brands-400.woff2" />
+    <Content Include="webfonts\fa-brands-400.woff" />
+    <Content Include="webfonts\fa-brands-400.ttf" />
+    <Content Include="webfonts\fa-brands-400.eot" />
+    <Content Include="Views\Users\Ch1Lessons.cshtml" />
+    <Content Include="Views\Users\videosch1l1.cshtml" />
+    <Content Include="Views\Users\videoch1l1.cshtml" />
+    <Content Include="Views\Users\videosch1L2.cshtml" />
+    <Content Include="Views\Users\videoch1L2.cshtml" />
+    <Content Include="Views\Users\videosch1l3.cshtml" />
+    <Content Include="Views\Users\videosch1l4.cshtml" />
+    <Content Include="Views\Users\videoch1l4.cshtml" />
+    <Content Include="Views\Users\videosch1l5.cshtml" />
+    <Content Include="Views\Users\videoch1l5.cshtml" />
+    <Content Include="Views\Users\videosch1l6.cshtml" />
+    <Content Include="Views\Users\videosch1l7.cshtml" />
+    <Content Include="Views\Users\videoch1l7.cshtml" />
+    <Content Include="Views\Users\videosch1l8.cshtml" />
+    <Content Include="Views\Users\videosch1l9.cshtml" />
+    <Content Include="Views\Users\VIDEOSCH1L10.cshtml" />
+    <Content Include="Views\Users\videosch1l11.cshtml" />
+    <Content Include="Views\Users\videosch1l12.cshtml" />
+    <Content Include="Views\Users\videosch1l13.cshtml" />
+    <Content Include="Views\Users\videoch1l13.cshtml" />
+    <Content Include="Views\Users\videosch1l14.cshtml" />
+    <Content Include="Views\Users\videoch1l14.cshtml" />
+    <Content Include="Views\Users\videosch1l15.cshtml" />
+    <Content Include="Views\Users\videoch1l15.cshtml" />
+    <Content Include="Views\model1\Create.cshtml" />
+    <Content Include="Views\model1\Delete.cshtml" />
+    <Content Include="Views\model1\Details.cshtml" />
+    <Content Include="Views\model1\Edit.cshtml" />
+    <Content Include="Views\model1\Index.cshtml" />
+    <Content Include="Views\model1\Indexxx.cshtml" />
+    <Content Include="Views\Iqrars\Create.cshtml" />
+    <Content Include="Views\Iqrars\Delete.cshtml" />
+    <Content Include="Views\Iqrars\Details.cshtml" />
+    <Content Include="Views\Iqrars\Edit.cshtml" />
+    <Content Include="Views\Iqrars\Index.cshtml" />
+    <Content Include="Views\Iqrars\Indexxx.cshtml" />
+    <Content Include="Views\Home\Error.cshtml" />
+    <Content Include="Views\Home\Complete.cshtml" />
+    <Content Include="Views\Users\Ch7Lessons.cshtml" />
+    <Content Include="Views\Users\videoch7l1.cshtml" />
+    <Content Include="Views\Users\VIDEOch7L10.cshtml" />
+    <Content Include="Views\Users\videoch7l11.cshtml" />
+    <Content Include="Views\Users\videoch7l12.cshtml" />
+    <Content Include="Views\Users\videoch7l13.cshtml" />
+    <Content Include="Views\Users\videoch7l14.cshtml" />
+    <Content Include="Views\Users\videoch7l15.cshtml" />
+    <Content Include="Views\Users\videoch7l16.cshtml" />
+    <Content Include="Views\Users\videoch7L2.cshtml" />
+    <Content Include="Views\Users\videoch7l3.cshtml" />
+    <Content Include="Views\Users\videoch7l4.cshtml" />
+    <Content Include="Views\Users\videoch7l5.cshtml" />
+    <Content Include="Views\Users\videoch7l6.cshtml" />
+    <Content Include="Views\Users\videoch7l7.cshtml" />
+    <Content Include="Views\Users\videoch7l8.cshtml" />
+    <Content Include="Views\Users\videoch7l9.cshtml" />
+    <Content Include="Views\Users\videooch7l13.cshtml" />
+    <Content Include="Views\Users\videoOch7l7.cshtml" />
+    <Content Include="Views\Users\videooch7l9.cshtml" />
+    <Content Include="Views\Users\videoooch7l13.cshtml" />
+    <Content Include="Views\Discounts\Create.cshtml" />
+    <Content Include="Views\Discounts\Delete.cshtml" />
+    <Content Include="Views\Discounts\Edit.cshtml" />
+    <Content Include="Views\Discounts\Index.cshtml" />
+    <Content Include="Views\Users\videosch7l1.cshtml" />
+    <Content Include="Views\Users\VIDEOSch7L10.cshtml" />
+    <Content Include="Views\Users\videosch7l11.cshtml" />
+    <Content Include="Views\Users\videosch7l12.cshtml" />
+    <Content Include="Views\Users\videosch7l13.cshtml" />
+    <Content Include="Views\Users\videosch7l14.cshtml" />
+    <Content Include="Views\Users\videosch7l15.cshtml" />
+    <Content Include="Views\Users\videosch7l16.cshtml" />
+    <Content Include="Views\Users\videosch7l17.cshtml" />
+    <Content Include="Views\Users\videosch7L2.cshtml" />
+    <Content Include="Views\Users\videosch7l3.cshtml" />
+    <Content Include="Views\Users\videosch7l4.cshtml" />
+    <Content Include="Views\Users\videosch7l5.cshtml" />
+    <Content Include="Views\Users\videosch7l6.cshtml" />
+    <Content Include="Views\Users\videosch7l7.cshtml" />
+    <Content Include="Views\Users\videosch7l8.cshtml" />
+    <Content Include="Views\Users\videosch7l9.cshtml" />
+    <Content Include="Views\Data2\Create.cshtml" />
+    <Content Include="Views\Data2\Delete.cshtml" />
+    <Content Include="Views\Data2\Details.cshtml" />
+    <Content Include="Views\Data2\Edit.cshtml" />
+    <Content Include="Views\Data2\Index.cshtml" />
+    <Content Include="Views\Data2\Indexxx.cshtml" />
+    <Content Include="Views\Users\Ch2Lessons.cshtml" />
+    <Content Include="Views\Users\videosch2l1.cshtml" />
+    <Content Include="Views\Users\videoch2l1.cshtml" />
+    <Content Include="Views\Users\videosch2L2.cshtml" />
+    <Content Include="Views\Users\videoch2L2.cshtml" />
+    <Content Include="Views\Users\videoch2l3.cshtml" />
+    <Content Include="Views\Users\videooch2l3.cshtml" />
+    <Content Include="Views\Users\videoch2l4.cshtml" />
+    <Content Include="Views\Users\videooch2l4.cshtml" />
+    <Content Include="Views\Users\videosch2l5.cshtml" />
+    <Content Include="Views\Users\videoch2l5.cshtml" />
+    <Content Include="Views\Users\videooch2l5.cshtml" />
+    <Content Include="Views\Users\videosch2l6.cshtml" />
+    <Content Include="Views\Users\videoch2l6.cshtml" />
+    <Content Include="Views\Users\videooch2l6.cshtml" />
+    <Content Include="Views\Users\videosch2l7.cshtml" />
+    <Content Include="Views\Users\videoch2l7.cshtml" />
+    <Content Include="Views\Users\videooch2l7.cshtml" />
+    <Content Include="Views\Users\videosch2l8.cshtml" />
+    <Content Include="Views\Users\videoch2l8.cshtml" />
+    <Content Include="Views\Users\videooch2l8.cshtml" />
+    <Content Include="Views\Users\videosch2l9.cshtml" />
+    <Content Include="Views\Users\videoch2l9.cshtml" />
+    <Content Include="Views\Users\videooch2l9.cshtml" />
+    <Content Include="Views\Users\videosch2l3.cshtml" />
+    <Content Include="Views\Users\videosch2l4.cshtml" />
+    <Content Include="Views\Users\Ch3Lessons.cshtml" />
+    <Content Include="Views\Users\Ch4Lessons.cshtml" />
+    <Content Include="Views\Users\Ch5Lessons.cshtml" />
+    <Content Include="Views\Users\Ch6Lessons.cshtml" />
+    <Content Include="Views\Contacts\Create.cshtml" />
+    <Content Include="Views\Contacts\Delete.cshtml" />
+    <Content Include="Views\Contacts\Details.cshtml" />
+    <Content Include="Views\Contacts\Edit.cshtml" />
+    <Content Include="Views\Contacts\Index.cshtml" />
+    <Content Include="Views\Contacts\Indexxx.cshtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="HafezAcademy\bootstrap-icons-1.5.0\fonts\" />
+    <Folder Include="HafezAcademy\plugins\bootstrap\" />
+    <Folder Include="HafezAcademy\plugins\fonts\" />
+    <Folder Include="HafezAcademy\plugins\jQuery\" />
+    <Folder Include="HafezAcademy\plugins\shuffle\" />
+    <Folder Include="HafezAcademy\plugins\slick\fonts\" />
+    <Folder Include="HafezAcademy\plugins\themify-icons\fonts\" />
+    <Folder Include="HafezAcademy\slick\fonts\" />
+    <Folder Include="HafezAcademy\vendorsss\bootstrap\css\" />
+    <Folder Include="HafezAcademy\vendorsss\bootstrap\js\" />
+    <Folder Include="HafezAcademy\vendorsss\jquery\" />
+    <Folder Include="obj\Debug\TempPE\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Migrations\202110310249237_SecureContext.resx">
+      <DependentUpon>202110310249237_SecureContext.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202110310348007_initialContext.resx">
+      <DependentUpon>202110310348007_initialContext.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202110310404204_user3.resx">
+      <DependentUpon>202110310404204_user3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202206202304506_Data.resx">
+      <DependentUpon>202206202304506_Data.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202206210249344_Newwws.resx">
+      <DependentUpon>202206210249344_Newwws.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202206222320054_Comment.resx">
+      <DependentUpon>202206222320054_Comment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202206222354295_arabi.resx">
+      <DependentUpon>202206222354295_arabi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202206230018013_commmmmment.resx">
+      <DependentUpon>202206230018013_commmmmment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202207030026434_addressData.resx">
+      <DependentUpon>202207030026434_addressData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202207080424059_Quiz.resx">
+      <DependentUpon>202207080424059_Quiz.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202207080432063_Quizzz.resx">
+      <DependentUpon>202207080432063_Quizzz.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202207112353554_model1.resx">
+      <DependentUpon>202207112353554_model1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202207182139396_Timer.resx">
+      <DependentUpon>202207182139396_Timer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202207200247451_IqrarAndIshtrak.resx">
+      <DependentUpon>202207200247451_IqrarAndIshtrak.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202207200251336_IqraranddIshtrak.resx">
+      <DependentUpon>202207200251336_IqraranddIshtrak.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202209212330241_Kobon.resx">
+      <DependentUpon>202209212330241_Kobon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202209212347462_Delete.resx">
+      <DependentUpon>202209212347462_Delete.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202210040443385_Discount.resx">
+      <DependentUpon>202210040443385_Discount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202211131028177_Dataa2.resx">
+      <DependentUpon>202211131028177_Dataa2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202211131400375_datatt.resx">
+      <DependentUpon>202211131400375_datatt.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202308262033270_Contact.resx">
+      <DependentUpon>202308262033270_Contact.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202308271854123_cccoooo.resx">
+      <DependentUpon>202308271854123_cccoooo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202309070651061_NewContact.resx">
+      <DependentUpon>202309070651061_NewContact.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202309082114285_fffffff.resx">
+      <DependentUpon>202309082114285_fffffff.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202309082115297_ggggggggg.resx">
+      <DependentUpon>202309082115297_ggggggggg.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>61396</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:61396/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.0\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

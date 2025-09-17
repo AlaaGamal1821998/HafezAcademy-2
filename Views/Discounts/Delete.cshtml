@@ -1,0 +1,49 @@
+﻿@model akrmra.Models.Discount
+
+@{
+    ViewBag.Title = "تأكيد الحذف";
+}
+<div dir="rtl" class="mt-4">
+    <h2 class="text-danger border border-2 rounded-3 border-danger w-25  text-center my-4 mx-auto">
+        @ViewBag.Title
+    </h2>
+    <h3 class="text-danger">هل انت متأكد من أنك تريد حذف هذا الكود ؟</h3>
+    <div>
+        <dl class="dl-horizontal">
+            <dt>
+                @Html.DisplayNameFor(model => model.DiscountCode)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.DiscountCode)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.Amount)
+            </dt>
+
+            <dd>
+                @Html.DisplayFor(model => model.Amount)
+            </dd>
+
+            <dt>
+                @Html.DisplayNameFor(model => model.ExpiryDate)
+            </dt>
+
+            <dd>               
+                @Convert.ToDateTime(Model.ExpiryDate).ToString("dd/MM/yyyy")
+            </dd>
+
+        </dl>
+
+        @using (Html.BeginForm())
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="form-actions no-color">
+                <input type="submit" value="Delete" class="btn btn-danger" /> |
+                @Html.ActionLink("العودة الى شاشة عرض الاكواد", "Index",null,new {@class="btn btn-info" })
+            </div>
+        }
+    </div>
+</div>

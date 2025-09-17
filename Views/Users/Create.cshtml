@@ -1,0 +1,107 @@
+﻿@model  lec2.ViewModels.UserViewModel
+
+@{
+    ViewBag.Title = "Create";
+}
+<div class="container" >
+    <h2>انشاء مستخدم</h2>
+
+    <div class="col-md-8 mx-auto">
+        <form id="myForm">
+            @Html.AntiForgeryToken()
+
+            <div class="form-horizontal">
+                @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Name, htmlAttributes: new { @class = "control-label col-md-2" })
+                    <div>
+                        @Html.EditorFor(model => model.Name, new { htmlAttributes = new { @class = "form-control" } })
+                        @Html.ValidationMessageFor(model => model.Name, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Email, htmlAttributes: new { @class = "control-label col-md-2" })
+                    <div>
+                        @Html.EditorFor(model => model.Email, new { htmlAttributes = new { @class = "form-control" } })
+                        @Html.ValidationMessageFor(model => model.Email, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Password, new { @class = "control-label col-md-2" })
+                    <div>
+                        @Html.PasswordFor(model => model.Password, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.Password, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.ConfirmPassword, new { @class = "control-label col-md-2" })
+                    <div>
+                        @Html.PasswordFor(model => model.ConfirmPassword, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.ConfirmPassword, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    @Html.LabelFor(model => model.RoleID, null, htmlAttributes: new { @class = "control-label col-md-2" })
+                    <div>
+                        @Html.DropDownList("RoleID", null, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.RoleID, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+
+                <div class="form-group mt-3">
+                    <div class="d-grid">
+                        <input type="button" value="إضافة" class="btn btn-primary" id="btnAdd" />
+                    </div>
+                </div>
+            </div>
+        </form>
+
+        <div class="text-center">
+            @Html.ActionLink("العودة", "Users", "Login")
+        </div>
+    </div>
+    @section scripts {
+        <script>
+            $(document).ready(
+                function () {
+                    $("#btnAdd").click(AddUser);
+                }
+            );
+            function AddUser() {
+                if (!$("#myForm").valid()) {
+                    return false;
+                }
+                // add user code starts here
+                var formData = $("#myForm").serialize();
+
+                $.ajax(
+                    {
+                        type: "Post",
+                        url: "/Users/Create",
+                        data: formData,
+                        success: function (response) {
+
+                            if (response == "Success") {
+                                $("#Name").val('');
+                                $("#Email").val('');
+                                $("#Password").val('');
+                                $("#ConfirmPassword").val('');
+                                //$("#myForm").reset();
+                                alert("تمت اضافة المستخدم بنجاح");
+                            }
+                            else {
+                                alert("فشل في اضافة المستخدم");
+                            }
+
+                        }
+                    }
+                );
+
+            }
+        </script>
+    }
+</div>

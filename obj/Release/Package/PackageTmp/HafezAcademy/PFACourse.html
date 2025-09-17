@@ -1,0 +1,500 @@
+﻿<!DOCTYPE html>
+<html>
+<head oncontextmenu="return false">
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <!-- Vendor CSS Files -->
+
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600&family=Raleway:wght@300&display=swap" rel="stylesheet">
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '296768192557160');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=296768192557160&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+
+
+    <style>
+        /*@media only screen and (min-width: 400px) {
+            .photo
+
+        {
+            width: 650px;
+        }
+
+        }
+
+        @media only screen and (min-width: 600px) {
+            .photo {
+                width: 880px;
+                margin-right: 70px;
+            }
+        }
+
+        @media only screen and (min-width: 768px) {
+            .photo {
+                width: 1000px;
+            }
+        }
+
+        @media only screen and (max-width: 400px) {
+            #photoo {
+                width: 650px;
+            }
+        }
+
+        @media only screen and (min-width: 600px) {
+            #photoo {
+                width: 750px;
+                margin-right: 50px;
+            }
+        }
+
+        @media only screen and (max-width: 768px) {
+            #photoo {
+                width: 1000px;
+            }
+        }*/
+
+        @font-face {
+            font-family: 'Raleway', sans-serif;
+            src: url(~/fonts/Raleway-VariableFont_wght.ttf)
+        }
+
+        @font-face {
+            font-family: 'Cairo', sans-serif;
+            src: url(~/fonts/Raleway-VariableFont_wght.ttf)
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .back-to-top {
+            position: fixed;
+            visibility: hidden;
+            opacity: 0;
+            right: 15px;
+            bottom: 15px;
+            z-index: 996;
+            background: #2c3e50;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            transition: all 0.4s;
+        }
+
+            .back-to-top i {
+                font-size: 28px;
+                color: #fff;
+                line-height: 0;
+            }
+
+            .back-to-top:hover {
+                background: #2c3e50;
+                color: #fff;
+            }
+
+            .back-to-top.active {
+                visibility: visible;
+                opacity: 1;
+            }
+
+        .search {
+            margin-left: 5px;
+            margin-top: 5px;
+            border: 0.1px solid gray;
+            border-radius: 20px;
+            width: max-content;
+            overflow: hidden;
+        }
+
+        button {
+            border: none;
+            cursor: pointer;
+            background-color: white;
+        }
+
+            button i {
+                height: 20px;
+                width: 25px;
+                color: rgb(63, 21, 21);
+                margin-right: 7px;
+            }
+
+        input {
+            height: 35px;
+            margin-left: 5px;
+            border: none;
+            text-align: center;
+            width: 200px;
+            transition: width 0.5s;
+        }
+    </style>
+</head>             
+<body oncontextmenu="return false">
+    <div style="">
+        <!-- ======= Header ======= -->
+        <header id="header" class="d-flex align-items-center  header-transparent " style="top: 100px;background-color:rgba(255,255,255,.1);
+
+      ">
+            <div class="container d-flex align-items-center justify-content-between">
+
+                <div class="logoo">
+                    <h1>
+                        <a class="navbar-brand" href="HafezAcademyAr.html">
+                            <img src="ش-01.png" width="80" height="75" />
+                        </a>
+                        <a href="PFACourseAr.html" id="lang" class="btn bi-skip-backward-btn-fill " style="color:black;font-size:70%;">  ع </a>
+                        <a href="#" class="text-center text-black btn btn-active btn btn-dark" style="display:none;" id="sho">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-down" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1z" />
+                            </svg>
+                        </a>
+                        <a href="/Users/LoginEn" class="btn btn-light">Go to my account</a>
+                    </h1>
+                </div>
+            </div>
+        </header>
+
+    </div>
+
+    <main>
+        <div class="row">
+            <div class="col-lg-6 col-md-12">
+                <!--<img src="2002.i039.010_chatbot_messenger_ai_isometric_set-11.jpg" class="photo" style="position:center;width:97%;height:97%;" />-->
+
+                <img src="20945183.jpg" width="99%" height="90%" />
+            </div>
+
+            <div class="col-lg-6 col-md-12" id="photoo">
+                <p class="photo" style="padding-right:100px;">
+                    <h1>Professional Financial Accountant (PFA)</h1><br />
+                    <ul dir="ltr" style="margin:auto;">
+                        <li>This course introduces you to the lecturer<b>/Ibrahim Hafez</b> </li>
+                        <br />
+
+                        <li>Certificate holder (CMA,MBA)</li>
+                        <br />
+
+                        <li> Lecturer and Partner at (MHD)</li>
+                        <br />
+
+                        <li>He has been in the training field since 2014 </li>
+                        <br />
+                        <li>Work as an auditor and account manager in major auditing offices and companies</li>
+                        <br />
+                        <a href="/HafezAcademy/Ibrahim Hafez resume CMA & MBA.html" class="btn btn-lg btn-outline-secondary rounded-pill" style="color:black;background-color:lightgray;">Lecturer's biography</a>
+
+                    </ul>
+                </p>
+
+            </div>
+        </div>
+        <br />
+        <div class="album">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-md-3 g-3">
+                    <div class="col">
+                        <div class="card shadow-sm">
+
+
+                            <!--<svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c" /><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>-->
+
+
+                            <img src="6573.jpg" height="350" />
+
+                            <div class="card-body" style="background-color:#dfebe9;height:250px;">
+                                <p class="card-text">
+                                    <span style="font-size:300%;color:black;position:center"><b>PFA</b></span><br />
+                                    <span style="        color: black;
+        padding-left: 5px;
+        padding-bottom: 5px;
+        font-size: 150%;
+        background-image: url('pfa1.webp');
+">Professional Financial Accountant</span>
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+
+                                    <button type="button" class="btn btn-outline-secondary rounded-pill" id="bot" style="color:black;background-color:lightgray;">ShowPrice</button>
+                                   
+                                    <a href="/Home/Index" class="btn btn-lg btn-outline-secondary rounded-pill" style="color:black;background-color:lightgray;">BUY NOW</a>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <!--<img src="Cap.PNG" width="100%" height="300" />-->
+
+                            <img src="4359.jpg" height="350" />
+                            <div class="card-body" style="background-color:#dfebe9;height:250px">
+                                <p class="card-text">
+                                    <span style="font-size:300%;color:black;position:center"><b>TRY</b></span><br />
+                                    <span style="color:black;padding-left:5px;padding-bottom:5px;font-size:150%;">  try it for free</span>
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <a href="Try.html" type="button" class="btn btn-lg btn-outline-secondary rounded-pill clickButton" style="color:black;background-color:lightgray;" onclick="clickButtonFunction()">TRY NOW</a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <!--<img src="test.PNG" width="100%" height="225" />-->
+
+                            <img src="2119420.jpg" height="350" />
+
+
+                            <div class="card-body" style="background-color:#dfebe9;height:250px">
+                                <p class="card-text">
+                                    <span style="font-size:300%;color:black;position:center">
+                                        <b>TEST</b>
+                                    </span><br />
+                                    <span style="color:black;padding-left:5px;padding-bottom:5px;font-size:150%;">
+                                        test yourself in accounting
+                                    </span>
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <a href="#" class="btn btn-lg btn-outline-secondary rounded-pill" style="color:black;background-color:lightgray;" id="tes">TEST NOW</a>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!--<footer class="text-muted py-5">-->
+    <div class="container py-5">
+        <p class="float-end mb-1">
+            <a href="#" class="btn btn-dark rounded-pill">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z" />
+                </svg>
+            </a>
+        </p>
+    </div>
+
+
+
+    <script>
+        $(document).ready(function () {
+            var url = "/PFACourse.html"
+
+
+            $("#bot").click(function () { $("#price").toggle() });
+
+
+        });
+
+    </script>
+    <!--صفحة الاسئلة درس 777777-->
+    <!-- Modal-->
+    <div class="modal  fade" id="myModalPartial8" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true" ">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="background-color:darkslategrey;">
+                <div class="modal-body" id="myModalBodyDivv" style="background-color:darkslategrey;">
+                    <div class="container">
+                        <div class="d-flex justify-content-center h-100">
+                            <div class="card ee" style="font-size:large;background-color:darkslategrey;">
+
+                                <!-- start Quiz button -->
+                                <div class="start_btn8" style="margin:10px;padding:10px;">
+
+                                    <p id="price" style="background-color:darkslategrey;color:white;display:none;padding:3px;border-radius:6px;">
+                                        <h4>
+                                            <span style="color:orangered;">
+                                                Course price ($50)
+                                                <br /> making it 1250 EGP </span>
+                                        </h4>
+
+
+
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!--صفحة الاسئلة درس 777777-->
+    <!-- Modal-->
+    <div class="modal  fade" id="myModalPartiall7" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true" ">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content" style="background-color:#fff;">
+                <div class="modal-body" id="myModalBodyDivv" style="background-color:#fff;">
+                    <div class="container">
+                        <div class="d-flex justify-content-center h-100">
+                            <div class="card ee" style="font-size:large;background-color:#fff;">
+
+                                <!-- start Quiz button -->
+                                <div class="start_btn7" style="background-color:#fff;margin:10px;padding:10px;">
+
+                                    <p class="start_btn7" id="q5">
+                                        I want to solve 5 questions
+                                        <a href="CHTEST5.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                    </p>
+                                    <p class="start_btn7">
+                                        I want to solve 10 questions
+                                        <a href="CHTEST10.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                    </p>
+                                    <p class="start_btn7">
+                                        I want to solve 15 questions
+                                        <a href="CHTEST15.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                    </p>
+                                    <p class="start_btn7">
+                                        I want to solve 20 questions
+                                        <a href="CHTEST20.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                    </p>
+                                    <p>
+                                        I want to solve 25 questions
+                                        <a href="CHTEST25.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                    </p>
+                                    <p class="start_btn7">
+                                        I want to solve 30 questions
+                                        <a href="CHTEST30.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                    </p>
+                                    <p class="start_btn7">
+                                        I want to solve 35 questions
+                                        <a href="CHTEST35.html" class="btn btn-dark start_btn7" id="butt7">Start</a>
+                                    </p>
+
+                                    <!--<button style="text-decoration-style:none;color:white;" class="btn btn-danger close_btn7"  data-bs-toggle="modal" data-bs-target="#myModalPartiall7">Close</button>-->
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        $("#tes").click(function () { $("#myModalPartiall7").modal("show") });
+        $("#bot").click(function () { $("#myModalPartial8").modal("show") });
+
+    </script>
+
+
+
+    <style>
+
+        /* importing google fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+
+        .start_btn7 button {
+            /*font-size: 25px;*/
+            font-weight: 500;
+            /*color: #007bff;*/
+            padding: 15px 30px;
+            /*outline: none;*/
+            border: none;
+            border-radius: 5px;
+            /*background: #fff;*/
+            cursor: pointer;
+        }
+    </style>
+    <script>
+        // This function increases the count
+        function clickButtonFunction() {
+
+            console.log('run');
+
+            //Check to see if the localstorage variable exists. If it does not, this is the first time coming to the page, and we need to initalize it to 0
+            if (localStorage.getItem("clickCounter") === null) {
+                // Store
+                localStorage.setItem("clickCounter", "0");
+            }
+
+            // Get the value from local storage
+            var value = parseInt(localStorage.getItem("clickCounter"));
+
+            // Incrememtnt the count by 1
+            var newValue = value + 1
+
+            //Write the value back to local storage
+            localStorage.setItem("clickCounter", newValue);
+
+
+            // Write the value to the div
+            document.getElementById("clickCounter").innerHTML = newValue
+
+        }
+
+        // Reset local storage to 0
+        function clickReset() {
+
+            localStorage.setItem("clickCounter", "0");
+            // Write the value to the div
+            document.getElementById("clickCounter").innerHTML = '0'
+
+
+            }
+    clickCounter();
+
+function clickCounter() {
+  if (localStorage.clickcount) {
+    localStorage.clickcount = Number(localStorage.clickcount)+1;
+  } else {
+    localStorage.clickcount = 1;
+  }
+  document.getElementById("demo").innerHTML = localStorage.clickcount;
+}
+    </script>
+
+
+    <script src="JavaScript.js"></script>
+    <script src="../Scripts/bootstrap.bundle.min.js"></script>
+    <script src="../Scripts/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

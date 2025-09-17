@@ -1,0 +1,368 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head oncontextmenu="return false">
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600&family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/checkout/">
+
+    <!-- Bootstrap core CSS -->
+    <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+
+
+    <!-- Custom styles for this template -->
+    <link href="../checkout/form-validation.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container">
+        <main>
+            <div class="py-5 text-center">
+                <a href="HafezAcademyAr.html">
+                    <img class="d-block mx-auto mb-4" src="ش-01.png" alt="" width="80" height="75" style="cursor:pointer;">
+                </a>
+                <h2> إتمام  عملية شراء الكورس</h2>
+                <!--<p class="lead">فيما يلي مثال على نموذج تم إنشاؤه بالكامل باستخدام عناصر تحكم النموذج في Bootstrap. لكل مجموعة نماذج مطلوبة حالة تحقق يمكن تشغيلها بمحاولة إرسال النموذج دون استكماله.</p>-->
+
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-5 col-lg-4 order-md-last">
+                    <h4 class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted">عربة التسوق<br />(هذا العرض ساري لأول 100 مشترك) </span>
+                    </h4>
+                    <ul class="list-group mb-3">
+                        <li class="list-group-item d-flex justify-content-between lh-sm">
+                            <div>
+                                <h6 class="my-0">اسم الكورس</h6>
+
+                            </div>
+                            <span class="text-muted">محاسب مالي محترف</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between lh-sm">
+                            <div>
+                                <h6 class="my-0">سعر الكورس</h6>
+
+                            </div>
+                            <span class="text-muted">600 ج.م</span>
+                        </li>
+                        <!--<li class="list-group-item d-flex justify-content-between lh-sm">
+                            <div>
+                                <h6 class="my-0">البند الثالث</h6>
+                                <small class="text-muted">وصف مختصر</small>
+                            </div>
+                            <span class="text-muted">$5</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between bg-light">
+                            <div class="text-success">
+                                <h6 class="my-0">رمز ترويجي</h6>
+                                <small>EXAMPLECODE</small>
+                            </div>
+                            <span class="text-success">-$5</span>
+                        </li>-->
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>مجموع (LE)</span>
+                            <strong>600 ج.م</strong>
+                        </li>
+                    </ul>
+
+                    <!--<form class="card p-2">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="رمز ترويجي">
+                            <button type="submit" class="btn btn-secondary">تحقق</button>
+                        </div>
+                    </form>-->
+                </div>
+                <div class="col-md-7 col-lg-8">
+                    <h4 class="mb-3">البيانات اللازمة لعملية الدفع</h4>
+                    <form class="needs-validation" novalidate>
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <label for="firstName" class="form-label">الاسم الأول</label>
+                                <input type="text" class="form-control" id="firstName" placeholder="" value="" required>
+                                <div class="invalid-feedback">
+                                    يرجى إدخال اسم أول صحيح.
+                                </div>
+                            </div>
+
+                            <div class="col-sm-6">
+                                <label for="lastName" class="form-label">اسم العائلة</label>
+                                <input type="text" class="form-control" id="lastName" placeholder="" value="" required>
+                                <div class="invalid-feedback">
+                                    يرجى إدخال اسم عائلة صحيح.
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="username" class="form-label">اسم المستخدم</label>
+                                <div class="input-group has-validation">
+                                    <span class="input-group-text">@</span>
+                                    <input type="text" class="form-control" id="username" placeholder="اسم المستخدم" required>
+                                    <div class="invalid-feedback">
+                                        اسم المستخدم الخاص بك مطلوب.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="email" class="form-label">البريد الإلكتروني <span class="text-muted">(اختياري)</span></label>
+                                <input type="email" class="form-control" id="email" placeholder="you@example.com">
+                                <div class="invalid-feedback">
+                                    يرجى إدخال عنوان بريد إلكتروني صحيح لتصلكم تحديثات الشحن.
+                                </div>
+                            </div>
+                        </div>
+                        <!--<div class="col-12">
+                                <label for="address" class="form-label">العنوان</label>
+                                <input type="text" class="form-control" id="address" placeholder="1234 الشارع الأول" required>
+                                <div class="invalid-feedback">
+                                    يرجى إدخال عنوان الشحن الخاص بك.
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="address2" class="form-label">عنوان 2 <span class="text-muted">(اختياري)</span></label>
+                                <input type="text" class="form-control" id="address2" placeholder="شقة 24">
+                            </div>
+
+                            <div class="col-md-5">
+                                <label for="country" class="form-label">البلد</label>
+                                <select class="form-select" id="country" required>
+                                    <option value="">اختر...</option>
+                                    <option>الولايات المتحدة الأمريكية</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    يرجى اختيار بلد صحيح.
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label for="state" class="form-label">المنطقة</label>
+                                <select class="form-select" id="state" required>
+                                    <option value="">اختر...</option>
+                                    <option>كاليفورنيا</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    يرجى اختيار اسم منطقة صحيح.
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <label for="zip" class="form-label">الرمز البريدي</label>
+                                <input type="text" class="form-control" id="zip" placeholder="" required>
+                                <div class="invalid-feedback">
+                                    الرمز البريدي مطلوب.
+                                </div>
+                            </div>
+                        </div>-->
+
+                        <hr class="my-4">
+
+                        <!--<div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="same-address">
+                            <label class="form-check-label" for="same-address">عنوان الشحن هو نفس عنوان الفوترة الخاص بي</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="save-info">
+                            <label class="form-check-label" for="save-info">احفظ هذه المعلومات في المرة القادمة</label>
+                        </div>
+
+                        <hr class="my-4">-->
+                        <h4 class="mb-3">
+                            طرق الدفع
+                            <a href="#" class="form-check" style="color:black;">
+                                <input class="form-check-input" type="checkbox" value="" id="flexCheckCheckedDisabled" checked disabled>
+                                <label class="form-check-label" for="flexCheckCheckedDisabled">
+                                    بطاقة ائتمان
+                                </label>
+                            </a>
+                            <a href="#" class="form-check" style="color:black;">
+                                <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled" disabled>
+                                <label class="form-check-label" for="flexCheckDisabled">
+                                    كما يمكنكم الدفع عن طريق  إتصالات كاش
+                                </label>
+                            </a>
+                        </h4>
+                        <br /><br />
+
+                        <h4 class="mb-3">
+                            الطريقة الاولى
+                            <img src="333.png" width="20%" height="20%" />
+                        </h4>
+                        <br />
+
+
+
+                        <!--<div class="my-3">
+
+                                                <input id="credit" name="paymentMethod" type="radio" class="form-check-input" checked required>
+                                                <label class="form-check-label" for="credit">بطاقة ائتمان</label>
+
+
+                                                <input id="cash" name="paymentMethod" type="radio" class="form-check-input" required>
+                                                <label class="form-check-label" for="cash">نقد</label>
+
+                                                <div class="form-check">
+                            <input id="paypal" name="paymentMethod" type="radio" class="form-check-input" required>
+                            <label class="form-check-label" for="paypal">PayPal</label>
+                        </div>
+                                            </div>-->
+
+                        <div class="row gy-3">
+                            <div class="col-md-6">
+                                <label for="cc-name" class="form-label">الاسم على البطاقة</label>
+                                <input type="text" class="form-control" id="cc-name" placeholder="" required>
+                                <small class="text-muted">الاسم الكامل كما هو معروض على البطاقة</small>
+                                <div class="invalid-feedback">
+                                    الاسم على البطاقة مطلوب
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="cc-number" class="form-label">رقم البطاقة</label>
+                                <input type="text" class="form-control" id="cc-number" placeholder="" required>
+                                <div class="invalid-feedback">
+                                    رقم بطاقة الائتمان مطلوب
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <label for="cc-expiration" class="form-label">تاريخ انتهاء الصلاحية</label>
+                                <input type="text" class="form-control" id="cc-expiration" placeholder="" required>
+                                <div class="invalid-feedback">
+                                    تاريخ انتهاء الصلاحية مطلوب
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <label for="cc-cvv" class="form-label">الرمز الثلاثي (CVV)</label>
+                                <input type="text" class="form-control" id="cc-cvv" placeholder="" required>
+                                <div class="invalid-feedback">
+                                    رمز الحماية مطلوب
+                                </div>
+                            </div>
+                        </div><br />
+                        <button class="w-100 btn  btn-lg" type="submit" style="background-color:#3d2a4a;color:#fff;">الاستمرار بالدفع</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4">
+            <h4 class="mb-3">
+                الطريقة الثانية
+
+                <img src="unnamed.png" width="5%" height="5%" />
+            </h4>
+            <p dir="rtl" style="font-size:120%;">
+
+                <ul dir="rtl" style="font-size:120%;margin:3px;">
+                    <li>يمكنك شراء الكورس عن طريق اتصالات كاش</li>
+                    <br />
+                    <li>برجاء ارسال المبلغ المطلوب على الرقم 01113222722</li>
+                    <br />
+
+                    <li>برجاء ارسال صورة الوصل على خدماتنا التالية:</li>
+                    <br />
+                    <li>
+                        <a href="https://www.facebook.com/Hafez-Academy-105036561935009/">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                                <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                            </svg>
+                        </a>
+                        <a href="#">
+                            ( <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                                <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z" />
+                            </svg>saied_i@hotmail.com)
+                        </a>
+                        <a href="#">
+                            ( <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+                                <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z" />
+                            </svg>01003727572)
+                        </a>
+
+                    </li>
+                </ul>
+
+            </p>
+        </main>
+        <footer class="my-5 pt-5 text-muted text-center text-small">
+            <p class="mb-1">&copy; Hafez Academy</p>
+            <!--<ul class="list-inline">
+                <li class="list-inline-item"><a href="#">سياسة الخصوصية</a></li>
+                <li class="list-inline-item"><a href="#">اتفاقية الاستخدام</a></li>
+                <li class="list-inline-item"><a href="#">الدعم الفني</a></li>
+            </ul>-->
+        </footer>
+    </div>
+
+
+
+
+    <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../checkout/form-validation.js"></script>
+    <style>
+        html, body {
+            background-color: #f5f6f7;
+        }
+    </style>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <!-- Template Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+    <script src="../assets/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="form-validation.js"></script>
+</body>
+</html>

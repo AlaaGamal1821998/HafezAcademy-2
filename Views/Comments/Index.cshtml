@@ -1,0 +1,115 @@
+﻿@model IEnumerable<lec2.Models.Comment>
+
+@{
+    ViewBag.Title = "Index";
+}
+<!DOCTYPE html>
+<html class="bg-image img1" dir="rtl">
+<head oncontextmenu="return false">
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link rel="canoncial" hreflang="en" />
+    <link rel="alternate" hreflang="ar" href="./HafezAcademyAr.html" />
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="../Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="../Content/bootstrap.rtl.css" rel="stylesheet" />
+    <link href="../assets/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/Controllers/HAFEZAR.css" rel="stylesheet" />
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/sign-in/">
+    <link rel="canonical" href="Https://preview.keenthemes.com/metronic8" />
+    <link rel="shortcut icon" href="assets/media/logos/favicon.ico" />
+    <link href="~/Controllers/HAFEZAR.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" />
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/carousel/">
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="../Content/bootstrap.min.css.map" rel="stylesheet" />
+    <link href="../Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="../Content/Site.css" rel="stylesheet" />
+
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="/HafezAcademy/style.css" rel="stylesheet" />
+    <link href="/HafezAcademy/VIDEOKKHAN.css" rel="stylesheet" />
+    <link href="~/Controllers/AAfterbuy.css" rel="stylesheet" />
+    <script>
+        // detect IE8 and above, and edge
+        if (document.documentMode || /Edge/.test(navigator.userAgent)) {
+            alert('Please use Chrome or Firefox for best browsing experience!');
+        }
+
+    /**/</script>
+
+    <!-- load CSS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,400">  <!-- Google web font "Open Sans" -->
+    <link rel="stylesheet" href="/HafezAcademy/css/bootstrap.min.css">                                      <!-- https://getbootstrap.com/ -->
+    <link rel="stylesheet" href="/HafezAcademy/css/fontawesome-all.min.css">                                <!-- Font awesome -->
+
+    <link href="~/HafezAcademy/slick/slick.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/HafezAcademy/slick/slick-theme.css">
+    <link rel="stylesheet" href="/HafezAcademy/css/templatemo-style.css">                                     <!-- Templatemo style -->
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+   
+</head>
+<body>
+    <h1>
+        <a class="navbar-brand" href="HafezAcademyAr.html">
+            <img src="~/HafezAcademy/ش-01.png" width="80" height="75" />
+        </a>
+
+    </h1>
+    <h2>التعليقات</h2>
+
+    @*<p>
+            @Html.ActionLink("Create New", "Create")
+        </p>*@
+
+    <table class="table">
+        <tr>
+            <th>
+              
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Email)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Phone)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Message)
+            </th>
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Name)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Email)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Phone)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Message)
+                </td>
+                <td>
+                        @*@Html.ActionLink("Edit", "Edit", new { id=item.Id }) |
+                        @Html.ActionLink("Details", "Details", new { id=item.Id }) |*@
+                        @Html.ActionLink("Delete", "Delete", new { id=item.Id })
+                    </td>
+            </tr>
+        }
+
+    </table>
+    <a href="~/HafezAcademy/Articles.html" class="btn" style=" background-color: #58686b;color: #fff;">الرجوع للمقالات</a>
+</body>
+</html>

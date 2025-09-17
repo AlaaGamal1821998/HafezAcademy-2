@@ -1,0 +1,327 @@
+﻿@model  lec2.Models.User
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html dir="rtl">
+<head oncontextmenu="return false">
+    <meta name="viewport" content="width=device-width" />
+    <title> Hafez Academy</title>
+    <link href="~/Content/bootstrap.rtl.css" rel="stylesheet" />
+    <link href="~/Content/signin.css" rel="stylesheet" />
+    <link href="~/Content/font-awesome.css" rel="stylesheet" />
+
+    
+</head>
+<body oncontextmenu="return false" dir="rtl">
+    @*<main class="form-signin">
+            <div class="logoo" style="text-align:center;">
+
+                <h1>
+                    <a class="navbar-brand" href="~/HafezAcademy/HafezAcademyAr.html">
+                        <img src="~/HafezAcademy/3333333333333333-01.png" />
+                    </a>
+                    <a href="/Users/LoginEn" id="lang" class="btn bi-skip-backward-btn-fill ">  EN </a>
+
+                </h1>
+
+
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-md-12">
+                    <img src="~/HafezAcademy/20944201.jpg" width="100%" />
+
+                </div>
+                <div class="col-lg-6 col-md-12">
+                    <form id="myForm" style="top:50px;margin-top:50px;padding-top:50px;">
+                        <h1>سجل الدخول من فضلك</h1> <br /><br />
+                        <div class="form-floating">
+                            @Html.TextBoxFor(m => m.Email,
+                           new
+                                {
+                                    @class = "form-control",
+                               @placeholder = "البريد الألكتروني"
+                                })
+                            <label for="Email">البريد الألكتروني</label>
+                            @Html.ValidationMessageFor(m => m.Email,
+                             "", new { @class = "text-danger" })
+                        </div>
+                        <br />
+                        <div class="form-floating">
+                            @Html.PasswordFor(m => m.Password,
+                          new
+                               {
+                                   @class = "form-control",
+                              @placeholder = "كلمة السر"
+                               })
+                            <label for="Password">كلمة السر</label>
+                            @Html.ValidationMessageFor(m => m.Password,
+                          "", new { @class = "text-danger" })
+                        </div>
+                        <br />
+                        <div class="row align-items-center remember">
+                            <input type="checkbox">تذكرني
+                        </div>
+                        <br />
+                        <input class="w-30 btn btn-lg btn-dark"
+                               type="button" value="الدخول" id="btnLogin">
+
+                        <div class="text-danger" id="myMessage">
+
+                        </div><br /><br />
+                        <p><a href="#">نسيت كلمة السر</a> </p>
+                    </form>
+                </div>
+            </div>
+        </main>*@
+
+    <!-- Modal -->
+    <div class="modal fade" id="myModalPartial" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" style="  background-color:rgba(0,0,0,0);">
+            <div class="modal-content" style="  background-color:rgba(0,0,0,0);">
+                <div class="modal-body" id="myModalBodyDiv" style="  background-color:rgba(0,0,0,0);">
+                    <div class="container" style="  background-color:rgba(0,0,0,.2);">
+                        <div class="d-flex justify-content-center " style="  background-color:rgba(0,0,0,0);">
+                            <div class="card" style="background-color:rgba(0,0,0,.2);">
+                                <div class="card-header" style="  background-color:rgba(0,0,0,0);">
+                                    <h3 class="mt-2 h3" style="color:white;">تسجيل دخول المستخدم</h3><br /><hr style="color:white;" />
+                                </div>
+                                <div class="card-body" style="  background-color:rgba(0,0,0,0);">
+                                    <form id="myForm">
+                                        <div class="form-floating">
+                                            @Html.TextBoxFor(m => m.Email,
+                                           new
+                                                {
+                                                    @class = "form-control",
+                                               @placeholder = "البريد الألكتروني"
+                                                })
+                                            <label for="Email">البريد الألكتروني</label>
+                                            @Html.ValidationMessageFor(m => m.Email,
+                                             "", new { @class = "text-danger" })
+                                        </div>
+                                        <br />
+                                        <div class="form-floating">
+                                            @Html.PasswordFor(m => m.Password,
+                                          new
+                                               {
+                                                   @class = "form-control",
+                                              @placeholder = "كلمة السر"
+                                               })
+                                            <label for="Password">كلمة السر</label>
+                                            @Html.ValidationMessageFor(m => m.Password,
+                                          "", new { @class = "text-danger" })
+                                        </div>
+                                        <br />
+                                        <div class="row align-items-center remember" style="color:white;">
+                                            <input type="checkbox" style="color:white;">تذكرني
+                                        </div>
+                                        <br />
+                                        <input class="w-30 btn btn-lg btn-dark"
+                                               type="button" value="الدخول" id="btnLogin">
+                                        <a href="~/HafezAcademy/HafezAcademyAr.html"> <input type="button" value="اغلاق" class="w-30 btn btn-lg btn-dark" data-bs-dismiss="modal"></a>
+
+                                        <div class="text-danger" id="myMessage">
+
+                                        </div><br /><br />
+                                        <p><a href="~/HafezAcademy/ConnectUsAr.html">نسيت كلمة السر</a> </p>
+
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        body, html {
+            background-image: url('../../HafezAcademy/3811249.jpg');
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .container {
+            align-content: center;
+        }
+
+        .card {
+            width: 700px;
+            height: 500px;
+            margin-top: auto;
+            margin-bottom: auto;
+            background-color: rgba(0,0,0,0) !important;
+        }
+
+        .input-group-prepend span {
+            margin: 12px;
+            background-color: darkorange;
+            color: white;
+            border: 0 !important;
+            transform: translateY(-9px);
+        }
+
+        input:focus {
+            outline: 0 0 0 0 !important;
+            box-shadow: 0 0 0 0 !important;
+        }
+
+        .remember input {
+            width: 20px;
+            height: 20px;
+            margin-left: 15px;
+            margin-right: 5px;
+        }
+
+        .login_btn {
+            color: white;
+            background-color: darkorange;
+            width: 100px;
+            margin-top: 30px;
+        }
+
+        .login_btnn {
+            color: white;
+            background-color: darkorange;
+            /*width: 100px;*/
+            margin-top: 30px;
+            position: center;
+            font-weight: 200;
+        }
+
+        .close_btn {
+            margin-top: 30px;
+            background-color: darkorange;
+            color: white;
+        }
+
+        .links {
+            color: wheat;
+        }
+
+            .links a {
+                color: darkorange;
+                margin-left: 4px;
+            }
+
+        .modal-body {
+            background-color: rgba(0,0,0,0) !important;
+        }
+
+        .modal-dialog {
+            background-color: rgba(0,0,0,0) !important;
+        }
+
+        .modal {
+            background-color: rgba(0,0,0,0);
+        }
+
+        .modal-content {
+            background-color: rgba(0,0,0,0);
+        }
+
+        .remember input {
+            width: 20px;
+            height: 20px;
+            margin-left: 5px;
+            margin-right: 5px;
+        }
+
+
+
+        .form-signin {
+            width: 80%;
+            padding: 15px;
+            margin: 10px;
+        }
+
+            .form-signin .checkbox {
+                font-weight: 400;
+            }
+
+            .form-signin .form-floating:focus-within {
+                z-index: 2;
+            }
+
+            .form-signin input[type="email"] {
+                margin-bottom: -1px;
+                border-bottom-right-radius: 0;
+                border-bottom-left-radius: 0;
+            }
+
+            .form-signin input[type="password"] {
+                margin-bottom: 10px;
+                border-top-left-radius: 0;
+                border-top-right-radius: 0;
+            }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+
+            a:hover {
+                color: blue;
+            }
+    </style>
+    @Scripts.Render("~/bundles/jquery")
+        @Scripts.Render("~/bundles/jqueryval")
+    <script src="~/Scripts/bootstrap.bundle.js"></script>
+
+    <script>
+        $(document).ready(
+            function () {
+                $("#btnLogin").click(LoginUser);
+            }
+        );
+
+        function LoginUser() {
+            if (!$("#myForm").valid()) {
+                return false;
+            }
+            // login code starts here
+            var formData = $("#myForm").serialize();
+
+            $.ajax(
+                {
+                    type: "Post",
+                    url: "/Users/Login",
+                    data: formData,
+                    success: function (response) {
+                        //alert(response);
+                        if (response == "fail") {
+                            $("#myMessage").text(
+                                'فشل في اتمام الدخول ربما يكون البريد الألكتروني او كلمة السر  خطأ');
+                        }
+                        else if (response == "Admin") {
+                            window.location.href = "/Users/Create";
+                        }
+                        else if (response == "User") {
+                            window.location.href = "/Users/AAfterbuy";
+                        }
+                    }
+                }
+            );
+        }
+    </script>
+    <script>
+        $(document).ready(function () {
+            var urll = "/Userss/Login"
+
+            $("#myModalBodyDiv").load(urll, $("#myModalPartial").modal("show"));
+        });
+    </script>
+
+    <script src="~/Scripts/jquery.validate.js"></script>
+    <script src="~/Scripts/bootstrap.bundle.js"></script>
+   
+    <script src="~/Scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+﻿@model lec2.Models.Iqrar
+
+@{
+    ViewBag.Title = "Create";
+}
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="~/HafezAcademy/assets/img/favicon.png" rel="icon">
+    <link href="~/HafezAcademy/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <!-- Vendor CSS Files -->
+    <link href="~/HafezAcademy/assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="~/HafezAcademy/MainPage.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600&family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <!-- Template Main CSS File -->
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '296768192557160');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=296768192557160&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+    <link href="~/HafezAcademy/assets/css/style.css" rel="stylesheet" />
+    <link href="~/HafezAcademy/Timer.css" rel="stylesheet" />
+
+
+    <link href="~/Controllers/AAfterbuy.css" rel="stylesheet" />
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+
+
+</head>
+<body>
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <a href="~/HafezAcademy/HafezAcademyAr.html" type="button" class="btn-close" aria-label="Close"></a>
+                    <a href="~/HafezAcademy/HafezAcademyAr.html">
+                        <img src="~/HafezAcademy/ش-01.png" width="80" height="75" />
+                    </a>
+
+                </div>
+                <div class="modal-body">
+                    @using (Html.BeginForm())
+                    {
+                        @Html.AntiForgeryToken()
+
+                        <div class="form-horizontal">
+
+
+                            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Name, "أقر أنا /", htmlAttributes: new { @class = "control-label col-md-12" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Name, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Name, "من فضلك ادخل إسمك ", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Hour1, "انني قمت بمذاكرة الكورس كاملا وجاهز لاجتياز الامتحان واريد تحديد ميعاد للامتحان في الوقت من الساعة :", htmlAttributes: new { @class = "control-label col-md-12" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Hour1, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Hour1, "من فضلك حدد الوقت المناسب لك لكي تمتحن", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Hour2, "إلى الساعة :      (ذلك خلال نصف ساعة فقط)", htmlAttributes: new { @class = "control-label col-md-12" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Hour2, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Hour2, "من فضلك حدد الوقت المناسب لك لكي تمتحن", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Day, "  و ذلك يوم  : ", htmlAttributes: new { @class = "control-label col-md-2" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Day, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Day, "من فضلك ادخل اسم يوم الاسبوع الذي تريد الامتحان به", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Date, "بتاريخ  :", htmlAttributes: new { @class = "control-label col-md-2" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Date, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Date, "من فضلك أدخل تاريخ اليوم الذي تريد الامتحان به", new { @class = "text-danger" })
+                                </div>
+                            </div>
+                            <br /><br />
+                            <div class="form-group">
+                                <div class="col-md-offset-2 col-md-10">
+                                    <input type="submit" value="إرسال" class="btn" style="
+             background-color:#102120;
+             color:white;
+             align-content:center;
+             text-align:center;
+
+" />
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        $(document).ready(function () {
+            var url = "/videos.html"
+            $(".modal").load(url, $("#staticBackdrop").modal("show"));
+
+
+
+        });</script>
+
+
+
+    <!-- Vendor JS Files -->
+    <script src="~/HafezAcademy/assets/vendor/aos/aos.js"></script>
+    <script src="~/HafezAcademy/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="~/HafezAcademy/assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="~/HafezAcademy/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="~/HafezAcademy/assets/vendor/php-email-form/validate.js"></script>
+    <script src="~/HafezAcademy/assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <link href="~/HafezAcademy/MainPage.css" rel="stylesheet" />
+    <!-- Template Main JS File -->
+    <script src="~/HafezAcademy/assets/js/main.js"></script>
+    <script src="~/Scripts/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

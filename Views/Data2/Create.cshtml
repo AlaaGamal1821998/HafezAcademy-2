@@ -1,0 +1,295 @@
+﻿@model lec2.Models.Data2
+
+@{
+    ViewBag.Title = "Create";
+}
+
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head oncontextmenu="return false">
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+    <script src="../Scripts/jquery-3.6.0.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <!-- Vendor CSS Files -->
+    <link href="/HafezAcademy/assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+    <link href="/HafezAcademy/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="/HafezAcademy/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/HafezAcademy/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="~/HafezAcademy/assets/css/style.css" rel="stylesheet" />
+    <link href="/HafezAcademy/assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="/HafezAcademy/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="/HafezAcademy/assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="/HafezAcademy/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600&family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <!-- Template Main CSS File -->
+
+    <link href="/HafezAcademy/assets/css/style.css" rel="stylesheet" />
+    <!-- =======================================================
+    * Template Name: Selecao - v4.6.0
+    * Template URL: https://bootstrapmade.com/selecao-bootstrap-template/
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+    <link href="~/Controllers/HAFEZAR.css" rel="stylesheet" />
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '296768192557160');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=296768192557160&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body>
+    <div class="modal fade" id="exampleModal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+
+                <div class="modal-body" id="myModalBodyDivv">
+                    <a class="navbar-brand" href="~/HafezAcademy/HafezAcademyAr.html">
+                        <img src="~/HafezAcademy/ش-01.png" width="80" height="75" /><span style="padding:10px;margin:10px;color:black;">حافظ أكاديمي</span>
+
+                    </a>
+                    <a href="~/HafezAcademy/HafezAcademyAr.html" type="button" class="btn-close text-left" aria-label="Close" style="float:left;"></a><hr />
+                    <h2 class="text-right" style="color:orangered;">أكتب بياناتك و سيتم التواصل معك قريبا</h2>
+
+
+
+                    @using (Html.BeginForm())
+                    {
+                        @Html.AntiForgeryToken()
+
+                        <div class="form-horizontal">
+                            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Name, htmlAttributes: new { @class = "control-label col-md-12 col-lg-12" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Name, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Name, "من فضلك ادخل اسمك", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Email, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Email, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Email, "من فضلك ادخل بريدك الالكتروني", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Learn, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Learn, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Learn, "مستوى تعليمك (طالب - حديث تخرج - خبرة )", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Phone, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Phone, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Phone, "من فضلك أدخل رقم تليفون صحيح", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Phone2, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Phone2, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Phone2, "من فضلك أدخل رقم تليفون صحيح", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Mohfza, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Mohfza, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Mohfza, "من فضلك أدخل عنوانك صحيح", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Mdina, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Mdina, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Mdina, "من فضلك أدخل عنوانك صحيح", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.IqamaHalia, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.IqamaHalia, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.IqamaHalia, "من فضلك أدخل إقامتك الحالية", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Nationality, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Nationality, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Nationality, "من فضلك أدخل جنسيتك", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.BirthDay, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.BirthDay, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.BirthDay, "من فضلك أدخل تاريخ ميلادك", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.DataGratuate, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.DataGratuate, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.DataGratuate, "من فضلك أدخل تاريخ تخرجك", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Gmaa, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Gmaa, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Gmaa, "من فضلك أدخل الجامعة", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Colluge, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Colluge, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Colluge, "من فضلك أدخل الكلية", new { @class = "text-danger" })
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Kbra, htmlAttributes: new { @class = "control-label col-md-6" })
+                                <div class="col-md-10">
+                                    @Html.EditorFor(model => model.Kbra, new { htmlAttributes = new { @class = "form-control" } })
+                                    @Html.ValidationMessageFor(model => model.Kbra, "من فضلك أدخل عدد سنوات الخبرة", new { @class = "text-danger" })
+                                </div>
+                            </div>
+                            <br />
+                            <div class="form-group" style="align-items:center;align-content:center;text-align:center;">
+                                <div class="col-md-offset-2 col-md-12">
+                                    <input type="submit" value="إرسال" class="btn btn-lg" id="btnn" />
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+            background-image: url('../../HafezAcademy/wangsina_333_03_2022_8.jpg');
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        #btnn {
+            background-color: orangered;
+            color: white;
+            align-content: center;
+            text-align: center;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .ee {
+            background-color: rgba(0,0,0,0) !important;
+            height: 500px;
+        }
+
+        .dd {
+            background-color: rgba(0,0,0,0.7) !important;
+        }
+
+        .bb {
+            background-color: rgba(0,0,0,0) !important;
+        }
+
+        .aa {
+            background-color: rgba(0,0,0,0);
+        }
+
+        .cc {
+            background-color: rgba(0,0,0,0);
+        }
+    </style>
+
+
+    @*<div>
+            @Html.ActionLink("Back to List", "Index")
+        </div>*@
+
+    <script>
+        $(document).ready(function () {
+            var url = "/Data/Creat"
+            $("#myModalBodyDivv").load(url, $("#exampleModal").modal("show"));
+
+
+
+        });
+
+    </script>
+
+
+
+    <!-- Vendor JS Files -->
+    <script src="/HafezAcademy/assets/vendor/aos/aos.js"></script>
+    <script src="/HafezAcademy/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/HafezAcademy/assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="/HafezAcademy/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="/HafezAcademy/assets/vendor/php-email-form/validate.js"></script>
+    <script src="/HafezAcademy/assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Template Main JS File -->
+    <script src="/HafezAcademy/assets/js/main.js"></script>
+    <link href="~/Controllers/HAFEZAR.css" rel="stylesheet" />
+</body>
+</html>

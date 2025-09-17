@@ -1,0 +1,453 @@
+﻿@{
+    ViewBag.Title = "AAfterbuy";
+}
+
+<!DOCTYPE html>
+<html class="bg-image img1">
+<head oncontextmenu="return false">
+    <meta charset="utf-8" name=">HafezAcademy" content="موقع محاسبة" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hafez Academy</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <link rel="canoncial" hreflang="en" />
+    <link rel="alternate" hreflang="ar" href="./HafezAcademyAr.html" />
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap.rtl.css" rel="stylesheet" />
+    <link href="~/assets/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/Controllers/HAFEZAR.css" rel="stylesheet" />
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/sign-in/">
+    <link rel="canonical" href="Https://preview.keenthemes.com/metronic8" />
+    <link rel="shortcut icon" href="assets/media/logos/favicon.ico" />
+    <link href="~/Controllers/HAFEZAR.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" />
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300&display=swap" rel="stylesheet">
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.1/examples/carousel/">
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/bootstrap.min.css.map" rel="stylesheet" />
+    <link href="~/Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="/HafezAcademy/style.css" rel="stylesheet" />
+    <link href="/HafezAcademy/VIDEOKKHAN.css" rel="stylesheet" />
+    <link href="~/Controllers/AAfterbuy.css" rel="stylesheet" />
+    <script>
+        // detect IE8 and above, and edge
+        if (document.documentMode || /Edge/.test(navigator.userAgent)) {
+            alert('Please use Chrome or Firefox for best browsing experience!');
+        }
+
+        /**/</script>
+
+    <!-- load CSS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,400">  <!-- Google web font "Open Sans" -->
+    <link rel="stylesheet" href="/HafezAcademy/css/bootstrap.min.css">                                      <!-- https://getbootstrap.com/ -->
+    <link rel="stylesheet" href="/HafezAcademy/css/fontawesome-all.min.css">                                <!-- Font awesome -->
+
+    <link href="~/HafezAcademy/slick/slick.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/HafezAcademy/slick/slick-theme.css">
+    <link rel="stylesheet" href="/HafezAcademy/css/templatemo-style.css">                                     <!-- Templatemo style -->
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Controllers/HAFEZAR.css" rel="stylesheet" />
+    <link href="~/Controllers/AAfterbuy.css" rel="stylesheet" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" oncontextmenu="return false">
+    <nav class="navbar   fixed-top" id="main-nav">
+        <div class="container">
+            <a href="~/HafezAcademy/HafezAcademyAr.html" style="margin-left:50px;">
+                <img src="~/HafezAcademy/ش-01.png" width="80" height="75" />
+            </a>
+
+
+            <div class="dropdown">
+                <button class="btn  dropdown-toggle h3" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false" style="font-size:130%;">
+                    My Courses
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                    <li id="pfa" data-bs-toggle="modal" data-bs-target="#staticBackdrop"><a class="dropdown-item" href="#">PFA</a></li>
+                    @*<li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>*@
+                </ul>
+            </div>
+
+
+            @if (Session["UserName"] != null)
+            {
+                <h2 style="padding-left:700px;cursor:pointer;">
+                    <ul>
+                        <li class="dropdown">
+                            <span style="font-size:130%;font-weight:600;color:#000;" class="h2">@Session["UserName"]</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" style="color:#000" width="16" height="16" fill="currentColor" class="bi bi-chevron-double-down" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M1.646 6.646a.5.5 0 0 1 .708 0L8 12.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z" />
+                                <path fill-rule="evenodd" d="M1.646 2.646a.5.5 0 0 1 .708 0L8 8.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z" />
+                            </svg>
+                            <ul class="dropdown-menu dropdown-menu-dark font" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a href="/Users/Logout">Log Out</a></li>
+
+                                <li><a href="~/HafezAcademy/ConnectUsAr.html">Lost Password</a></li>
+
+                            </ul>
+                        </li>
+                    </ul>
+                </h2>
+            }
+    </nav>
+    <br /><br /><br /><br />
+    <style>
+        x-sign {
+            --interval: 1s;
+            display: block;
+            text-shadow: 0 0 10px var(--color1), 0 0 20px var(--color2), 0 0 40px var(--color3), 0 0 80px var(--color4);
+            will-change: filter, color;
+            filter: saturate(60%);
+            animation: flicker steps(100) var(--interval) 1s infinite;
+        }
+
+            x-sign:nth-of-type(1) {
+                color: yellow;
+                --color1: goldenrod;
+                --color2: orangered;
+                --color3: mediumblue;
+                --color4: purple;
+                font-family: Gruppo;
+            }
+
+            x-sign:nth-of-type(2) {
+                color: lightpink;
+                --color1: pink;
+                --color2: orangered;
+                --color3: red;
+                --color4: magenta;
+                font-family: Bad Script;
+            }
+
+            x-sign:nth-of-type(3) {
+                color: lightyellow;
+                --color1: yellow;
+                --color2: lime;
+                --color3: green;
+                --color4: mediumblue;
+                font-family: Kumar One Outline;
+            }
+
+            x-sign:nth-of-type(4) {
+                color: lightyellow;
+                --color1: gold;
+                --color2: firebrick;
+                --color3: pink;
+                --color4: red;
+                font-family: Londrina Outline;
+            }
+
+
+            x-sign:nth-of-type(5) {
+                color: azure;
+                --color1: azure;
+                --color2: aqua;
+                --color3: dodgerblue;
+                --color4: blue;
+            }
+
+            x-sign:nth-of-type(6) {
+                color: tomato;
+                --color1: orangered;
+                --color2: firebrick;
+                --color3: maroon;
+                --color4: darkred;
+                font-family: Yellowtail;
+            }
+
+            x-sign:nth-of-type(7) {
+                color: lightyellow;
+                --color1: yellow;
+                --color2: orange;
+                --color3: brown;
+                --color4: purple;
+                font-family: Bad Script;
+            }
+
+            x-sign:nth-of-type(8) {
+                color: yellow;
+                --color1: yellow;
+                --color2: lime;
+                --color3: green;
+                --color4: darkgreen;
+                font-family: Monoton;
+            }
+
+            x-sign:nth-of-type(9) {
+                color: lightyellow;
+                --color1: yellow;
+                --color2: gold;
+                --color3: orange;
+                --color4: darkred;
+                font-family: Sriracha;
+            }
+    </style>
+    @*<script>
+                const signs = document.querySelectorAll('x-sign')
+        const randomIn = (min, max) => (
+          Math.floor(Math.random() * (max - min + 1) + min)
+        )
+
+        const mixupInterval = el => {
+          const ms = randomIn(2000, 4000)
+          el.style.setProperty('--interval', `${ms}ms`)
+        }
+
+        signs.forEach(el => {
+          mixupInterval(el)
+          el.addEventListener('webkitAnimationIteration', () => {
+            mixupInterval(el)
+          })
+        })</script>*@
+    <div style="background-color:#3f536e;height:200px; box-shadow: 5px 10px 8px #888888;text-align:center;">
+        @if (Session["UserName"] != null)
+        {
+            <h2 style="float:left;padding-top:65px;">
+                <x-sign>
+
+                </x-sign>
+                <x-sign>
+
+                </x-sign>
+                <x-sign>
+
+                </x-sign>
+                <x-sign>
+
+                </x-sign>
+                <x-sign>
+                    <span style="font-size:130%;font-weight:600;color:#f6f7f7;text-align:center;margin-left:20px;" class="h2 text-center">@Session["UserName"]</span>
+                </x-sign>
+                <x-sign>
+                </x-sign>
+                <x-sign>
+
+                </x-sign>
+                <x-sign>
+
+                </x-sign>
+                <x-sign>
+
+                </x-sign>
+
+            </h2>
+            <br /><br><br />
+        }
+        <span>
+            <a href="~/Professional OF Financial Accountant 1st ed.pdf" class="btn btn-warning btn-lg m-lg-4">
+
+                The PFA Book
+            </a>
+        </span>
+        <span><a href="/Contacts/Create" style="text-decoration:none;color:white;border:1px solid white" class="btn rounded-pill">Contact us if you face any problem</a></span>
+
+    </div>
+
+    <!-- Home Section-->
+    <header id="hom-section">
+        <section class="row">
+            <div class="col-md-6">
+                <img src="~/HafezAcademy/5606.jpg" style="position:center;width:100%;height:100%;" />
+            </div>
+            <div class="col-md-6">
+                <br /><br /><br /><br />
+                <h1> PFA</h1>
+                <br />
+                <h3>
+                    The professional financial accountant course is the beginning of a way to enter the world of accounts, the first step to the top
+                </h3>
+            </div>
+        </section>
+    </header>
+    <br /><br />
+    <!-- Modal -->
+    <div class="modal fade" id="staticBackdrop" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered ">
+            <div class="modal-content" style="width:97%">
+                <div class="modal-header" style="background-color:#fff;width:97%">
+                    <h5 class="modal-title" id="staticBackdropLabel"><b>PFA</b></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <hr />
+                <div class="modal-body" style="width:97%">
+                    <div class="row  g-4 py-5 row-cols-1 row-cols-lg-10" id="home" style="background-color:#fff; height: 400px;">
+                        <div class="col" style="height:400px; ">
+                            <h4>
+
+                                <ul class="ull" style="list-style-type:none;">
+                                    <li class="lii lii1" id="myBtn">
+                                        <a class="navbar-brand" href="/Users/Ch1Lessons" style="color:#3f536e;">
+                                            Chapter 1
+                                        </a>
+
+                                    </li>
+                                    <li class="lii">
+                                        <a class="navbar-brand" href="/Users/Ch2Lessons" style="color:#3f536e;">
+                                            Chapter 2
+                                        </a>
+                                    </li>
+                                    <li class="lii">
+                                        <a class="navbar-brand" href="/Users/Ch3Lessons" style="color:#3f536e;">
+                                            Chapter 3
+                                        </a>
+                                    </li>
+                                    <li class="lii">
+                                        <a class="navbar-brand" href="/Users/Ch4Lessons" style="color:#3f536e;">
+                                            Chapter 4
+                                        </a>
+                                    </li>
+                                    <li class="lii">
+                                        <a class="navbar-brand" href="/Users/Ch5Lessons" style="color:#3f536e;">
+                                            Chapter 5
+                                        </a>
+                                    </li>
+                                    <li class="lii">
+                                        <a class="navbar-brand" href="/Users/Ch6Lessons" style="color:#3f536e;">
+                                            Chapter 6
+                                        </a>
+                                    </li>
+                                    <li class="lii">
+                                        <a class="navbar-brand" href="/Users/Ch7Lessons" style="color:#3f536e;">
+                                            Chapter 7
+                                        </a>
+                                    </li>
+                                    @*<li class="lii">
+                                        <a class="navbar-brand" href="#" style="color:#3f536e;">
+                                            Chapter 8
+                                        </a>
+                                    </li>*@
+                                </ul>
+                            </h4>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!---ستايل الصفحة --->
+    <style>
+        div .ull .lii:hover {
+            color: blue;
+            cursor: pointer;
+        }
+
+        .lii {
+            color: black;
+            cursor: pointer;
+        }
+
+        a {
+            color: white;
+        }
+
+        .navbar {
+            opacity: 0.8;
+        }
+
+        #bor {
+        }
+
+        #barr {
+        }
+
+
+
+
+
+
+        #home-section .home-inner {
+            padding-top: 120px;
+        }
+
+
+
+
+        #home .dark-overlay {
+            /*background: rgba(0,0,0,.7);*/
+            min-height: 700px;
+        }
+
+        #home .home-inner {
+            padding-top: 120px;
+        }
+
+        #home .fa {
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        #explore-section .fa {
+            /*background-color: #333;*/
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .info {
+            padding: 3px;
+            margin: 5px;
+        }
+
+        #vid {
+            cursor: pointer;
+        }
+
+        #vid2 {
+            cursor: pointer;
+        }
+
+        #vid3 {
+            cursor: pointer;
+        }
+    </style>
+
+
+
+
+    <script>
+        $(document).ready(function () {
+
+            $("#pfa").click(function () { $("#arrrow").toggle() });
+            $("#pfa").click(function () { $("#arrrrows").toggle() });
+            $(".lii1").click(function () { $("#cch1").toggle() });
+
+
+
+
+
+
+
+
+
+
+
+
+
+        });
+        function noRightClick() {
+            alert("You cannot save this video for copyright reasons. Sorry about that.");
+        }
+
+    </script>
+
+    <script src="/HafezAcademy/js/jquery-3.2.1.slim.min.js"></script>
+    <script src="/HafezAcademy/slick/slick.min.js"></script>
+    <script src="~/Scripts/jquery-3.6.0.min.js"></script>
+    <script src="~/Scripts/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
